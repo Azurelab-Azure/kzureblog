@@ -1,0 +1,30 @@
+{
+  "name": "Kzure",
+  "brand": "KZ.",
+  "title": "KZ. 手记",
+  "subtitle": "记录代码、设计与生活之间的缝隙",
+  "description": "Kzure 的个人博客。关于前端、独立开发与日常观察的一些手记。",
+  "author": "Kzure",
+  "email": "hello@kzure.dev",
+  "since": 2021,
+  "icp": "",
+  "nav": [
+    { "label": "首页", "route": "/", "icon": "home" },
+    { "label": "归档", "route": "/archive", "icon": "archive" },
+    { "label": "分类", "route": "/categories", "icon": "grid" },
+    { "label": "标签", "route": "/tags", "icon": "tag" },
+    { "label": "友联", "route": "/links", "icon": "link" },
+    { "label": "关于", "route": "/about", "icon": "user" }
+  ],
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/", "icon": "github" },
+    { "label": "邮件", "url": "mailto:hello@kzure.dev", "icon": "mail" },
+    { "label": "RSS", "url": "#/rss", "icon": "rss" }
+  ],
+  "hero": {
+    "eyebrow": "Independent Notes",
+    "title": "把想法写下来，\n让它慢慢生长。",
+    "description": "这里是 Kzure 的自留地。写技术，也写技术之外的东西。没有算法推荐，没有信息流，只有按时间排列的字。"
+  },
+  "footerNote": "用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown"
+}

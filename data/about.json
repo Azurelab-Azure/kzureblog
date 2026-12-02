@@ -1,0 +1,27 @@
+{
+  "intro": {
+    "title": "关于我",
+    "paragraphs": [
+      "你好，我是 Kzure。一个喜欢把复杂问题拆成简单模块的人。平时写前端，偶尔写点设计笔记，更多时候只是在观察日常里那些被忽略的细节。",
+      "这个博客完全由原生 HTML、CSS 与 JavaScript 构建，没有后端服务。数据放在 JSON 里，正文放在 Markdown 文件夹里，渲染交给浏览器的组件完成。它简单、透明，也足够可靠。",
+      "如果你对这些内容有想法，欢迎通过邮件联系我。"
+    ]
+  },
+  "facts": [
+    { "label": "身份", "value": "前端开发者 / 独立创作者" },
+    { "label": "所在地", "value": "中国" },
+    { "label": "开始写作", "value": "2021" },
+    { "label": "邮箱", "value": "hello@kzure.dev" }
+  ],
+  "skills": [
+    { "name": "JavaScript / TypeScript", "level": 90 },
+    { "name": "HTML / CSS", "level": 92 },
+    { "name": "SVG / 动效", "level": 78 },
+    { "name": "Node.js 工具链", "level": 74 }
+  ],
+  "timeline": [
+    { "date": "2026", "title": "搭建 KZ. 手记", "desc": "用纯静态方式重建个人博客，内置 Markdown 组件与多类型文章支持。" },
+    { "date": "2024", "title": "转向原生技术", "desc": "开始有意识地了解框架之下的浏览器原生能力。" },
+    { "date": "2021", "title": "写下第一篇技术文章", "desc": "从记录踩坑开始，慢慢形成自己的写作习惯。" }
+  ]
+}
