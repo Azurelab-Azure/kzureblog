@@ -342,3 +342,37 @@
   .footer-note { text-align: left; }
   .back-to-top { right: 18px; bottom: 18px; }
 }
+/* =========================================
+   全局背景  |  图片：/assets/media/back.jpeg
+   ========================================= */
+:root {
+  /* 遮罩透明度：数值越大图片越淡、文字越清晰 */
+  --bg-mask-light: rgba(255, 255, 255, 0.86);
+  --bg-mask-dark:  rgba(18, 18, 18, 0.80);
+  --bg-mask: var(--bg-mask-light);
+}
+
+/* 若你的博客有暗色模式（data-theme="dark"），自动切换遮罩 */
+[data-theme="dark"] {
+  --bg-mask: var(--bg-mask-dark);
+}
+
+html { min-height: 100%; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f5f5f5;
+  background-image:
+    linear-gradient(var(--bg-mask), var(--bg-mask)),
+    url('/assets/media/back.jpeg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* 滚动时背景固定 */
+}
+
+/* 移动端 fixed 背景容易卡顿，改为随页面滚动 */
+@media (max-width: 768px) {
+  body { background-attachment: scroll; }
+}
