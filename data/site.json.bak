@@ -18,7 +18,7 @@
   ],
   "social": [
     { "label": "GitHub", "url": "https://github.com/", "icon": "github" },
-    { "label": "邮件", "url": "mailto:hello@kzure.dev", "icon": "mail" },
+    { "label": "邮件", "url": "mailto:chzurelab@outlook.com", "icon": "mail" },
     { "label": "RSS", "url": "#/rss", "icon": "rss" }
   ],
   "hero": {

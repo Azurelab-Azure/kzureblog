@@ -1,8 +1,6 @@
 {
   "categories": [
     { "name": "技术", "slug": "tech", "description": "关于前端、架构与工具的记录" },
-    { "name": "设计", "slug": "design", "description": "界面、排版与视觉上的思考" },
-    { "name": "随笔", "slug": "essay", "description": "想法、日记与不成体系的文字" },
-    { "name": "生活", "slug": "life", "description": "旅行、音乐与日常碎片" }
+    { "name": "随笔", "slug": "essay", "description": "想法、日记与不成体系的文字" }
   ]
 }

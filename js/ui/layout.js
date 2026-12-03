@@ -42,9 +42,39 @@ export function renderHeader() {
 
 export function renderFooter() {
   const site = store.site;
-  const social = (site?.social || []).map((item) => `
-    <a href="${escapeHtml(item.url)}" aria-label="${escapeHtml(item.label)}" title="${escapeHtml(item.label)}"${item.url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${icon(item.icon, 18)}</a>`).join('');
-  const year = new Date().getFullYear();
+
+  const safeIcon = (name, size) => {
+    try {
+      return icon(name, size);
+    } catch (e) {
+      return '';
+    }
+  };
+
+  const pages = (Array.isArray(site?.nav) ? site.nav : []).map((item) => `
+    <a class="nav-link footer-nav-link" href="#${item.route}" data-route="${item.route}">
+      ${safeIcon(item.icon, 16)}<span>${escapeHtml(item.label)}</span>
+    </a>`).join('');
+
+  // 友联数据做数组兜底，避免字段存在但不是数组时 .map 报错导致整个站点白屏
+  const friendData =
+    store.links ||
+    store.friends ||
+    store.friendLinks ||
+    site?.links ||
+    site?.friends ||
+    site?.friendLinks;
+
+  const websites = (Array.isArray(friendData) ? friendData : []).map((item) => {
+    const url = item.url || item.href || '';
+    const label = item.label || item.name || item.title || '';
+    const external = String(url).startsWith('http');
+    return `
+      <a class="footer-social-link" href="${escapeHtml(url)}" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"${external ? ' target="_blank" rel="noopener"' : ''}>
+        ${item.icon ? safeIcon(item.icon, 16) : ''}<span>${escapeHtml(label)}</span>
+      </a>`;
+  }).join('');
+
   document.getElementById('site-footer').innerHTML = `
     <div class="footer-inner">
       <div class="footer-top">
@@ -52,10 +82,11 @@ export function renderFooter() {
           <span class="brand-mark">${escapeHtml(site?.brand || 'KZ.')}</span>
           <p>${escapeHtml(site?.subtitle || '')}</p>
         </div>
-        <div class="footer-social">${social}</div>
+        <nav class="footer-nav" aria-label="页脚导航">${pages}</nav>
+        <div class="footer-social">${websites}</div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; ${site?.since || year}-${year} ${escapeHtml(site?.author || '')}. 保留所有权利。</p>
+        <p>© 2025 Kzure Lab 保留所有权利</p>
         <p class="footer-note">${escapeHtml(site?.footerNote || '')}</p>
       </div>
     </div>`;

@@ -8,10 +8,10 @@
     ]
   },
   "facts": [
-    { "label": "身份", "value": "前端开发者 / 独立创作者" },
+    { "label": "身份", "value": "学生" },
     { "label": "所在地", "value": "中国" },
-    { "label": "开始写作", "value": "2021" },
-    { "label": "邮箱", "value": "hello@kzure.dev" }
+    { "label": "开始写作", "value": "2026" },
+    { "label": "邮箱", "value": "chzurelab@outlook.com" }
   ],
   "skills": [
     { "name": "JavaScript / TypeScript", "level": 90 },
@@ -20,8 +20,7 @@
     { "name": "Node.js 工具链", "level": 74 }
   ],
   "timeline": [
-    { "date": "2026", "title": "搭建 KZ. 手记", "desc": "用纯静态方式重建个人博客，内置 Markdown 组件与多类型文章支持。" },
-    { "date": "2024", "title": "转向原生技术", "desc": "开始有意识地了解框架之下的浏览器原生能力。" },
-    { "date": "2021", "title": "写下第一篇技术文章", "desc": "从记录踩坑开始，慢慢形成自己的写作习惯。" }
+    { "date": "2026.12", "title": "搭建 KZ. 手记", "desc": "用纯静态方式重建个人博客，内置 Markdown 组件与多类型文章支持。" },
+    { "date": "2026.4", "title": "使用hexo技术", "desc": "搭建第一个博客，学习新的语言 Markdown" }
   ]
 }
