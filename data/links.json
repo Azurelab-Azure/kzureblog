@@ -1,6 +1,12 @@
 {
   "links": [
     {
+      "name": "CodeGin's Blog",
+      "url": "https://codegin.top/",
+      "desc": "让你清醒的活在当下,获得更高的认知。",
+      "icon": "pen"
+    },
+    {
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/",
       "desc": "Web 技术权威文档，查 API 的第一站。",

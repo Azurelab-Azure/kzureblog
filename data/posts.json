@@ -3,8 +3,8 @@
     {
       "id": "hello-kz",
       "title": "你好，KZ. 手记",
-      "date": "2026-11-20",
-      "updated": "2026-11-22",
+      "date": "2026-12-2",
+      "updated": "2026-12-2",
       "type": "md",
       "file": "content/posts/hello-kz.md",
       "summary": "一个从零开始的纯静态博客：无服务端、数据存放于 JSON、文章用 Markdown 书写。这里记录它 Why 与 How。",
@@ -14,103 +14,18 @@
       "cover": ""
     },
     {
-      "id": "markdown-guide",
-      "title": "Markdown 组件支持哪些格式",
-      "date": "2026-11-18",
-      "updated": "2026-11-19",
+      "id": "class1-1",
+      "title": "低压与高压电器",
+      "date": "2026-12-3",
+      "updated": "2026-12-3",
       "type": "md",
-      "file": "content/posts/markdown-guide.md",
-      "summary": "从标题、加粗到表格、任务列表与代码块，完整列出内置 Markdown 解析组件所支持的语法。",
+      "file": "content/posts/class1-1.md",
+      "summary": "从头开始讲解工厂常见基础电气控制",
       "categories": ["技术"],
-      "tags": ["Markdown", "前端"],
+      "tags": ["Markdown", "工厂电气"],
       "featured": true,
       "cover": ""
-    },
-    {
-      "id": "static-architecture",
-      "title": "纯静态博客的数据组织方式",
-      "date": "2026-11-12",
-      "updated": "2026-11-12",
-      "type": "md",
-      "file": "content/posts/static-architecture.md",
-      "summary": "把索引放进 JSON，把正文放进 Markdown 文件夹，让渲染层只做一件事：把数据变成视图。",
-      "categories": ["技术"],
-      "tags": ["架构", "JSON", "静态站点"],
-      "featured": false,
-      "cover": ""
-    },
-    {
-      "id": "video-demo",
-      "title": "视频笔记：一次海边散步",
-      "date": "2026-11-05",
-      "updated": "2026-11-05",
-      "type": "video",
-      "file": "content/posts/video-demo.md",
-      "summary": "博客支持视频类型文章。这是一段测试片段，用来验证原生 video 播放器与封面显示。",
-      "categories": ["生活"],
-      "tags": ["视频", "旅行"],
-      "featured": false,
-      "cover": "",
-      "media": {
-        "src": "assets/media/demo.mp4",
-        "poster": ""
-      }
-    },
-    {
-      "id": "music-demo",
-      "title": "音乐收藏：深夜循环",
-      "date": "2026-10-28",
-      "updated": "2026-10-28",
-      "type": "music",
-      "file": "content/posts/music-demo.md",
-      "summary": "除视频外也支持音频。用原生 audio 控件播放，配一段简短的听感记录。",
-      "categories": ["生活"],
-      "tags": ["音乐", "收藏"],
-      "featured": false,
-      "cover": "",
-      "media": {
-        "src": "assets/media/demo.mp3",
-        "poster": ""
-      }
-    },
-    {
-      "id": "html-article",
-      "title": "HTML 原文：自制的组件说明页",
-      "date": "2026-10-20",
-      "updated": "2026-10-20",
-      "type": "html",
-      "file": "content/posts/html-article.html",
-      "summary": "有些页面需要精确的 HTML 结构。这一类文章直接读取 .html 文件并注入到文章中。",
-      "categories": ["技术"],
-      "tags": ["HTML", "组件"],
-      "featured": false,
-      "cover": ""
-    },
-    {
-      "id": "矢量图标实践",
-      "title": "为什么全站只用矢量图标",
-      "date": "2026-10-08",
-      "updated": "2026-10-09",
-      "type": "md",
-      "file": "content/posts/icons-practice.md",
-      "summary": "不依赖字体图标与表情符号，用内联 SVG 保持清晰、一致与可控。",
-      "categories": ["设计"],
-      "tags": ["SVG", "设计"],
-      "featured": false,
-      "cover": ""
-    },
-    {
-      "id": "autumn-notes",
-      "title": "秋日代码片段",
-      "date": "2026-09-26",
-      "updated": "2026-09-26",
-      "type": "md",
-      "file": "content/posts/autumn-notes.md",
-      "summary": "一些零碎但好用的原生 JavaScript 片段，随手记在这里。",
-      "categories": ["随笔"],
-      "tags": ["JavaScript", "代码片段"],
-      "featured": false,
-      "cover": ""
     }
+    
   ]
 }

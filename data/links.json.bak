@@ -1,0 +1,47 @@
+{
+  "links": [
+    {
+      "name": "CodeGin's Blog",
+      "url": "https://codegin.top/",
+      "desc": "让你清醒的活在当下,获得更高的认知。",
+      "icon": "book"
+    },
+    {
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "desc": "Web 技术权威文档，查 API 的第一站。",
+      "icon": "book"
+    },
+    {
+      "name": "Web.dev",
+      "url": "https://web.dev/",
+      "desc": "来自 Chrome 团队的 Web 性能与最佳实践指南。",
+      "icon": "globe"
+    },
+    {
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com/",
+      "desc": "CSS 技巧与布局灵感，长文合集很值得读。",
+      "icon": "palette"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "desc": "代码托管与开源社区，同时也是我的灵感来源。",
+      "icon": "github"
+    },
+    {
+      "name": "Invalid Date",
+      "url": "https://invaliddate.org/",
+      "desc": "关于设计与独立创作的中文播客。",
+      "icon": "headphones"
+    },
+    {
+      "name": "少数派",
+      "url": "https://sspai.com/",
+      "desc": "高效工作、品质生活的数字生活方式指南。",
+      "icon": "pen"
+    }
+  ],
+  "note": "想交换友链？发邮件到 hello@kzure.dev，附上站点名称、地址与一句话简介即可。"
+}

@@ -16,6 +16,7 @@
     { "name": "SVG", "slug": "svg" },
     { "name": "设计", "slug": "design" },
     { "name": "JavaScript", "slug": "javascript" },
-    { "name": "代码片段", "slug": "snippet" }
+    { "name": "代码片段", "slug": "snippet" },
+    { "name": "工厂电气", "slug": "class"}
   ]
 }

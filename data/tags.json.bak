@@ -1,0 +1,22 @@
+{
+  "tags": [
+    { "name": "开始", "slug": "start" },
+    { "name": "独立开发", "slug": "indie" },
+    { "name": "Markdown", "slug": "markdown" },
+    { "name": "前端", "slug": "frontend" },
+    { "name": "架构", "slug": "architecture" },
+    { "name": "JSON", "slug": "json" },
+    { "name": "静态站点", "slug": "static-site" },
+    { "name": "视频", "slug": "video" },
+    { "name": "旅行", "slug": "travel" },
+    { "name": "音乐", "slug": "music" },
+    { "name": "收藏", "slug": "collection" },
+    { "name": "HTML", "slug": "html" },
+    { "name": "组件", "slug": "component" },
+    { "name": "SVG", "slug": "svg" },
+    { "name": "设计", "slug": "design" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "代码片段", "slug": "snippet" },
+    { "name": "}
+  ]
+}
