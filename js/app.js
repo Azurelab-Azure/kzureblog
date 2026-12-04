@@ -6,7 +6,9 @@
 import { store } from './core/store.js';
 import { router } from './core/router.js';
 import { icon } from './core/icons.js';
-import { initTheme, toggleTheme } from './core/theme.js';
+import { initTheme, setTheme, cycleTheme, currentPref, current as currentTheme, THEME_OPTIONS } from './core/theme.js';
+import { initDevice, exposeDevAPI } from './core/device.js';
+import { initSEO, seoHome, seoPost, seoPage } from './core/seo.js';
 import { renderShell, renderHeader, highlightNav, updateThemeButton } from './ui/layout.js';
 import { renderHome } from './views/home.js';
 import { renderPost } from './views/post.js';
@@ -17,17 +19,37 @@ import { renderTags } from './views/tags.js';
 import { renderTag } from './views/tag.js';
 import { renderLinks } from './views/links.js';
 import { renderAbout } from './views/about.js';
+import { renderSearch } from './views/search.js';
 import { renderNotFound } from './views/notfound.js';
 
 /** 绑定全局交互事件 */
 function bindEvents() {
-  // 主题切换
+  // 主题选择菜单
   document.addEventListener('click', (event) => {
     const themeBtn = event.target.closest('#theme-toggle');
     if (themeBtn) {
-      toggleTheme();
-      updateThemeButton();
+      const menu = document.getElementById('theme-menu');
+      const willOpen = menu.hidden;
+      menu.hidden = !willOpen;
+      themeBtn.setAttribute('aria-expanded', String(willOpen));
       return;
+    }
+
+    const themeOption = event.target.closest('[data-theme-option]');
+    if (themeOption) {
+      setTheme(themeOption.dataset.themeOption);
+      document.getElementById('theme-menu').hidden = true;
+      document.getElementById('theme-toggle').setAttribute('aria-expanded', 'false');
+      return;
+    }
+
+    if (!event.target.closest('.theme-picker')) {
+      const menu = document.getElementById('theme-menu');
+      if (menu && !menu.hidden) {
+        menu.hidden = true;
+        const btn = document.getElementById('theme-toggle');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
     }
 
     // 代码复制
@@ -47,6 +69,13 @@ function bindEvents() {
         .catch(() => {
           copyBtn.textContent = '复制失败';
         });
+      return;
+    }
+
+    // 搜索按钮
+    const searchBtn = event.target.closest('#search-toggle');
+    if (searchBtn) {
+      router.navigate('/search');
       return;
     }
 
@@ -73,6 +102,14 @@ function bindEvents() {
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
+
+  // 键盘快捷键：Ctrl/⌘ + K 打开搜索
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+      event.preventDefault();
+      router.navigate('/search');
+    }
+  });
 }
 
 function copyToClipboard(text) {
@@ -97,10 +134,72 @@ function copyToClipboard(text) {
   });
 }
 
+/** 根据路由应用 SEO 元信息 */
+function applySeo(path) {
+  const site = store.site || {};
+  const clean = path.split('?')[0];
+
+  if (clean === '/' || /^\/page\/\d+$/.test(clean)) {
+    seoHome();
+    return;
+  }
+
+  const postMatch = clean.match(/^\/post\/([^/]+)$/);
+  if (postMatch) {
+    const post = store.getPost(decodeURIComponent(postMatch[1]));
+    if (post) {
+      seoPost(post);
+      return;
+    }
+  }
+
+  const routes = {
+    '/archive': ['归档', '按时间与月份整理的全部文章'],
+    '/categories': ['分类', '按主题浏览全部文章分类'],
+    '/tags': ['标签', '通过标签快速找到相关文章'],
+    '/links': ['友联', '友情链接与相关站点'],
+    '/about': ['关于', `关于 ${site.name || '本站'} 与这个博客的故事`],
+    '/search': ['搜索', '在全部文章中搜索关键词']
+  };
+
+  if (routes[clean]) {
+    const [title, desc] = routes[clean];
+    seoPage(title, desc, clean);
+    return;
+  }
+
+  const categoryMatch = clean.match(/^\/category\/([^/]+)$/);
+  if (categoryMatch) {
+    const name = decodeURIComponent(categoryMatch[1]);
+    seoPage(`分类：${name}`, `「${name}」分类下的全部文章`, clean, [name]);
+    return;
+  }
+
+  const tagMatch = clean.match(/^\/tag\/([^/]+)$/);
+  if (tagMatch) {
+    const name = decodeURIComponent(tagMatch[1]);
+    seoPage(`标签：${name}`, `带有「${name}」标签的全部文章`, clean, [name]);
+    return;
+  }
+
+  seoPage('页面未找到', '访问的页面不存在', clean);
+}
+
 async function boot() {
   try {
     initTheme();
+    initDevice();
+    exposeDevAPI({
+      theme: {
+        list: () => THEME_OPTIONS.map((t) => t.value),
+        get: currentPref,
+        resolved: currentTheme,
+        set: setTheme,
+        cycle: cycleTheme
+      }
+    });
     await store.init();
+    initSEO();
     renderShell();
 
     // 注册路由
@@ -115,6 +214,7 @@ async function boot() {
       .on('/tag/:name', renderTag)
       .on('/links', renderLinks)
       .on('/about', renderAbout)
+      .on('/search', renderSearch)
       .fallback(renderNotFound);
 
     router.beforeRender = () => {
@@ -122,7 +222,7 @@ async function boot() {
     };
     router.afterRender = (path) => {
       highlightNav(path);
-      document.title = `${store.site?.title || '博客'}`;
+      applySeo(path);
     };
 
     bindEvents();

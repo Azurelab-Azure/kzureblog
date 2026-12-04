@@ -99,6 +99,24 @@ class Store {
     return byYear;
   }
 
+  /** 相关文章：按标签/分类重合度排序，排除自身 */
+  getRelatedPosts(post, limit = 3) {
+    if (!post) return [];
+    const tags = new Set(post.tags || []);
+    const cats = new Set(post.categories || []);
+    return this.posts
+      .filter((p) => p.id !== post.id)
+      .map((p) => {
+        const sharedTags = (p.tags || []).filter((t) => tags.has(t)).length;
+        const sharedCats = (p.categories || []).filter((c) => cats.has(c)).length;
+        return { post: p, score: sharedTags * 2 + sharedCats };
+      })
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score || String(b.post.date).localeCompare(String(a.post.date)))
+      .slice(0, limit)
+      .map((item) => item.post);
+  }
+
   /** 站长计：文章总数 */
   get postCount() {
     return this.posts.length;

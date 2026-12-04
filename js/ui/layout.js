@@ -5,7 +5,7 @@
 import { icon } from '../core/icons.js';
 import { escapeHtml } from '../core/utils.js';
 import { store } from '../core/store.js';
-import { themeIcon } from '../core/theme.js';
+import { THEME_OPTIONS, refreshThemeMenu } from '../core/theme.js';
 
 export function renderShell() {
   document.getElementById('app').innerHTML = `
@@ -33,7 +33,19 @@ export function renderHeader() {
       </a>
       <nav class="site-nav" id="site-nav" aria-label="主导航">${nav}</nav>
       <div class="header-actions">
-        <button class="icon-btn" id="theme-toggle" aria-label="切换主题" title="切换主题"></button>
+        <button class="icon-btn" id="search-toggle" aria-label="打开搜索" title="搜索 (Ctrl+K)">${icon('search', 19)}</button>
+        <div class="theme-picker">
+          <button class="icon-btn theme-trigger" id="theme-toggle" aria-label="选择主题" aria-haspopup="true" aria-expanded="false" title="选择主题"></button>
+          <div class="theme-menu" id="theme-menu" role="menu" aria-label="主题选择" hidden>
+            <div class="theme-menu-title">选择主题</div>
+            ${THEME_OPTIONS.map((t) => `
+              <button class="theme-option" type="button" role="menuitemradio" data-theme-option="${t.value}" aria-checked="false">
+                <span class="theme-option-icon">${icon(t.icon, 17)}</span>
+                <span class="theme-option-text"><strong>${escapeHtml(t.label)}</strong><small>${escapeHtml(t.hint)}</small></span>
+                <span class="theme-option-check">${icon('check', 15)}</span>
+              </button>`).join('')}
+          </div>
+        </div>
         <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="展开菜单">${icon('menu', 22)}</button>
       </div>
     </div>`;
@@ -93,8 +105,7 @@ export function renderFooter() {
 }
 
 export function updateThemeButton() {
-  const btn = document.getElementById('theme-toggle');
-  if (btn) btn.innerHTML = icon(themeIcon(), 20);
+  refreshThemeMenu();
 }
 
 /** 高亮当前导航项 */

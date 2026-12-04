@@ -29,7 +29,8 @@ class Router {
 
   path() {
     const hash = window.location.hash.replace(/^#/, '') || '/';
-    return hash.startsWith('/') ? hash : '/' + hash;
+    const path = hash.split('?')[0] || '/';
+    return path.startsWith('/') ? path : '/' + path;
   }
 
   match(path) {

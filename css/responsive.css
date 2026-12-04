@@ -1,0 +1,465 @@
+/* ============================================================
+   responsive.css — 五级设备档位适配
+   由 <html data-device> 驱动：watch / phone / fold / tablet / desktop
+   开发者可在控制台用 __forceDevice('watch') 强制预览任意档位。
+   ============================================================ */
+
+/* ---------- 电脑（≥1200px）：基线，无需额外覆盖 ---------- */
+html[data-device="desktop"] {
+  --device-scale: 1;
+}
+
+/* ---------- 平板（900-1199px） ---------- */
+html[data-device="tablet"] {
+  --device-scale: 0.96;
+}
+html[data-device="tablet"] .site-main {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+html[data-device="tablet"] .content-layout {
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 28px;
+}
+html[data-device="tablet"] .hero {
+  padding: 44px 40px;
+  min-height: 300px;
+}
+html[data-device="tablet"] .hero-title {
+  font-size: 2.3rem;
+}
+html[data-device="tablet"] .featured-grid,
+html[data-device="tablet"] .tax-grid,
+html[data-device="tablet"] .link-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ---------- 折叠屏（600-899px）：单栏 + 折叠展开友好 ---------- */
+html[data-device="fold"] {
+  --device-scale: 0.94;
+}
+html[data-device="fold"] .content-layout,
+html[data-device="fold"] .about-layout {
+  grid-template-columns: 1fr;
+}
+html[data-device="fold"] .sidebar {
+  position: static;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+html[data-device="fold"] .header-inner {
+  padding: 0 22px;
+  gap: 16px;
+}
+html[data-device="fold"] .site-main {
+  padding: 30px 22px 64px;
+}
+html[data-device="fold"] .hero {
+  padding: 34px 32px;
+  min-height: 260px;
+}
+html[data-device="fold"] .hero-title {
+  font-size: 2rem;
+}
+html[data-device="fold"] .featured-grid,
+html[data-device="fold"] .tax-grid,
+html[data-device="fold"] .link-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+html[data-device="fold"] .theme-current {
+  display: none;
+}
+
+/* ---------- 手机（321-599px） ---------- */
+html[data-device="phone"] {
+  --device-scale: 0.9;
+  --header-h: 58px;
+}
+html[data-device="phone"] .header-inner {
+  padding: 0 14px;
+  gap: 10px;
+}
+html[data-device="phone"] .brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+}
+html[data-device="phone"] .brand-text {
+  display: none;
+}
+html[data-device="phone"] .header-actions {
+  gap: 2px;
+}
+html[data-device="phone"] #search-toggle,
+html[data-device="phone"] .theme-trigger {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+}
+html[data-device="phone"] .theme-current {
+  display: none;
+}
+html[data-device="phone"] .menu-toggle {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+}
+html[data-device="phone"] .site-nav {
+  position: absolute;
+  top: var(--header-h);
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 14px;
+  box-shadow: var(--shadow-md);
+  display: none;
+}
+html[data-device="phone"] .site-nav.open {
+  display: flex;
+}
+html[data-device="phone"] .nav-link {
+  padding: 11px 14px;
+}
+html[data-device="phone"] .site-main {
+  padding: 22px 14px 56px;
+}
+html[data-device="phone"] .content-layout,
+html[data-device="phone"] .about-layout {
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+html[data-device="phone"] .sidebar {
+  position: static;
+  display: flex;
+  flex-direction: column;
+}
+html[data-device="phone"] .hero {
+  padding: 28px 20px;
+  min-height: auto;
+  border-radius: var(--radius);
+}
+html[data-device="phone"] .hero-title {
+  font-size: 1.7rem;
+}
+html[data-device="phone"] .hero-desc {
+  font-size: 0.92rem;
+}
+html[data-device="phone"] .hero-decor {
+  opacity: 0.3;
+  right: -140px;
+}
+html[data-device="phone"] .featured-grid,
+html[data-device="phone"] .tax-grid,
+html[data-device="phone"] .link-grid,
+html[data-device="phone"] .post-nav {
+  grid-template-columns: 1fr;
+}
+html[data-device="phone"] .post-card {
+  flex-direction: column;
+  padding: 16px;
+}
+html[data-device="phone"] .post-card-cover {
+  width: 100%;
+  height: 150px;
+}
+html[data-device="phone"] .page-header h1 {
+  font-size: 1.45rem;
+}
+html[data-device="phone"] .page-header-icon {
+  width: 42px;
+  height: 42px;
+}
+html[data-device="phone"] .prose h1 {
+  font-size: 1.5rem;
+}
+html[data-device="phone"] .prose h2 {
+  font-size: 1.25rem;
+}
+html[data-device="phone"] .prose table {
+  font-size: 0.82rem;
+}
+html[data-device="phone"] .archive-month {
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+html[data-device="phone"] .archive-item time {
+  width: 76px;
+}
+html[data-device="phone"] .footer-inner {
+  padding: 26px 14px 20px;
+}
+html[data-device="phone"] .footer-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+html[data-device="phone"] .footer-bottom {
+  flex-direction: column;
+  gap: 4px;
+}
+html[data-device="phone"] .footer-note {
+  text-align: left;
+}
+html[data-device="phone"] .back-to-top {
+  right: 14px;
+  bottom: 14px;
+}
+html[data-device="phone"] .theme-menu {
+  right: -6px;
+}
+html[data-device="phone"] .search-field {
+  height: 52px;
+  padding: 0 14px;
+}
+html[data-device="phone"] .search-result {
+  padding: 16px;
+}
+
+/* ---------- 手表（≤320px）：极简单列 ---------- */
+html[data-device="watch"] {
+  --device-scale: 0.8;
+  --header-h: 50px;
+  font-size: 14px;
+}
+html[data-device="watch"] .header-inner {
+  padding: 0 8px;
+  gap: 4px;
+}
+html[data-device="watch"] .brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  font-size: 0.8rem;
+}
+html[data-device="watch"] .brand-text,
+html[data-device="watch"] #search-toggle,
+html[data-device="watch"] .theme-current,
+html[data-device="watch"] .theme-trigger {
+  display: none;
+}
+html[data-device="watch"] .menu-toggle {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+}
+html[data-device="watch"] .site-nav {
+  position: absolute;
+  top: var(--header-h);
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  display: none;
+}
+html[data-device="watch"] .site-nav.open {
+  display: flex;
+}
+html[data-device="watch"] .site-main {
+  padding: 14px 8px 40px;
+}
+html[data-device="watch"] .content-layout,
+html[data-device="watch"] .about-layout,
+html[data-device="watch"] .featured-grid,
+html[data-device="watch"] .tax-grid,
+html[data-device="watch"] .link-grid,
+html[data-device="watch"] .post-nav {
+  grid-template-columns: 1fr;
+}
+html[data-device="watch"] .sidebar,
+html[data-device="watch"] .hero-decor,
+html[data-device="watch"] .post-card-cover,
+html[data-device="watch"] .page-header-icon,
+html[data-device="watch"] .back-to-top {
+  display: none;
+}
+html[data-device="watch"] .hero {
+  padding: 16px 12px;
+  min-height: auto;
+}
+html[data-device="watch"] .hero-title {
+  font-size: 1.3rem;
+}
+html[data-device="watch"] .hero-eyebrow {
+  font-size: 0.65rem;
+}
+html[data-device="watch"] .hero-desc {
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+html[data-device="watch"] .hero-actions,
+html[data-device="watch"] .btn {
+  width: 100%;
+  justify-content: center;
+}
+html[data-device="watch"] .post-card {
+  padding: 12px;
+}
+html[data-device="watch"] .post-card-title {
+  font-size: 1.05rem;
+}
+html[data-device="watch"] .post-card-summary {
+  font-size: 0.8rem;
+}
+html[data-device="watch"] .post-card-footer {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+html[data-device="watch"] .page-header h1 {
+  font-size: 1.3rem;
+}
+html[data-device="watch"] .prose h1 {
+  font-size: 1.25rem;
+}
+html[data-device="watch"] .prose h2 {
+  font-size: 1.1rem;
+}
+html[data-device="watch"] .prose img,
+html[data-device="watch"] .md-image {
+  height: auto;
+}
+html[data-device="watch"] .archive-item {
+  flex-wrap: wrap;
+}
+html[data-device="watch"] .archive-item time {
+  width: auto;
+}
+html[data-device="watch"] .footer-inner {
+  padding: 18px 10px;
+}
+html[data-device="watch"] .footer-nav,
+html[data-device="watch"] .footer-social {
+  display: none;
+}
+html[data-device="watch"] .search-field {
+  height: 44px;
+  padding: 0 10px;
+}
+html[data-device="watch"] .search-field input {
+  font-size: 0.85rem;
+}
+html[data-device="watch"] .search-kbd {
+  display: none;
+}
+html[data-device="watch"] .search-result-title {
+  font-size: 1rem;
+}
+html[data-device="watch"] .search-result-snippet {
+  font-size: 0.8rem;
+}
+
+/* ---------- 强制预览：模拟设备视口宽度 ---------- */
+html[data-device-forced="true"] #app {
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px var(--border), 0 0 40px rgba(0, 0, 0, 0.12);
+}
+html[data-device-forced="true"][data-device="watch"] #app { max-width: 300px; }
+html[data-device-forced="true"][data-device="phone"] #app { max-width: 400px; }
+html[data-device-forced="true"][data-device="fold"] #app { max-width: 720px; }
+html[data-device-forced="true"][data-device="tablet"] #app { max-width: 1024px; }
+html[data-device-forced="true"][data-device="desktop"] #app { max-width: none; box-shadow: none; }
+
+html[data-device-forced="true"]::after {
+  content: 'DEV · ' attr(data-device);
+  position: fixed;
+  left: 8px;
+  bottom: 8px;
+  z-index: 9999;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font: 600 10px/1.4 var(--mono);
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+/* ---------- 主题按钮 ---------- */
+.theme-picker {
+  position: relative;
+}
+.theme-trigger {
+  gap: 5px;
+  width: auto;
+  padding: 0 9px;
+}
+.theme-current {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.theme-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 80;
+  width: 210px;
+  padding: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+.theme-menu[hidden] {
+  display: none;
+}
+.theme-menu-title {
+  padding: 6px 10px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-mute);
+}
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  transition: background 0.15s ease;
+}
+.theme-option:hover {
+  background: var(--surface-2);
+}
+.theme-option.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.theme-option-icon {
+  display: flex;
+  color: var(--accent);
+}
+.theme-option-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.theme-option-text strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+.theme-option-text small {
+  font-size: 0.7rem;
+  color: var(--text-mute);
+}
+.theme-option-check {
+  opacity: 0;
+}
+.theme-option.active .theme-option-check {
+  opacity: 1;
+}

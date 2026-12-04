@@ -2,12 +2,13 @@
   "posts": [
     {
       "id": "hello-kz",
-      "title": "你好，KZ. 手记",
+      "title": "你好，KZ. 手记：一个纯静态博客的诞生",
       "date": "2026-12-2",
       "updated": "2026-12-2",
       "type": "md",
       "file": "content/posts/hello-kz.md",
-      "summary": "一个从零开始的纯静态博客：无服务端、数据存放于 JSON、文章用 Markdown 书写。这里记录它 Why 与 How。",
+      "summary": "从零搭建纯静态博客的完整记录：无服务端、数据存放于 JSON、文章用 Markdown 书写。了解为什么选择原生 HTML/CSS/JS，以及如何用最少依赖实现归档、分类、标签与搜索。",
+      "keywords": ["静态博客", "无服务端", "JSON", "Markdown", "原生 JavaScript", "独立开发"],
       "categories": ["随笔"],
       "tags": ["开始", "独立开发"],
       "featured": true,
@@ -15,12 +16,13 @@
     },
     {
       "id": "class1-1",
-      "title": "低压与高压电器",
+      "title": "低压电器与高压电器：分类、区别与选型基础",
       "date": "2026-12-3",
       "updated": "2026-12-3",
       "type": "md",
       "file": "content/posts/class1-1.md",
-      "summary": "从头开始讲解工厂常见基础电气控制",
+      "summary": "工厂电气控制入门第一课。讲清低压电器与高压电器的划分标准，按用途、动作方式、执行机构等维度系统梳理常见低压电器，为元器件选型打下基础。",
+      "keywords": ["低压电器", "高压电器", "工厂电气控制", "电器分类", "配电电器", "控制电器", "选型"],
       "categories": ["技术"],
       "tags": ["Markdown", "工厂电气"],
       "featured": true,
@@ -28,17 +30,17 @@
     },
     {
       "id": "class1-2",
-      "title": "认识低压断路器FU",
+      "title": "认识低压断路器：结构原理、型号参数与选用方法",
       "date": "2026-12-4",
       "updated": "2026-12-4",
       "type": "md",
       "file": "content/posts/class1-2.md",
-      "summary": "从头开始讲解工厂常见基础电气控制",
+      "summary": "低压断路器（自动空气开关）完全指南：定义与功能、分类方法、DZ5-20 系列结构原理、热脱扣器与电磁脱扣器工作机制、技术参数表、五条选用原则及工程应用举例。",
+      "keywords": ["低压断路器", "自动空气开关", "DZ5-20", "热脱扣器", "电磁脱扣器", "过载保护", "短路保护", "电气控制"],
       "categories": ["技术"],
-      "tags": ["Markdown", "工厂电气"],
+      "tags": ["Markdown", "工厂电气", "低压断路器"],
       "featured": true,
       "cover": "./assets/top/class1-2.png"
     }
-    
   ]
 }
