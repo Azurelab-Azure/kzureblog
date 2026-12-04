@@ -12,6 +12,7 @@ class Store {
     this.site = null;
     this.posts = [];
     this.categories = [];
+    this.groups = [];
     this.tags = [];
     this.links = null;
     this.about = null;
@@ -30,6 +31,7 @@ class Store {
     this.site = site;
     this.posts = sortByDateDesc(postsData.posts || []);
     this.categories = categoriesData.categories || [];
+    this.groups = categoriesData.groups || [];
     this.tags = tagsData.tags || [];
     this.links = links;
     this.about = about;
@@ -97,6 +99,27 @@ class Store {
         (byYear[year] ||= []).push({ month: ym, posts: byMonth[ym] });
       });
     return byYear;
+  }
+
+  /** 按组合名取该组合下的全部文章 */
+  getPostsByGroup(groupName) {
+    const group = this.groups.find((g) => g.name === groupName);
+    if (!group) return [];
+    const names = group.categories || [];
+    return this.posts.filter((post) => (post.categories || []).some((c) => names.includes(c)));
+  }
+
+  /** 取某个分类所属的组合 */
+  getGroupOfCategory(categoryName) {
+    return this.groups.find((g) => (g.categories || []).includes(categoryName)) || null;
+  }
+
+  /** 组合及其文章数量 */
+  groupStats() {
+    return this.groups.map((group) => ({
+      ...group,
+      count: this.getPostsByGroup(group.name).length
+    }));
   }
 
   /** 相关文章：按标签/分类重合度排序，排除自身 */

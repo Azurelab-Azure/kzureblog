@@ -15,6 +15,7 @@ import { renderPost } from './views/post.js';
 import { renderArchive } from './views/archive.js';
 import { renderCategories } from './views/categories.js';
 import { renderCategory } from './views/category.js';
+import { renderGroup } from './views/group.js';
 import { renderTags } from './views/tags.js';
 import { renderTag } from './views/tag.js';
 import { renderLinks } from './views/links.js';
@@ -175,6 +176,14 @@ function applySeo(path) {
     return;
   }
 
+  const groupMatch = clean.match(/^\/group\/([^/]+)$/);
+  if (groupMatch) {
+    const name = decodeURIComponent(groupMatch[1]);
+    const group = store.groups.find((g) => g.name === name);
+    seoPage(`组合：${name}`, group?.description || `「${name}」组合下的全部文章`, clean, [name]);
+    return;
+  }
+
   const tagMatch = clean.match(/^\/tag\/([^/]+)$/);
   if (tagMatch) {
     const name = decodeURIComponent(tagMatch[1]);
@@ -210,6 +219,7 @@ async function boot() {
       .on('/archive', renderArchive)
       .on('/categories', renderCategories)
       .on('/category/:name', renderCategory)
+      .on('/group/:name', renderGroup)
       .on('/tags', renderTags)
       .on('/tag/:name', renderTag)
       .on('/links', renderLinks)

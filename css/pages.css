@@ -197,6 +197,92 @@
 .tax-card-arrow { color: var(--text-mute); transition: transform 0.2s ease; }
 .tax-card:hover .tax-card-arrow { transform: translateX(4px); color: var(--accent); }
 
+/* ---------- 分类组合分组 ---------- */
+.category-group {
+  margin-bottom: 36px;
+}
+.category-group:last-child {
+  margin-bottom: 0;
+}
+.category-group-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.category-group-icon {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.category-group-text {
+  flex: 1;
+  min-width: 0;
+}
+.category-group-text h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+.category-group-text p {
+  font-size: 0.84rem;
+  color: var(--text-soft);
+}
+.category-group-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-group-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 组合/分类页统计条 ---------- */
+.group-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+.group-summary > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.group-summary .icon { color: var(--accent); }
+.group-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.group-cats .count {
+  margin-left: 4px;
+  color: var(--text-mute);
+  font-weight: 400;
+}
+
 /* ---------- 标签总览 ---------- */
 .tag-cloud-large {
   display: flex;
