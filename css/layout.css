@@ -343,7 +343,7 @@
   .back-to-top { right: 18px; bottom: 18px; }
 }
 /* =========================================
-   全局背景  |  图片：/assets/media/back.jpeg
+   全局背景  |  图片：../assets/media/back.jpeg
    ========================================= */
 :root {
   /* 遮罩透明度：数值越大图片越淡、文字越清晰 */
@@ -365,7 +365,7 @@ body {
   background-color: #f5f5f5;
   background-image:
     linear-gradient(var(--bg-mask), var(--bg-mask)),
-    url('/assets/media/back.jpeg');
+    url('../assets/media/back.jpeg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
