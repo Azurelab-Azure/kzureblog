@@ -20,13 +20,12 @@ export async function renderPost(params) {
   let contentHtml = '';
   try {
     const raw = await store.getPostContent(post);
-    if (post.type === 'md') {
-      contentHtml = markdown.render(raw);
-    } else if (post.type === 'html') {
+    if (post.type === 'html') {
       contentHtml = raw;
     } else {
-      // video / music：正文仍由 Markdown 解析，播放器在正文上方插入
-      contentHtml = markdown.render(raw);
+      // 去掉正文首个 H1，页面已有 <h1 class="post-title">，避免两个 H1 影响 SEO
+      const body = String(raw || '').replace(/^\s*#\s+[^\n]+\n?/, '');
+      contentHtml = markdown.render(body);
     }
   } catch (err) {
     contentHtml = `<p class="error-note">正文加载失败：${escapeHtml(err.message)}</p>`;
@@ -38,6 +37,20 @@ export async function renderPost(params) {
   const tags = (post.tags || []).map(tagChip).join('');
   const prev = store.getPrevPost(post);
   const next = store.getNextPost(post);
+  const related = store.getRelatedPosts(post, 3);
+
+  const relatedHtml = related.length ? `
+    <section class="related-section">
+      <h2 class="related-title">${icon('layers', 18)}相关文章</h2>
+      <div class="related-grid">
+        ${related.map((item) => `
+          <a class="related-card" href="#/post/${encodeURIComponent(item.id)}">
+            <span class="related-category">${escapeHtml((item.categories || [])[0] || '文章')}</span>
+            <strong>${escapeHtml(item.title)}</strong>
+            <span class="related-summary">${escapeHtml((item.summary || '').slice(0, 60))}…</span>
+          </a>`).join('')}
+      </div>
+    </section>` : '';
 
   const navHtml = (prev || next) ? `
     <nav class="post-nav">
@@ -75,6 +88,7 @@ export async function renderPost(params) {
         <span class="post-end-line"></span>
       </div>
 
+      ${relatedHtml}
       ${navHtml}
     </article>
   `);

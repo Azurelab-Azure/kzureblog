@@ -713,6 +713,56 @@ a.post-nav-item:hover strong { color: var(--accent); }
 }
 .prose-html .demo-card p { margin-top: 6px; font-size: 0.88rem; color: var(--text-soft); }
 
+/* ---------- 相关文章 ---------- */
+.related-section {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.related-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+}
+.related-title .icon { color: var(--accent); }
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.related-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.related-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.related-category {
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.related-card strong {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+.related-summary {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  line-height: 1.5;
+}
+
 /* ---------- 搜索页 ---------- */
 .search-panel {
   margin-bottom: 18px;

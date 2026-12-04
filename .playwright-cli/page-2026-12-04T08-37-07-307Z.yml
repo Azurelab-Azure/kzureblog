@@ -1,0 +1,51 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "返回首页" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: KZ.
+        - generic [ref=e7]: KZ. 手记
+      - navigation "主导航" [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+        - link "归档" [ref=e15] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "分类" [ref=e20] [cursor=pointer]:
+          - /url: "#/categories"
+        - link "标签" [ref=e27] [cursor=pointer]:
+          - /url: "#/tags"
+        - link "搜索" [ref=e32] [cursor=pointer]:
+          - /url: "#/search"
+        - link "友联" [ref=e37] [cursor=pointer]:
+          - /url: "#/links"
+        - link "关于" [ref=e42] [cursor=pointer]:
+          - /url: "#/about"
+      - generic [ref=e47]:
+        - button "打开搜索" [ref=e48] [cursor=pointer]
+        - button "选择主题" [ref=e53] [cursor=pointer]:
+          - generic [ref=e57]: 自动
+  - main [ref=e58]
+  - contentinfo [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - generic [ref=e63]: KZ.
+          - paragraph [ref=e64]: 记录代码、设计与生活之间的缝隙
+        - navigation "页脚导航" [ref=e65]:
+          - link "首页" [ref=e66] [cursor=pointer]:
+            - /url: "#/"
+          - link "归档" [ref=e72] [cursor=pointer]:
+            - /url: "#/archive"
+          - link "分类" [ref=e77] [cursor=pointer]:
+            - /url: "#/categories"
+          - link "标签" [ref=e84] [cursor=pointer]:
+            - /url: "#/tags"
+          - link "搜索" [ref=e89] [cursor=pointer]:
+            - /url: "#/search"
+          - link "友联" [ref=e94] [cursor=pointer]:
+            - /url: "#/links"
+          - link "关于" [ref=e99] [cursor=pointer]:
+            - /url: "#/about"
+      - generic [ref=e104]:
+        - paragraph [ref=e105]: © 2025 Kzure Lab 保留所有权利
+        - paragraph [ref=e106]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown

@@ -1,0 +1,270 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "返回首页" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: KZ.
+        - generic [ref=e7]: KZ. 手记
+      - navigation "主导航" [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+        - link "归档" [ref=e15] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "分类" [ref=e20] [cursor=pointer]:
+          - /url: "#/categories"
+        - link "标签" [ref=e27] [cursor=pointer]:
+          - /url: "#/tags"
+        - link "搜索" [ref=e32] [cursor=pointer]:
+          - /url: "#/search"
+        - link "友联" [ref=e37] [cursor=pointer]:
+          - /url: "#/links"
+        - link "关于" [ref=e42] [cursor=pointer]:
+          - /url: "#/about"
+      - generic [ref=e47]:
+        - button "打开搜索" [ref=e48] [cursor=pointer]
+        - button "选择主题" [ref=e53] [cursor=pointer]:
+          - generic [ref=e57]: 自动
+  - main [ref=e58]:
+    - generic [ref=e60]:
+      - generic [ref=e61]: Independent Notes
+      - heading "把想法写下来， 让它慢慢生长。" [level=1] [ref=e62]: 把想法写下来，让它慢慢生长。
+      - paragraph [ref=e63]: 这里是 Kzure 的自留地。写技术，也写技术之外的东西。没有算法推荐，没有信息流，只有按时间排列的字。
+      - generic [ref=e64]:
+        - link "浏览归档" [ref=e65] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "关于我" [ref=e68] [cursor=pointer]:
+          - /url: "#/about"
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: 精选文章
+          - generic [ref=e77]:
+            - link "精选 半导体与二极管：从PN结到整流电路 电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。 阅读" [ref=e78] [cursor=pointer]:
+              - /url: "#/post/class2-1"
+              - generic [ref=e79]: 精选
+              - heading "半导体与二极管：从PN结到整流电路" [level=3] [ref=e80]
+              - paragraph [ref=e81]: 电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。
+              - generic [ref=e82]: 阅读
+            - link "精选 认识低压断路器：结构原理、型号参数与选用方法 低压断路器（自动空气开关）完全指南：定义与功能、分类方法、DZ5-20 系列结构原理、热脱扣器与电磁脱扣器工作机制、技术参数表、五条选用原则及工程应用举例。 阅读" [ref=e85] [cursor=pointer]:
+              - /url: "#/post/class1-2"
+              - generic [ref=e86]: 精选
+              - heading "认识低压断路器：结构原理、型号参数与选用方法" [level=3] [ref=e87]
+              - paragraph [ref=e88]: 低压断路器（自动空气开关）完全指南：定义与功能、分类方法、DZ5-20 系列结构原理、热脱扣器与电磁脱扣器工作机制、技术参数表、五条选用原则及工程应用举例。
+              - generic [ref=e89]: 阅读
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - text: 最新文章
+            - generic [ref=e97]: 共 8 篇
+          - generic [ref=e98]:
+            - article [ref=e99]:
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - generic [ref=e102]: 文章
+                  - generic [ref=e106]: ·
+                  - time [ref=e107]: 2026年12月9日
+                - heading [level=2] [ref=e108]:
+                  - link "电子技术核心公式速查：二极管、三极管与放大电路" [ref=e109] [cursor=pointer]:
+                    - /url: "#/post/class2-2"
+                - paragraph [ref=e110]: 电子技术公式一页速查：半导体、二极管、稳压管、整流电路、三极管、静态工作点与放大倍数的核心公式、适用条件和易错点，考前复习与做题随手查。
+                - generic [ref=e111]:
+                  - generic [ref=e112]:
+                    - link "电子技术" [ref=e113] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                    - link "公式速查" [ref=e116] [cursor=pointer]:
+                      - /url: "#/tag/%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5"
+                    - link "复习" [ref=e119] [cursor=pointer]:
+                      - /url: "#/tag/%E5%A4%8D%E4%B9%A0"
+                  - link "阅读 电子技术核心公式速查：二极管、三极管与放大电路" [ref=e122] [cursor=pointer]:
+                    - /url: "#/post/class2-2"
+                    - text: 阅读全文
+            - article [ref=e125]:
+              - generic [ref=e126]:
+                - generic [ref=e127]:
+                  - generic [ref=e128]: 文章
+                  - generic [ref=e132]: ·
+                  - time [ref=e133]: 2026年12月8日
+                - heading [level=2] [ref=e134]:
+                  - link "半导体与二极管：从PN结到整流电路" [ref=e135] [cursor=pointer]:
+                    - /url: "#/post/class2-1"
+                - paragraph [ref=e136]: 电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - link "电子技术" [ref=e139] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                    - link "二极管" [ref=e142] [cursor=pointer]:
+                      - /url: "#/tag/%E4%BA%8C%E6%9E%81%E7%AE%A1"
+                    - link "三极管" [ref=e145] [cursor=pointer]:
+                      - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+                  - link "阅读 半导体与二极管：从PN结到整流电路" [ref=e148] [cursor=pointer]:
+                    - /url: "#/post/class2-1"
+                    - text: 阅读全文
+            - article [ref=e151]:
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e154]: 文章
+                  - generic [ref=e158]: ·
+                  - time [ref=e159]: 2026年12月7日
+                - heading [level=2] [ref=e160]:
+                  - link "复杂直流电路分析：支路电流法、戴维南与叠加定理" [ref=e161] [cursor=pointer]:
+                    - /url: "#/post/class1-5"
+                - paragraph [ref=e162]: 复杂直流电路三种经典解法：支路电流法的KCL/KVL列方程、戴维南定理的开路电压与等效电阻、叠加定理的电源置零规则，含典型例题与易错点。
+                - generic [ref=e163]:
+                  - generic [ref=e164]:
+                    - link "电路分析" [ref=e165] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90"
+                    - link "电工基础" [ref=e168] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "戴维南" [ref=e171] [cursor=pointer]:
+                      - /url: "#/tag/%E6%88%B4%E7%BB%B4%E5%8D%97"
+                  - link "阅读 复杂直流电路分析：支路电流法、戴维南与叠加定理" [ref=e174] [cursor=pointer]:
+                    - /url: "#/post/class1-5"
+                    - text: 阅读全文
+            - article [ref=e177]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - generic [ref=e180]: 文章
+                  - generic [ref=e184]: ·
+                  - time [ref=e185]: 2026年12月6日
+                - heading [level=2] [ref=e186]:
+                  - link "电阻的串联与并联：分压、分流与混联化简" [ref=e187] [cursor=pointer]:
+                    - /url: "#/post/class1-4"
+                - paragraph [ref=e188]: 电阻串并联完全指南：串联分压、并联分流的公式与推导，混联电路的化简步骤，等效电阻、功率分配规律与高频易错点，附典型例题。
+                - generic [ref=e189]:
+                  - generic [ref=e190]:
+                    - link "电工基础" [ref=e191] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "电阻" [ref=e194] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E9%98%BB"
+                    - link "电路化简" [ref=e197] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%8C%96%E7%AE%80"
+                  - link "阅读 电阻的串联与并联：分压、分流与混联化简" [ref=e200] [cursor=pointer]:
+                    - /url: "#/post/class1-4"
+                    - text: 阅读全文
+            - article [ref=e203]:
+              - generic [ref=e204]:
+                - generic [ref=e205]:
+                  - generic [ref=e206]: 文章
+                  - generic [ref=e210]: ·
+                  - time [ref=e211]: 2026年12月5日
+                - heading [level=2] [ref=e212]:
+                  - link "电路的基本概念：电流、电压与三大元件" [ref=e213] [cursor=pointer]:
+                    - /url: "#/post/class1-3"
+                - paragraph [ref=e214]: 电工基础入门：电路的组成与电路模型、电流电压电位与电功率、电阻电感电容三大无源元件的特性对比、理想电源的禁忌，含典型例题与自测题。
+                - generic [ref=e215]:
+                  - generic [ref=e216]:
+                    - link "电工基础" [ref=e217] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "电路概念" [ref=e220] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E6%A6%82%E5%BF%B5"
+                    - link "元器件" [ref=e223] [cursor=pointer]:
+                      - /url: "#/tag/%E5%85%83%E5%99%A8%E4%BB%B6"
+                  - link "阅读 电路的基本概念：电流、电压与三大元件" [ref=e226] [cursor=pointer]:
+                    - /url: "#/post/class1-3"
+                    - text: 阅读全文
+            - article [ref=e229]:
+              - generic [ref=e230]:
+                - generic [ref=e231]:
+                  - generic [ref=e232]: 文章
+                  - generic [ref=e236]: ·
+                  - time [ref=e237]: 2026年12月4日
+                - heading [level=2] [ref=e238]:
+                  - link "认识低压断路器：结构原理、型号参数与选用方法" [ref=e239] [cursor=pointer]:
+                    - /url: "#/post/class1-2"
+                - paragraph [ref=e240]: 低压断路器（自动空气开关）完全指南：定义与功能、分类方法、DZ5-20 系列结构原理、热脱扣器与电磁脱扣器工作机制、技术参数表、五条选用原则及工程应用举例。
+                - generic [ref=e241]:
+                  - generic [ref=e242]:
+                    - link "Markdown" [ref=e243] [cursor=pointer]:
+                      - /url: "#/tag/Markdown"
+                    - link "工厂电气" [ref=e246] [cursor=pointer]:
+                      - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+                    - link "低压断路器" [ref=e249] [cursor=pointer]:
+                      - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+                  - link "阅读 认识低压断路器：结构原理、型号参数与选用方法" [ref=e252] [cursor=pointer]:
+                    - /url: "#/post/class1-2"
+                    - text: 阅读全文
+              - img "认识低压断路器：结构原理、型号参数与选用方法" [ref=e256]
+          - navigation "分页" [ref=e257]:
+            - link "1" [ref=e258] [cursor=pointer]:
+              - /url: "#/"
+            - link "2" [ref=e259] [cursor=pointer]:
+              - /url: "#/page/2"
+            - link [ref=e260] [cursor=pointer]:
+              - /url: "#/page/2"
+      - complementary [ref=e263]:
+        - generic [ref=e264]:
+          - generic [ref=e265]: KZ
+          - heading "Kzure" [level=3] [ref=e266]
+          - paragraph [ref=e267]: 记录代码、设计与生活之间的缝隙
+          - link "了解更多" [ref=e268] [cursor=pointer]:
+            - /url: "#/about"
+        - generic [ref=e271]:
+          - heading "分类" [level=3] [ref=e272]
+          - list [ref=e275]:
+            - listitem [ref=e276]:
+              - link "技术 7" [ref=e277] [cursor=pointer]:
+                - /url: "#/category/%E6%8A%80%E6%9C%AF"
+                - generic [ref=e278]: 技术
+                - generic [ref=e279]: "7"
+            - listitem [ref=e280]:
+              - link "随笔 1" [ref=e281] [cursor=pointer]:
+                - /url: "#/category/%E9%9A%8F%E7%AC%94"
+                - generic [ref=e282]: 随笔
+                - generic [ref=e283]: "1"
+        - generic [ref=e284]:
+          - heading "标签" [level=3] [ref=e285]
+          - generic [ref=e289]:
+            - link "开始" [ref=e290] [cursor=pointer]:
+              - /url: "#/tag/%E5%BC%80%E5%A7%8B"
+            - link "独立开发" [ref=e291] [cursor=pointer]:
+              - /url: "#/tag/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91"
+            - link "Markdown" [ref=e292] [cursor=pointer]:
+              - /url: "#/tag/Markdown"
+            - link "工厂电气" [ref=e293] [cursor=pointer]:
+              - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+        - generic [ref=e294]:
+          - heading "最近更新" [level=3] [ref=e295]
+          - list [ref=e299]:
+            - listitem [ref=e300]:
+              - link "电子技术核心公式速查：二极管、三极管与放大电路" [ref=e301] [cursor=pointer]:
+                - /url: "#/post/class2-2"
+              - time [ref=e303]: 2026年12月
+            - listitem [ref=e304]:
+              - link "半导体与二极管：从PN结到整流电路" [ref=e305] [cursor=pointer]:
+                - /url: "#/post/class2-1"
+              - time [ref=e307]: 2026年12月
+            - listitem [ref=e308]:
+              - link "复杂直流电路分析：支路电流法、戴维南与叠加定理" [ref=e309] [cursor=pointer]:
+                - /url: "#/post/class1-5"
+              - time [ref=e311]: 2026年12月
+            - listitem [ref=e312]:
+              - link "电阻的串联与并联：分压、分流与混联化简" [ref=e313] [cursor=pointer]:
+                - /url: "#/post/class1-4"
+              - time [ref=e315]: 2026年12月
+            - listitem [ref=e316]:
+              - link "电路的基本概念：电流、电压与三大元件" [ref=e317] [cursor=pointer]:
+                - /url: "#/post/class1-3"
+              - time [ref=e319]: 2026年12月
+  - contentinfo [ref=e320]:
+    - generic [ref=e321]:
+      - generic [ref=e322]:
+        - generic [ref=e323]:
+          - generic [ref=e324]: KZ.
+          - paragraph [ref=e325]: 记录代码、设计与生活之间的缝隙
+        - navigation "页脚导航" [ref=e326]:
+          - link "首页" [ref=e327] [cursor=pointer]:
+            - /url: "#/"
+          - link "归档" [ref=e333] [cursor=pointer]:
+            - /url: "#/archive"
+          - link "分类" [ref=e338] [cursor=pointer]:
+            - /url: "#/categories"
+          - link "标签" [ref=e345] [cursor=pointer]:
+            - /url: "#/tags"
+          - link "搜索" [ref=e350] [cursor=pointer]:
+            - /url: "#/search"
+          - link "友联" [ref=e355] [cursor=pointer]:
+            - /url: "#/links"
+          - link "关于" [ref=e360] [cursor=pointer]:
+            - /url: "#/about"
+      - generic [ref=e365]:
+        - paragraph [ref=e366]: © 2025 Kzure Lab 保留所有权利
+        - paragraph [ref=e367]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown

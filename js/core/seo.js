@@ -104,7 +104,9 @@ export function updateSEO({ title, description, keywords, path = '/', image, typ
   const fullTitle = title ? `${title} | ${s.title || 'KZ. 手记'}` : (s.title || 'KZ. 手记');
   const desc = description || s.description || '';
   const kw = [...new Set([...(keywords || []), ...(s.keywords || [])])].join(', ');
-  const url = absolute(`/${String(path).replace(/^\//, '')}`);
+  // 站点使用 hash 路由，规范 URL 需带 # 前缀，避免爬虫误判为不存在的路径
+  const cleanPath = String(path).replace(/^\//, '');
+  const url = cleanPath ? `${absolute('/')}#/${cleanPath}` : absolute('/');
   const img = absolute(image || s.ogImage || s.cover || '');
 
   document.title = fullTitle;
@@ -133,7 +135,7 @@ export function updateSEO({ title, description, keywords, path = '/', image, typ
 export function seoHome() {
   const s = site();
   updateSEO({
-    title: '',
+    title: s.seoTitle || '',
     description: s.description || '',
     keywords: s.keywords || [],
     path: '/'
@@ -172,7 +174,7 @@ export function seoPost(post, wordCount = 0) {
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': absolute(`/#/post/${post.id}`)
+      '@id': `${absolute('/')}#/post/${post.id}`
     },
     keywords: keywords.join(', '),
     articleSection: (post.categories || []).join(', '),
@@ -201,11 +203,14 @@ function breadcrumbLd(items) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: items.map((item, idx) => ({
-      '@type': 'ListItem',
-      position: idx + 1,
-      name: item.name,
-      item: absolute(`/${String(item.path).replace(/^\//, '')}`)
-    }))
+    itemListElement: items.map((item, idx) => {
+      const clean = String(item.path).replace(/^\//, '');
+      return {
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: item.name,
+        item: clean ? `${absolute('/')}#/${clean}` : absolute('/')
+      };
+    })
   };
 }
