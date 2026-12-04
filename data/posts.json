@@ -24,7 +24,20 @@
       "categories": ["技术"],
       "tags": ["Markdown", "工厂电气"],
       "featured": true,
-      "cover": ""
+      "cover": "./assets/top/class1-1.png"
+    },
+    {
+      "id": "class1-2",
+      "title": "认识低压断路器FU",
+      "date": "2026-12-4",
+      "updated": "2026-12-4",
+      "type": "md",
+      "file": "content/posts/class1-2.md",
+      "summary": "从头开始讲解工厂常见基础电气控制",
+      "categories": ["技术"],
+      "tags": ["Markdown", "工厂电气"],
+      "featured": true,
+      "cover": "./assets/top/class1-2.png"
     }
     
   ]
