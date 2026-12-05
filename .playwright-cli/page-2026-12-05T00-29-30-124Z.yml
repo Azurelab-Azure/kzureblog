@@ -1,0 +1,328 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "返回首页" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: KZ.
+        - generic [ref=e7]: KZ. Notes
+      - navigation "主导航" [ref=e8]:
+        - link "Posts" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+        - link "Archive" [ref=e14] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "Tags" [ref=e19] [cursor=pointer]:
+          - /url: "#/tags"
+        - link "Categories" [ref=e24] [cursor=pointer]:
+          - /url: "#/categories"
+        - link "About" [ref=e31] [cursor=pointer]:
+          - /url: "#/about"
+        - link "Links" [ref=e36] [cursor=pointer]:
+          - /url: "#/links"
+        - link "Guestbook" [ref=e41] [cursor=pointer]:
+          - /url: "#/guestbook"
+        - link "Bookmarks" [ref=e46] [cursor=pointer]:
+          - /url: "#/bookmarks"
+      - generic [ref=e50]:
+        - button "切换语言" [ref=e51] [cursor=pointer]:
+          - generic [ref=e52]: 中
+        - button "打开搜索" [ref=e53] [cursor=pointer]
+        - button "选择主题" [ref=e58] [cursor=pointer]:
+          - generic [ref=e62]: 自动
+  - main [ref=e63]:
+    - generic [ref=e65]:
+      - generic [ref=e66]: Independent Notes
+      - heading "Write it down, let it grow." [level=1] [ref=e67]: Write it down,let it grow.
+      - paragraph [ref=e68]: This is Kzure's corner of the web. Writing about tech and everything beyond. No algorithms, no feed — just words in chronological order. Welcome around.
+      - generic [ref=e69]:
+        - link "Archive" [ref=e70] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "About" [ref=e73] [cursor=pointer]:
+          - /url: "#/about"
+    - generic [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]: Featured Posts
+          - generic [ref=e82]:
+            - 'link "Featured Semiconductors and Diodes: From PN Junction to Rectifiers Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridge rectifiers, transistor states and amplifier fundamentals. Read more" [ref=e83] [cursor=pointer]':
+              - /url: "#/post/class2-1"
+              - generic [ref=e84]: Featured
+              - 'heading "Semiconductors and Diodes: From PN Junction to Rectifiers" [level=3] [ref=e85]'
+              - paragraph [ref=e86]: "Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridge rectifiers, transistor states and amplifier fundamentals."
+              - generic [ref=e87]: Read more
+            - 'link "Featured Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters and five selection rules. Read more" [ref=e90] [cursor=pointer]':
+              - /url: "#/post/class1-2"
+              - generic [ref=e91]: Featured
+              - 'heading "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection" [level=3] [ref=e92]'
+              - paragraph [ref=e93]: "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters and five selection rules."
+              - generic [ref=e94]: Read more
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - text: Latest Posts
+            - generic [ref=e102]: 9 posts
+          - generic [ref=e103]:
+            - article [ref=e104]:
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: 文章
+                  - generic [ref=e111]: ·
+                  - time [ref=e112]: 2026年12月9日
+                - heading [level=2] [ref=e113]:
+                  - 'link "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers" [ref=e114] [cursor=pointer]':
+                    - /url: "#/post/class2-2"
+                - paragraph [ref=e115]: A one-page quick reference of electronics formulas covering semiconductors, diodes, zener diodes, rectifiers, transistor…
+                - generic [ref=e116]:
+                  - generic [ref=e117]:
+                    - link "Electronics" [ref=e118] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                    - link "Formula Sheet" [ref=e121] [cursor=pointer]:
+                      - /url: "#/tag/%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5"
+                    - link "Review" [ref=e124] [cursor=pointer]:
+                      - /url: "#/tag/%E5%A4%8D%E4%B9%A0"
+                  - 'link "阅读 Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers" [ref=e127] [cursor=pointer]':
+                    - /url: "#/post/class2-2"
+                    - text: Read more
+            - article [ref=e130]:
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - generic [ref=e133]: 文章
+                  - generic [ref=e137]: ·
+                  - time [ref=e138]: 2026年12月8日
+                - heading [level=2] [ref=e139]:
+                  - 'link "Semiconductors and Diodes: From PN Junction to Rectifiers" [ref=e140] [cursor=pointer]':
+                    - /url: "#/post/class2-1"
+                - paragraph [ref=e141]: "Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridg…"
+                - generic [ref=e142]:
+                  - generic [ref=e143]:
+                    - link "Electronics" [ref=e144] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                    - link "Diode" [ref=e147] [cursor=pointer]:
+                      - /url: "#/tag/%E4%BA%8C%E6%9E%81%E7%AE%A1"
+                    - link "Transistor" [ref=e150] [cursor=pointer]:
+                      - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+                  - 'link "阅读 Semiconductors and Diodes: From PN Junction to Rectifiers" [ref=e153] [cursor=pointer]':
+                    - /url: "#/post/class2-1"
+                    - text: Read more
+            - article [ref=e156]:
+              - generic [ref=e157]:
+                - generic [ref=e158]:
+                  - generic [ref=e159]: 文章
+                  - generic [ref=e163]: ·
+                  - time [ref=e164]: 2026年12月7日
+                - heading [level=2] [ref=e165]:
+                  - 'link "Complex DC Circuit Analysis: Branch Current, Thevenin and Superposition" [ref=e166] [cursor=pointer]':
+                    - /url: "#/post/class1-5"
+                - paragraph [ref=e167]: "Three classic methods for complex DC circuits: branch current method with KCL/KVL, Thevenin theorem with open-circuit vo…"
+                - generic [ref=e168]:
+                  - generic [ref=e169]:
+                    - link "Circuit Analysis" [ref=e170] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90"
+                    - link "Electrical Basics" [ref=e173] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "Thevenin" [ref=e176] [cursor=pointer]:
+                      - /url: "#/tag/%E6%88%B4%E7%BB%B4%E5%8D%97"
+                  - 'link "阅读 Complex DC Circuit Analysis: Branch Current, Thevenin and Superposition" [ref=e179] [cursor=pointer]':
+                    - /url: "#/post/class1-5"
+                    - text: Read more
+            - article [ref=e182]:
+              - generic [ref=e183]:
+                - generic [ref=e184]:
+                  - generic [ref=e185]: 文章
+                  - generic [ref=e189]: ·
+                  - time [ref=e190]: 2026年12月6日
+                - heading [level=2] [ref=e191]:
+                  - 'link "Resistors in Series and Parallel: Voltage and Current Division" [ref=e192] [cursor=pointer]':
+                    - /url: "#/post/class1-4"
+                - paragraph [ref=e193]: "A complete guide to series and parallel resistors: formulas and derivations, mixed-circuit simplification, equivalent re…"
+                - generic [ref=e194]:
+                  - generic [ref=e195]:
+                    - link "Electrical Basics" [ref=e196] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "Resistor" [ref=e199] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E9%98%BB"
+                    - link "Simplification" [ref=e202] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%8C%96%E7%AE%80"
+                  - 'link "阅读 Resistors in Series and Parallel: Voltage and Current Division" [ref=e205] [cursor=pointer]':
+                    - /url: "#/post/class1-4"
+                    - text: Read more
+            - article [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - generic [ref=e211]: 文章
+                  - generic [ref=e215]: ·
+                  - time [ref=e216]: 2026年12月5日
+                - heading [level=2] [ref=e217]:
+                  - 'link "Circuit Basics: Current, Voltage and Three Key Components" [ref=e218] [cursor=pointer]':
+                    - /url: "#/post/class1-3"
+                - paragraph [ref=e219]: "Introductory electrical engineering: circuit composition, current, voltage, potential and power, the three passive compo…"
+                - generic [ref=e220]:
+                  - generic [ref=e221]:
+                    - link "Electrical Basics" [ref=e222] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                    - link "Circuit Concepts" [ref=e225] [cursor=pointer]:
+                      - /url: "#/tag/%E7%94%B5%E8%B7%AF%E6%A6%82%E5%BF%B5"
+                    - link "Components" [ref=e228] [cursor=pointer]:
+                      - /url: "#/tag/%E5%85%83%E5%99%A8%E4%BB%B6"
+                  - 'link "阅读 Circuit Basics: Current, Voltage and Three Key Components" [ref=e231] [cursor=pointer]':
+                    - /url: "#/post/class1-3"
+                    - text: Read more
+            - article [ref=e234]:
+              - generic [ref=e235]:
+                - generic [ref=e236]:
+                  - generic [ref=e237]: 文章
+                  - generic [ref=e241]: ·
+                  - time [ref=e242]: 2026年12月4日
+                - heading [level=2] [ref=e243]:
+                  - 'link "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection" [ref=e244] [cursor=pointer]':
+                    - /url: "#/post/class1-2"
+                - paragraph [ref=e245]: "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tri…"
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - link "Factory Electrical" [ref=e248] [cursor=pointer]:
+                      - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+                    - link "Circuit Breaker" [ref=e251] [cursor=pointer]:
+                      - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+                    - link "Low Voltage" [ref=e254] [cursor=pointer]:
+                      - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+                  - 'link "阅读 Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection" [ref=e257] [cursor=pointer]':
+                    - /url: "#/post/class1-2"
+                    - text: Read more
+              - img "认识低压断路器：结构原理、型号参数与选用方法" [ref=e261]
+          - navigation "分页" [ref=e262]:
+            - link "1" [ref=e263] [cursor=pointer]:
+              - /url: "#/"
+            - link "2" [ref=e264] [cursor=pointer]:
+              - /url: "#/page/2"
+            - link [ref=e265] [cursor=pointer]:
+              - /url: "#/page/2"
+      - complementary [ref=e268]:
+        - generic [ref=e269]:
+          - generic [ref=e270]: KZ
+          - heading "Kzure" [level=3] [ref=e271]
+          - paragraph [ref=e272]: 记录代码、设计与生活之间的缝隙
+          - link "了解更多" [ref=e273] [cursor=pointer]:
+            - /url: "#/about"
+        - generic [ref=e276]:
+          - heading "分类" [level=3] [ref=e277]
+          - list [ref=e280]:
+            - listitem [ref=e281]:
+              - link "电子技术 2" [ref=e282] [cursor=pointer]:
+                - /url: "#/category/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                - generic [ref=e283]: 电子技术
+                - generic [ref=e284]: "2"
+            - listitem [ref=e285]:
+              - link "电工基础 3" [ref=e286] [cursor=pointer]:
+                - /url: "#/category/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                - generic [ref=e287]: 电工基础
+                - generic [ref=e288]: "3"
+            - listitem [ref=e289]:
+              - link "工厂电气 3" [ref=e290] [cursor=pointer]:
+                - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+                - generic [ref=e291]: 工厂电气
+                - generic [ref=e292]: "3"
+            - listitem [ref=e293]:
+              - link "开发 1" [ref=e294] [cursor=pointer]:
+                - /url: "#/category/%E5%BC%80%E5%8F%91"
+                - generic [ref=e295]: 开发
+                - generic [ref=e296]: "1"
+            - listitem [ref=e297]:
+              - link "随笔 0" [ref=e298] [cursor=pointer]:
+                - /url: "#/category/%E9%9A%8F%E7%AC%94"
+                - generic [ref=e299]: 随笔
+                - generic [ref=e300]: "0"
+            - listitem [ref=e301]:
+              - link "公告 0" [ref=e302] [cursor=pointer]:
+                - /url: "#/category/%E5%85%AC%E5%91%8A"
+                - generic [ref=e303]: 公告
+                - generic [ref=e304]: "0"
+        - generic [ref=e305]:
+          - heading "标签" [level=3] [ref=e306]
+          - generic [ref=e310]:
+            - link "开始" [ref=e311] [cursor=pointer]:
+              - /url: "#/tag/%E5%BC%80%E5%A7%8B"
+            - link "独立开发" [ref=e312] [cursor=pointer]:
+              - /url: "#/tag/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91"
+            - link "静态站点" [ref=e313] [cursor=pointer]:
+              - /url: "#/tag/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9"
+            - link "工厂电气" [ref=e314] [cursor=pointer]:
+              - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - link "低压电器" [ref=e315] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+            - link "低压断路器" [ref=e316] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+            - link "电器分类" [ref=e317] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%99%A8%E5%88%86%E7%B1%BB"
+            - link "熔断器" [ref=e318] [cursor=pointer]:
+              - /url: "#/tag/%E7%86%94%E6%96%AD%E5%99%A8"
+            - link "电工基础" [ref=e319] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+            - link "电路概念" [ref=e320] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E6%A6%82%E5%BF%B5"
+            - link "元器件" [ref=e321] [cursor=pointer]:
+              - /url: "#/tag/%E5%85%83%E5%99%A8%E4%BB%B6"
+            - link "电阻" [ref=e322] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E9%98%BB"
+            - link "电路化简" [ref=e323] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%8C%96%E7%AE%80"
+            - link "电路分析" [ref=e324] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90"
+            - link "戴维南" [ref=e325] [cursor=pointer]:
+              - /url: "#/tag/%E6%88%B4%E7%BB%B4%E5%8D%97"
+            - link "电子技术" [ref=e326] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+            - link "二极管" [ref=e327] [cursor=pointer]:
+              - /url: "#/tag/%E4%BA%8C%E6%9E%81%E7%AE%A1"
+            - link "三极管" [ref=e328] [cursor=pointer]:
+              - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+            - link "公式速查" [ref=e329] [cursor=pointer]:
+              - /url: "#/tag/%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5"
+            - link "复习" [ref=e330] [cursor=pointer]:
+              - /url: "#/tag/%E5%A4%8D%E4%B9%A0"
+        - generic [ref=e331]:
+          - heading "最近更新" [level=3] [ref=e332]
+          - list [ref=e336]:
+            - listitem [ref=e337]:
+              - link "电子技术核心公式速查：二极管、三极管与放大电路" [ref=e338] [cursor=pointer]:
+                - /url: "#/post/class2-2"
+              - time [ref=e340]: 2026年12月
+            - listitem [ref=e341]:
+              - link "半导体与二极管：从PN结到整流电路" [ref=e342] [cursor=pointer]:
+                - /url: "#/post/class2-1"
+              - time [ref=e344]: 2026年12月
+            - listitem [ref=e345]:
+              - link "复杂直流电路分析：支路电流法、戴维南与叠加定理" [ref=e346] [cursor=pointer]:
+                - /url: "#/post/class1-5"
+              - time [ref=e348]: 2026年12月
+            - listitem [ref=e349]:
+              - link "电阻的串联与并联：分压、分流与混联化简" [ref=e350] [cursor=pointer]:
+                - /url: "#/post/class1-4"
+              - time [ref=e352]: 2026年12月
+            - listitem [ref=e353]:
+              - link "电路的基本概念：电流、电压与三大元件" [ref=e354] [cursor=pointer]:
+                - /url: "#/post/class1-3"
+              - time [ref=e356]: 2026年12月
+  - contentinfo [ref=e357]:
+    - generic [ref=e358]:
+      - generic [ref=e359]:
+        - generic [ref=e360]:
+          - generic [ref=e361]: KZ.
+          - paragraph [ref=e362]: Notes between code, design and life
+        - navigation "页脚导航" [ref=e363]:
+          - link "Posts" [ref=e364] [cursor=pointer]:
+            - /url: "#/"
+          - link "Archive" [ref=e369] [cursor=pointer]:
+            - /url: "#/archive"
+          - link "Tags" [ref=e374] [cursor=pointer]:
+            - /url: "#/tags"
+          - link "Categories" [ref=e379] [cursor=pointer]:
+            - /url: "#/categories"
+          - link "About" [ref=e386] [cursor=pointer]:
+            - /url: "#/about"
+          - link "Links" [ref=e391] [cursor=pointer]:
+            - /url: "#/links"
+          - link "Guestbook" [ref=e396] [cursor=pointer]:
+            - /url: "#/guestbook"
+          - link "Bookmarks" [ref=e401] [cursor=pointer]:
+            - /url: "#/bookmarks"
+      - generic [ref=e405]:
+        - paragraph [ref=e406]: © 2026 Kzure Lab All rights reserved
+        - paragraph [ref=e407]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown

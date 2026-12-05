@@ -1,0 +1,7 @@
+[    1418ms] [INFO] %c[KZ. 手记] 开发者接口已就绪 color:#c2410c;font-weight:bold 
+__kz.device.list() 查看档位 · __forceDevice("phone") 强制预览 · __clearDevice() 恢复 @ http://localhost:8765/js/core/device.js:81
+[    1599ms] [ERROR] 应用启动失败： ReferenceError: hero is not defined
+    at renderHome (http://localhost:8765/js/views/home.js:75:48)
+    at Router.resolve (http://localhost:8765/js/core/router.js:65:23)
+    at Router.start (http://localhost:8765/js/core/router.js:74:10)
+    at boot (http://localhost:8765/js/app.js:219:12) @ http://localhost:8765/js/app.js:221

@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "返回首页" [ref=e5] [cursor=pointer]:
+          - /url: "#/"
+          - generic [ref=e6]: KZ.
+          - generic [ref=e7]: KZ. Notes
+        - navigation "主导航" [ref=e8]:
+          - link "Posts" [ref=e9] [cursor=pointer]:
+            - /url: "#/"
+          - link "Archive" [ref=e14] [cursor=pointer]:
+            - /url: "#/archive"
+          - link "Tags" [ref=e19] [cursor=pointer]:
+            - /url: "#/tags"
+          - link "Categories" [ref=e24] [cursor=pointer]:
+            - /url: "#/categories"
+          - link "About" [ref=e31] [cursor=pointer]:
+            - /url: "#/about"
+          - link "Links" [ref=e36] [cursor=pointer]:
+            - /url: "#/links"
+          - link "Guestbook" [ref=e41] [cursor=pointer]:
+            - /url: "#/guestbook"
+          - link "Bookmarks" [ref=e46] [cursor=pointer]:
+            - /url: "#/bookmarks"
+    - main [ref=e50]:
+      - article [ref=e51]:
+        - generic [ref=e52]:
+          - navigation [ref=e53]:
+            - link "Home" [ref=e54] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e57] [cursor=pointer]:
+              - /url: "#/archive"
+            - generic [ref=e60]: "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection"
+          - generic [ref=e61]: 文章
+          - 'heading "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection" [level=1] [ref=e65]'
+          - paragraph [ref=e66]: "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters and five selection rules."
+          - generic [ref=e67]: Article body is original; titles and summaries follow the selected language.
+          - generic [ref=e71]:
+            - time [ref=e76]: 2026年12月4日
+            - generic [ref=e77]: 18 分钟
+            - generic [ref=e81]: Kzure
+          - generic [ref=e85]:
+            - link "Factory Electrical" [ref=e86] [cursor=pointer]:
+              - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - generic [ref=e89]: Factory Electrical
+            - link "Circuit Breaker" [ref=e92] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+            - link "Low Voltage" [ref=e95] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+        - generic [ref=e98]:
+          - blockquote [ref=e99]:
+            - paragraph [ref=e100]: The low-voltage circuit breaker is an important component in electrical control courses, usually the first or second device in a circuit.Understand its structure, models and functions to make confident selections in practice.
+          - heading "1. Definition" [level=2] [ref=e101]
+          - heading "Basic concept" [level=3] [ref=e102]
+          - paragraph [ref=e103]:
+            - text: A
+            - strong [ref=e104]: low-voltage circuit breaker
+            - text: is a power device used in power systems to
+            - strong [ref=e105]: protect power lines
+            - text: and
+            - strong [ref=e106]: electrical equipment
+            - text: .
+          - paragraph [ref=e107]:
+            - text: Also called an
+            - strong [ref=e108]: automatic air switch
+            - text: or
+            - strong [ref=e109]: air circuit breaker
+            - text: ", it is a common distribution device in low-voltage distribution lines and factory electrical control equipment, combining"
+            - strong [ref=e110]: control
+            - text: and
+            - strong [ref=e111]: multiple protection
+            - text: "functions:"
+          - list [ref=e112]:
+            - listitem [ref=e113]: Under normal conditions, it switches circuits infrequently and controls small-capacity motors;
+            - listitem [ref=e114]:
+              - text: When
+              - strong [ref=e115]: short circuit, overload or undervoltage
+              - text: faults occur, it automatically cuts off the faulty circuit to protect lines and equipment.
+          - blockquote [ref=e116]:
+            - paragraph [ref=e117]: A breaker does not need component replacement after tripping — it can be reclosed after the fault is cleared. This is its advantage over fuses.
+          - heading "2. Functions and classification" [level=2] [ref=e118]
+          - table [ref=e120]:
+            - rowgroup [ref=e121]:
+              - row [ref=e122]:
+                - columnheader "Classification method" [ref=e123]
+                - columnheader "Categories" [ref=e124]
+            - rowgroup [ref=e125]:
+              - row [ref=e126]:
+                - cell "By arc-extinguishing medium" [ref=e127]
+                - cell "Air circuit breakers, vacuum circuit breakers" [ref=e128]
+              - row [ref=e129]:
+                - cell "By protection performance" [ref=e130]
+                - cell "Non-selective and selective types" [ref=e131]
+              - row [ref=e132]:
+                - cell "By operation" [ref=e133]
+                - cell "Manual, powered and energy-storage operation" [ref=e134]
+              - row [ref=e135]:
+                - cell "By number of poles" [ref=e136]
+                - cell "Single-pole, two-pole, three-pole and four-pole" [ref=e137]
+              - row [ref=e138]:
+                - cell "By installation" [ref=e139]
+                - cell "Fixed, plug-in and withdrawable" [ref=e140]
+              - row [ref=e141]:
+                - cell "By application" [ref=e142]
+                - cell "Distribution, motor protection, leakage protection and other load (e.g. lighting) breakers" [ref=e143]
+          - heading "Symbols" [level=3] [ref=e144]
+          - list [ref=e145]:
+            - listitem [ref=e146]:
+              - text: "Letter symbol:"
+              - strong [ref=e147]: QF
+          - paragraph [ref=e148]:
+            - img "Low-voltage circuit breaker" [ref=e149]
+          - blockquote [ref=e150]:
+            - paragraph [ref=e151]:
+              - text: "Graphic symbol:"
+              - img "Circuit breaker symbol" [ref=e152]
+          - heading "3. Structure and working principle" [level=2] [ref=e153]
+          - paragraph [ref=e154]: "Taking the DZ5-20 series as an example:"
+          - list [ref=e155]:
+            - listitem [ref=e156]:
+              - strong [ref=e157]: External structure
+              - text: ": opening button, closing button, incoming terminals, outgoing terminals, nameplate (housing)."
+            - listitem [ref=e158]:
+              - strong [ref=e159]: Internal structure
+              - text: ": thermal trip, thermal trip current adjustment device, electromagnetic trip, contact system, arc chute and operating mechanism."
+          - heading "Working principle" [level=3] [ref=e160]
+          - paragraph [ref=e161]:
+            - text: The DZ5-20 has
+            - strong [ref=e162]: 3 main contacts
+            - text: ","
+            - strong [ref=e163]: 1 auxiliary normally-open contact
+            - text: and
+            - strong [ref=e164]: 1 auxiliary normally-close contact
+            - text: .
+          - paragraph [ref=e165]: "The 3 main contacts are connected in series in the three-phase main circuit:"
+          - list [ref=e166]:
+            - listitem [ref=e167]:
+              - text: Press the green
+              - strong [ref=e168]: "\"ON\""
+              - text: button to close the circuit;
+            - listitem [ref=e169]:
+              - text: Press the red
+              - strong [ref=e170]: "\"OFF\""
+              - text: button to open the circuit.
+          - paragraph [ref=e171]: "Three protection functions are performed by different trips:"
+          - list [ref=e172]:
+            - listitem [ref=e173]:
+              - strong [ref=e174]: Overload protection (thermal trip)
+              - text: ": The setting current is adjustable. On overload, the thermal element heats up, the bimetal bends, and the lever pushes the latch to open the contacts."
+            - listitem [ref=e175]:
+              - strong [ref=e176]: Short-circuit protection (electromagnetic trip)
+              - text: ": Its instantaneous trip setting is adjustable. Factory setting is generally"
+              - strong [ref=e177]: 10 times the rated current
+              - text: . On short circuit, the electromagnetic force pulls in the armature and opens the contacts instantly.
+            - listitem [ref=e178]:
+              - strong [ref=e179]: Undervoltage / no-voltage protection (undervoltage trip)
+              - text: ": When the trip voltage is absent or too low, the breaker cannot be closed."
+          - blockquote [ref=e180]:
+            - paragraph [ref=e181]:
+              - text: "Memory tip:"
+              - strong [ref=e182]: Thermal trip handles overload (slow), electromagnetic trip handles short circuit (instant), undervoltage trip handles abnormal voltage.
+          - heading "4. Technical parameters" [level=2] [ref=e183]
+          - paragraph [ref=e184]:
+            - text: "Key parameters:"
+            - strong [ref=e185]: rated voltage, rated current and rated short-circuit breaking capacity
+            - text: .
+          - paragraph [ref=e186]: "DZ5-20 series (from textbook table 1-5):"
+          - list [ref=e187]:
+            - listitem [ref=e188]:
+              - strong [ref=e189]: Rated voltage
+              - text: ": 380V AC / 220V DC"
+            - listitem [ref=e190]:
+              - strong [ref=e191]: Main contact rated current
+              - text: ": 20A"
+            - listitem [ref=e192]:
+              - strong [ref=e193]: Poles
+              - text: ": 3-pole / 2-pole"
+          - table [ref=e195]:
+            - rowgroup [ref=e196]:
+              - row [ref=e197]:
+                - columnheader "Trip type" [ref=e198]
+                - columnheader "Model" [ref=e199]
+                - columnheader "Setting current" [ref=e200]
+            - rowgroup [ref=e201]:
+              - row [ref=e202]:
+                - cell "Compound" [ref=e203]
+                - cell "DZ5-20/330, DZ5-20/230" [ref=e204]
+                - cell "Thermal setting 0.15–1.00A (multi-step)" [ref=e205]
+              - row [ref=e206]:
+                - cell "Electromagnetic" [ref=e207]
+                - cell "DZ5-20/320, DZ5-20/220" [ref=e208]
+                - cell "Instantaneous 1.50–20.00A" [ref=e209]
+              - row [ref=e210]:
+                - cell "Thermal" [ref=e211]
+                - cell "DZ5-20/310, DZ5-20/210" [ref=e212]
+                - cell "Thermal setting 1.50–20.00A" [ref=e213]
+              - row [ref=e214]:
+                - cell "No trip" [ref=e215]
+                - cell "DZ5-20/300, DZ5-20/200" [ref=e216]
+                - cell "Used as a switch only" [ref=e217]
+          - blockquote [ref=e218]:
+            - paragraph [ref=e219]:
+              - text: The electromagnetic instantaneous setting is
+              - strong [ref=e220]: 8–12 times the thermal setting
+              - text: (factory set to 10 times).
+          - heading "5. Selection principles" [level=2] [ref=e221]
+          - list [ref=e222]:
+            - listitem [ref=e223]:
+              - strong [ref=e224]: Rated voltage and current
+              - text: must not be less than the normal working voltage and calculated load current.
+            - listitem [ref=e225]:
+              - strong [ref=e226]: Thermal trip setting
+              - text: should equal the rated current of the controlled load.
+            - listitem [ref=e227]:
+              - strong [ref=e228]: Electromagnetic instantaneous setting
+              - text: "must exceed the peak current in normal operation. For motor control:"
+              - code [ref=e229]: Iz ≥ K·Ist
+              - text: (K = 1.5–1.7, Ist = motor starting current).
+            - listitem [ref=e230]:
+              - strong [ref=e231]: Undervoltage trip rated voltage
+              - text: should equal the line rated voltage.
+            - listitem [ref=e232]:
+              - strong [ref=e233]: Ultimate breaking capacity
+              - text: must not be less than the maximum short-circuit current.
+          - heading "6. Self-test" [level=2] [ref=e234]
+          - list [ref=e235]:
+            - listitem [ref=e236]: Why is a circuit breaker described as combining control and multiple protection?
+          - group [ref=e237]:
+            - generic "Answer" [ref=e238]
+          - list [ref=e239]:
+            - listitem [ref=e240]: What protection do thermal and electromagnetic trips provide, and how do their speeds differ?
+          - group [ref=e241]:
+            - generic "Answer" [ref=e242]
+          - list [ref=e243]:
+            - listitem [ref=e244]: For a motor with rated current 11.6A, what thermal setting should be used?
+          - group [ref=e245]:
+            - generic "Answer" [ref=e246]
+          - list [ref=e247]:
+            - listitem [ref=e248]: Why must breaking capacity exceed the maximum short-circuit current?
+          - group [ref=e249]:
+            - generic "Answer" [ref=e250]
+          - separator [ref=e251]
+          - paragraph [ref=e252]: That's all for this issue. Next time we continue with low-voltage apparatus. By and happy.
+          - separator [ref=e253]
+          - list [ref=e254]:
+            - listitem [ref=e255]:
+              - strong [ref=e256]: Copyright
+              - text: ": © 2026 Kzure Lab. All rights reserved."
+            - listitem [ref=e257]:
+              - strong [ref=e258]: Usage
+              - text: ": For research. Questions to chzurelab@outlook.com"
+            - listitem [ref=e259]:
+              - strong [ref=e260]: Links
+              - text: ": www.codegin.top"
+        - generic [ref=e267]:
+          - heading "Related Posts" [level=2] [ref=e268]
+          - generic [ref=e272]:
+            - 'link "工厂电气 Low-Voltage vs High-Voltage Electrical Apparatus: Classification and Selection First lesson in factory electrical control: the boundary bet…" [ref=e273] [cursor=pointer]':
+              - /url: "#/post/class1-1"
+              - generic [ref=e274]: 工厂电气
+              - strong [ref=e275]: "Low-Voltage vs High-Voltage Electrical Apparatus: Classification and Selection"
+              - generic [ref=e276]: "First lesson in factory electrical control: the boundary bet…"
+            - 'link "工厂电气 Understanding Fuses: Structure, Parameters and Selection A complete guide to fuses (FU): definition, types, structure…" [ref=e277] [cursor=pointer]':
+              - /url: "#/post/class1-6"
+              - generic [ref=e278]: 工厂电气
+              - strong [ref=e279]: "Understanding Fuses: Structure, Parameters and Selection"
+              - generic [ref=e280]: "A complete guide to fuses (FU): definition, types, structure…"
+        - navigation [ref=e281]:
+          - link [ref=e282] [cursor=pointer]:
+            - /url: "#/post/class1-1"
+            - generic [ref=e283]: Previous
+            - strong [ref=e286]: "Low-Voltage vs High-Voltage Electrical Apparatus: Classification and Selection"
+          - link [ref=e287] [cursor=pointer]:
+            - /url: "#/post/class1-3"
+            - generic [ref=e288]: Next
+            - strong [ref=e291]: "Circuit Basics: Current, Voltage and Three Key Components"
+    - contentinfo [ref=e292]:
+      - generic [ref=e293]:
+        - generic [ref=e294]:
+          - generic [ref=e295]:
+            - generic [ref=e296]: KZ.
+            - paragraph [ref=e297]: Notes between code, design and life
+          - navigation "页脚导航" [ref=e298]:
+            - link "Posts" [ref=e299] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e304] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "Tags" [ref=e309] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "Categories" [ref=e314] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "About" [ref=e321] [cursor=pointer]:
+              - /url: "#/about"
+            - link "Links" [ref=e326] [cursor=pointer]:
+              - /url: "#/links"
+            - link "Guestbook" [ref=e331] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "Bookmarks" [ref=e336] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e340]:
+          - paragraph [ref=e341]: © 2026 Kzure Lab All rights reserved
+          - paragraph [ref=e342]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown
+  - toolbar "Quick actions" [ref=e343]:
+    - button "Search" [ref=e344] [cursor=pointer]
+    - button "Language" [ref=e348] [cursor=pointer]
+    - button "Choose theme" [ref=e353] [cursor=pointer]
+    - button "Back to top" [ref=e357] [cursor=pointer]
+    - generic [aria-hidden] [ref=e360]: ⋮⋮

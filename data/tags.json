@@ -1,24 +1,104 @@
 {
   "tags": [
-    { "name": "开始", "slug": "start" },
-    { "name": "独立开发", "slug": "indie" },
-    { "name": "静态站点", "slug": "static-site" },
-    { "name": "工厂电气", "slug": "factory-electrical" },
-    { "name": "低压电器", "slug": "low-voltage" },
-    { "name": "低压断路器", "slug": "circuit-breaker" },
-    { "name": "电器分类", "slug": "classification" },
-    { "name": "熔断器", "slug": "fuse" },
-    { "name": "电工基础", "slug": "electrical-basic" },
-    { "name": "电路概念", "slug": "circuit-concept" },
-    { "name": "元器件", "slug": "component" },
-    { "name": "电阻", "slug": "resistor" },
-    { "name": "电路化简", "slug": "simplify" },
-    { "name": "电路分析", "slug": "circuit-analysis" },
-    { "name": "戴维南", "slug": "thevenin" },
-    { "name": "电子技术", "slug": "electronics" },
-    { "name": "二极管", "slug": "diode" },
-    { "name": "三极管", "slug": "transistor" },
-    { "name": "公式速查", "slug": "formula" },
-    { "name": "复习", "slug": "review" }
+    {
+      "name": "开始",
+      "nameEn": "Start",
+      "slug": "start"
+    },
+    {
+      "name": "独立开发",
+      "nameEn": "Indie Dev",
+      "slug": "indie"
+    },
+    {
+      "name": "静态站点",
+      "nameEn": "Static Site",
+      "slug": "static-site"
+    },
+    {
+      "name": "工厂电气",
+      "nameEn": "Factory Electrical",
+      "slug": "factory-electrical"
+    },
+    {
+      "name": "低压电器",
+      "nameEn": "Low Voltage",
+      "slug": "low-voltage"
+    },
+    {
+      "name": "低压断路器",
+      "nameEn": "Circuit Breaker",
+      "slug": "circuit-breaker"
+    },
+    {
+      "name": "电器分类",
+      "nameEn": "Classification",
+      "slug": "classification"
+    },
+    {
+      "name": "熔断器",
+      "nameEn": "Fuse",
+      "slug": "fuse"
+    },
+    {
+      "name": "电工基础",
+      "nameEn": "Electrical Basics",
+      "slug": "electrical-basic"
+    },
+    {
+      "name": "电路概念",
+      "nameEn": "Circuit Concepts",
+      "slug": "circuit-concept"
+    },
+    {
+      "name": "元器件",
+      "nameEn": "Components",
+      "slug": "component"
+    },
+    {
+      "name": "电阻",
+      "nameEn": "Resistor",
+      "slug": "resistor"
+    },
+    {
+      "name": "电路化简",
+      "nameEn": "Simplification",
+      "slug": "simplify"
+    },
+    {
+      "name": "电路分析",
+      "nameEn": "Circuit Analysis",
+      "slug": "circuit-analysis"
+    },
+    {
+      "name": "戴维南",
+      "nameEn": "Thevenin",
+      "slug": "thevenin"
+    },
+    {
+      "name": "电子技术",
+      "nameEn": "Electronics",
+      "slug": "electronics"
+    },
+    {
+      "name": "二极管",
+      "nameEn": "Diode",
+      "slug": "diode"
+    },
+    {
+      "name": "三极管",
+      "nameEn": "Transistor",
+      "slug": "transistor"
+    },
+    {
+      "name": "公式速查",
+      "nameEn": "Formula Sheet",
+      "slug": "formula"
+    },
+    {
+      "name": "复习",
+      "nameEn": "Review",
+      "slug": "review"
+    }
   ]
 }

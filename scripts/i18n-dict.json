@@ -1,0 +1,101 @@
+{
+  "posts": {
+    "hello-kz": {
+      "titleEn": "Hello, KZ. Notes: Birth of a Static Blog",
+      "summaryEn": "How a static blog was built from scratch: no backend, data in JSON, posts in Markdown, and how minimal vanilla HTML/CSS/JS powers archives, categories, tags and search."
+    },
+    "class1-1": {
+      "titleEn": "Low-Voltage vs High-Voltage Apparatus: Classification and Selection",
+      "summaryEn": "First lesson in factory electrical control: the boundary between low and high voltage, and a systematic classification of common electrical apparatus by purpose and operation."
+    },
+    "class1-2": {
+      "titleEn": "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection",
+      "summaryEn": "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters, five selection rules and engineering examples."
+    },
+    "class1-3": {
+      "titleEn": "Circuit Basics: Current, Voltage and Three Key Components",
+      "summaryEn": "Introductory electrical engineering: circuit composition, current, voltage, potential and power, the three passive components and ideal sources, with examples and self-tests."
+    },
+    "class1-4": {
+      "titleEn": "Resistors in Series and Parallel: Voltage and Current Division",
+      "summaryEn": "A complete guide to series and parallel resistors: formulas, mixed-circuit simplification, equivalent resistance, power distribution and common pitfalls, with examples."
+    },
+    "class1-5": {
+      "titleEn": "Complex DC Circuit Analysis: Branch Current, Thevenin and Superposition",
+      "summaryEn": "Three classic methods for complex DC circuits: branch current with KCL/KVL, Thevenin's theorem with open-circuit voltage and equivalent resistance, and superposition."
+    },
+    "class1-6": {
+      "titleEn": "Understanding Fuses: Structure, Parameters and Selection",
+      "summaryEn": "A complete guide to fuses (FU): definition, types, structure and the Joule-heating principle, time-current characteristics, parameters, eight selection rules and breaker comparison."
+    },
+    "class2-1": {
+      "titleEn": "Semiconductors and Diodes: From PN Junction to Rectifiers",
+      "summaryEn": "Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridge rectifiers, transistor states and amplifiers."
+    },
+    "class2-2": {
+      "titleEn": "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers",
+      "summaryEn": "A one-page quick reference of electronics formulas covering semiconductors, diodes, zeners, rectifiers, transistors, quiescent points and amplifier gain."
+    }
+  },
+  "keywords": {
+    "电子技术公式": "Electronics formulas",
+    "二极管公式": "Diode formula",
+    "三极管": "Transistor",
+    "静态工作点": "Quiescent point",
+    "放大倍数": "Amplification factor",
+    "整流电路": "Rectifier circuit",
+    "速查表": "Cheat sheet",
+    "半导体": "Semiconductor",
+    "二极管": "Diode",
+    "PN结": "PN junction",
+    "稳压二极管": "Zener diode",
+    "放大电路": "Amplifier circuit",
+    "支路电流法": "Branch current method",
+    "戴维南定理": "Thevenin theorem",
+    "叠加定理": "Superposition theorem",
+    "基尔霍夫定律": "Kirchhoff laws",
+    "复杂电路": "Complex circuit",
+    "最大功率传输": "Maximum power transfer",
+    "电阻串联": "Series resistor",
+    "电阻并联": "Parallel resistor",
+    "混联电路": "Mixed circuit",
+    "分压公式": "Voltage divider",
+    "分流公式": "Current divider",
+    "等效电阻": "Equivalent resistance",
+    "电路基础": "Circuit basics",
+    "电流": "Current",
+    "电压": "Voltage",
+    "电位": "Potential",
+    "电功率": "Electric power",
+    "电感": "Inductor",
+    "电容": "Capacitor",
+    "理想电源": "Ideal source",
+    "熔断器": "Fuse",
+    "FU": "FU",
+    "熔体": "Fuse element",
+    "短路保护": "Short-circuit protection",
+    "安秒特性": "Time-current characteristic",
+    "反时限": "Inverse time",
+    "快速熔断器": "Fast-acting fuse",
+    "低压电器": "Low-voltage apparatus",
+    "低压断路器": "Low-voltage circuit breaker",
+    "自动空气开关": "Automatic air switch",
+    "DZ5-20": "DZ5-20",
+    "热脱扣器": "Thermal trip",
+    "电磁脱扣器": "Electromagnetic trip",
+    "过载保护": "Overload protection",
+    "电气控制": "Electrical control",
+    "高压电器": "High-voltage apparatus",
+    "工厂电气控制": "Factory electrical control",
+    "电器分类": "Apparatus classification",
+    "配电电器": "Distribution apparatus",
+    "控制电器": "Control apparatus",
+    "选型": "Selection",
+    "静态博客": "Static blog",
+    "无服务端": "Serverless",
+    "JSON": "JSON",
+    "Markdown": "Markdown",
+    "原生 JavaScript": "Vanilla JavaScript",
+    "独立开发": "Indie development"
+  }
+}

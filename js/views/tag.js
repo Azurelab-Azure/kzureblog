@@ -3,20 +3,23 @@
  */
 
 import { store } from '../core/store.js';
+import { t, pick } from '../core/i18n.js';
 import { setMain } from '../ui/layout.js';
 import { pageHeader, postList, breadcrumb, sidebar } from '../ui/components.js';
 
 export function renderTag(params) {
   const name = params.name;
   const posts = store.getPostsByTag(name);
+  const tag = store.tags.find((t) => t.name === name);
+  const label = tag ? pick(tag, 'name', 'nameEn') : name || '';
 
   setMain(`
     ${breadcrumb([
-      { label: '首页', href: '#/' },
-      { label: '标签', href: '#/tags' },
-      { label: name || '' }
+      { label: t('label.home'), href: '#/' },
+      { label: t('label.tags'), href: '#/tags' },
+      { label: label }
     ])}
-    ${pageHeader(`# ${name || ''}`, `标签「${name || ''}」下的全部文章`, 'tag')}
+    ${pageHeader(`# ${label}`, `${label} · ${t('label.allArticles')}`, 'tag')}
     <div class="content-layout">
       <div class="content-primary">
         ${postList(posts)}

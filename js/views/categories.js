@@ -5,6 +5,7 @@
 import { store } from '../core/store.js';
 import { icon } from '../core/icons.js';
 import { escapeHtml } from '../core/utils.js';
+import { t, pick } from '../core/i18n.js';
 import { setMain } from '../ui/layout.js';
 import { pageHeader, sidebar } from '../ui/components.js';
 
@@ -24,8 +25,8 @@ export function renderCategories() {
         <div class="tax-card-index">${String(gi + 1).padStart(2, '0')}</div>
         <div class="tax-card-icon">${icon(cat.icon || 'folder', 26)}</div>
         <div class="tax-card-body">
-          <h3>${escapeHtml(cat.name)}<span class="tax-count">${cat.count} 篇</span></h3>
-          <p>${escapeHtml(cat.description || '')}</p>
+          <h3>${escapeHtml(pick(cat, 'name', 'nameEn'))}<span class="tax-count">${cat.count} ${t('label.articles')}</span></h3>
+          <p>${escapeHtml(pick(cat, 'description', 'descriptionEn'))}</p>
         </div>
         <div class="tax-card-arrow">${icon('arrow-right', 20)}</div>
       </a>`).join('');
@@ -36,10 +37,10 @@ export function renderCategories() {
         <div class="category-group-head">
           <div class="category-group-icon">${icon(group.icon || 'layers', 22)}</div>
           <div class="category-group-text">
-            <h2>${escapeHtml(group.name)}<span class="tax-count">${groupCount} 篇</span></h2>
-            <p>${escapeHtml(group.description || '')}</p>
+            <h2>${escapeHtml(pick(group, 'name', 'nameEn'))}<span class="tax-count">${groupCount} ${t('label.articles')}</span></h2>
+            <p>${escapeHtml(pick(group, 'description', 'descriptionEn'))}</p>
           </div>
-          <a class="category-group-link" href="#/group/${encodeURIComponent(group.name)}">查看组合 ${icon('arrow-right', 16)}</a>
+          <a class="category-group-link" href="#/group/${encodeURIComponent(group.name)}">${t('action.viewGroup')} ${icon('arrow-right', 16)}</a>
         </div>
         <div class="tax-grid">${cards}</div>
       </section>`;
@@ -50,14 +51,14 @@ export function renderCategories() {
     ? `<section class="category-group">
         <div class="category-group-head">
           <div class="category-group-icon">${icon('folder', 22)}</div>
-          <div class="category-group-text"><h2>其他</h2><p>暂未归入任何组合的分类</p></div>
+          <div class="category-group-text"><h2>${t('group.other')}</h2><p>${t('group.otherSub')}</p></div>
         </div>
         <div class="tax-grid">${orphans.map((cat) => `
           <a class="tax-card" href="#/category/${encodeURIComponent(cat.name)}">
             <div class="tax-card-icon">${icon(cat.icon || 'folder', 26)}</div>
             <div class="tax-card-body">
-              <h3>${escapeHtml(cat.name)}<span class="tax-count">${cat.count} 篇</span></h3>
-              <p>${escapeHtml(cat.description || '')}</p>
+              <h3>${escapeHtml(pick(cat, 'name', 'nameEn'))}<span class="tax-count">${cat.count} ${t('label.articles')}</span></h3>
+              <p>${escapeHtml(pick(cat, 'description', 'descriptionEn'))}</p>
             </div>
             <div class="tax-card-arrow">${icon('arrow-right', 20)}</div>
           </a>`).join('')}</div>
@@ -65,7 +66,7 @@ export function renderCategories() {
     : '';
 
   setMain(`
-    ${pageHeader('分类', `共 ${stats.length} 个分类，按组合归类浏览`, 'grid')}
+    ${pageHeader(t('page.categories.title'), t('page.categories.sub', { n: stats.length }), 'grid')}
     <div class="content-layout">
       <div class="content-primary">
         ${groupHtml}

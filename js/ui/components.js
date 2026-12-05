@@ -5,30 +5,35 @@
 import { icon } from '../core/icons.js';
 import { escapeHtml, formatDate, truncate } from '../core/utils.js';
 import { store } from '../core/store.js';
+import { t, pick } from '../core/i18n.js';
 
 /** 文章类型对应的图标与文字 */
 const TYPE_META = {
-  md: { icon: 'file-text', label: '文章' },
-  html: { icon: 'layers', label: 'HTML' },
-  video: { icon: 'video', label: '视频' },
-  music: { icon: 'music', label: '音乐' }
+  md: { icon: 'file-text', key: 'type.md' },
+  html: { icon: 'layers', key: 'type.html' },
+  video: { icon: 'video', key: 'type.video' },
+  music: { icon: 'music', key: 'type.music' }
 };
 
 export function typeMeta(type) {
-  return TYPE_META[type] || TYPE_META.md;
+  const meta = TYPE_META[type] || TYPE_META.md;
+  return { icon: meta.icon, label: t(meta.key) };
 }
 
 /** 标签胶囊 */
 export function tagChip(name, link = true) {
   if (!name) return '';
-  if (!link) return `<span class="chip chip-static">${icon('hash', 13)}${escapeHtml(name)}</span>`;
-  return `<a class="chip" href="#/tag/${encodeURIComponent(name)}">${icon('hash', 13)}${escapeHtml(name)}</a>`;
+  const label = store.tags.find((tag) => tag.name === name) ? pick(store.tags.find((tag) => tag.name === name), 'name', 'nameEn') : name;
+  if (!link) return `<span class="chip chip-static">${icon('hash', 13)}${escapeHtml(label)}</span>`;
+  return `<a class="chip" href="#/tag/${encodeURIComponent(name)}">${icon('hash', 13)}${escapeHtml(label)}</a>`;
 }
 
 /** 分类胶囊 */
 export function categoryChip(name) {
   if (!name) return '';
-  return `<a class="chip chip-category" href="#/category/${encodeURIComponent(name)}">${icon('folder', 13)}${escapeHtml(name)}</a>`;
+  const cat = store.categories.find((c) => c.name === name);
+  const label = cat ? pick(cat, 'name', 'nameEn') : name;
+  return `<a class="chip chip-category" href="#/category/${encodeURIComponent(name)}">${icon('folder', 13)}${escapeHtml(label)}</a>`;
 }
 
 /** 文章卡片 */
@@ -46,11 +51,11 @@ export function postCard(post) {
           <span class="meta-dot">·</span>
           <time datetime="${escapeHtml(post.date)}">${formatDate(post.date)}</time>
         </div>
-        <h2 class="post-card-title"><a href="#/post/${encodeURIComponent(post.id)}">${escapeHtml(post.title)}</a></h2>
-        <p class="post-card-summary">${escapeHtml(truncate(post.summary, 120))}</p>
+        <h2 class="post-card-title"><a href="#/post/${encodeURIComponent(post.id)}">${escapeHtml(pick(post, 'title', 'titleEn'))}</a></h2>
+        <p class="post-card-summary">${escapeHtml(truncate(pick(post, 'summary', 'summaryEn'), 120))}</p>
         <div class="post-card-footer">
           <div class="post-card-tags">${tags}</div>
-          <a class="read-more" href="#/post/${encodeURIComponent(post.id)}" aria-label="阅读 ${escapeHtml(post.title)}">阅读全文 ${icon('arrow-right', 16)}</a>
+          <a class="read-more" href="#/post/${encodeURIComponent(post.id)}" aria-label="${t('action.readMore')} ${escapeHtml(pick(post, 'title', 'titleEn'))}">${t('action.readMore')} ${icon('arrow-right', 16)}</a>
         </div>
       </div>
       ${cover}
@@ -59,12 +64,12 @@ export function postCard(post) {
 
 /** 文章列表（可选是否显示卡片序号） */
 export function postList(posts) {
-  if (!posts || !posts.length) return emptyState('这里还没有文章');
+  if (!posts || !posts.length) return emptyState(t('label.noPosts'));
   return `<div class="post-list">${posts.map(postCard).join('')}</div>`;
 }
 
 /** 空状态 */
-export function emptyState(text = '暂无内容') {
+export function emptyState(text = t('label.noContent')) {
   return `<div class="empty-state">${icon('file-text', 36)}<p>${escapeHtml(text)}</p></div>`;
 }
 
@@ -76,7 +81,7 @@ export function pagination(current, total, basePath) {
     const active = i === current ? ' active' : '';
     pages.push(`<a class="page-link${active}" href="#${basePath}${i === 1 ? '' : '/page/' + i}">${i}</a>`);
   }
-  return `<nav class="pagination" aria-label="分页">${pages.join('')}</nav>`;
+  return `<nav class="pagination" aria-label="${t('label.pagination')}">${pages.join('')}</nav>`;
 }
 
 /** 页面标题区 */
@@ -99,7 +104,7 @@ export function sidebarAbout() {
       <div class="widget-avatar">KZ</div>
       <h3>${escapeHtml(site?.name || '')}</h3>
       <p>${escapeHtml(site?.subtitle || '')}</p>
-      <a class="widget-link" href="#/about">了解更多 ${icon('arrow-right', 14)}</a>
+      <a class="widget-link" href="#/about">${t('label.learnMore')} ${icon('arrow-right', 14)}</a>
     </div>`;
 }
 
@@ -108,7 +113,7 @@ export function sidebarCategories() {
   const stats = store.categoryStats();
   return `
     <div class="widget">
-      <h3 class="widget-title">${icon('folder', 16)}分类</h3>
+      <h3 class="widget-title">${icon('folder', 16)}${t('label.categoriesWidget')}</h3>
       <ul class="widget-list">
         ${stats.map((cat) => `<li><a href="#/category/${encodeURIComponent(cat.name)}"><span>${escapeHtml(cat.name)}</span><span class="count">${cat.count}</span></a></li>`).join('')}
       </ul>
@@ -121,7 +126,7 @@ export function sidebarTags() {
   const max = Math.max(...stats.map((t) => t.count), 1);
   return `
     <div class="widget">
-      <h3 class="widget-title">${icon('tag', 16)}标签</h3>
+      <h3 class="widget-title">${icon('tag', 16)}${t('label.tagsWidget')}</h3>
       <div class="tag-cloud">
         ${stats.map((tag) => {
           const scale = 0.85 + (tag.count / max) * 0.4;
@@ -136,7 +141,7 @@ export function sidebarRecent() {
   const recent = store.posts.slice(0, 5);
   return `
     <div class="widget">
-      <h3 class="widget-title">${icon('clock', 16)}最近更新</h3>
+      <h3 class="widget-title">${icon('clock', 16)}${t('label.recentWidget')}</h3>
       <ul class="widget-list recent-list">
         ${recent.map((post) => `<li><a href="#/post/${encodeURIComponent(post.id)}"><span>${escapeHtml(post.title)}</span></a><time>${formatDate(post.date, false)}</time></li>`).join('')}
       </ul>
@@ -155,13 +160,13 @@ export function mediaPlayer(post) {
   if (post.type === 'video') {
     const poster = media.poster ? ` poster="${escapeHtml(media.poster)}"` : '';
     return `<div class="media-player">
-      <video controls preload="metadata"${poster} src="${escapeHtml(media.src)}">您的浏览器不支持视频播放。</video>
+      <video controls preload="metadata"${poster} src="${escapeHtml(media.src)}">${t('label.videoUnsupported')}</video>
     </div>`;
   }
   if (post.type === 'music') {
     return `<div class="media-player media-audio">
       <div class="audio-art">${icon('music', 36)}</div>
-      <audio controls preload="metadata" src="${escapeHtml(media.src)}">您的浏览器不支持音频播放。</audio>
+      <audio controls preload="metadata" src="${escapeHtml(media.src)}">${t('label.audioUnsupported')}</audio>
     </div>`;
   }
   return '';

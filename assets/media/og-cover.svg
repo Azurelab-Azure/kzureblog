@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf9f6"/>
+      <stop offset="0.5" stop-color="#f7f2e6"/>
+      <stop offset="1" stop-color="#f3ead6"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9561f"/>
+      <stop offset="1" stop-color="#a33408"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- 右侧装饰：抽象电路/芯片图形 -->
+  <g opacity="0.12" fill="#c2410c" transform="translate(860, 120)">
+    <rect x="0" y="0" width="220" height="220" rx="24" fill="none" stroke="#c2410c" stroke-width="10"/>
+    <circle cx="110" cy="110" r="60" fill="none" stroke="#c2410c" stroke-width="10"/>
+    <path d="M110 20v180M20 110h180" stroke="#c2410c" stroke-width="10"/>
+    <circle cx="110" cy="110" r="18"/>
+  </g>
+
+  <!-- 品牌标识 -->
+  <rect x="72" y="72" width="88" height="88" rx="18" fill="url(#brand)"/>
+  <text x="116" y="132" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">KZ</text>
+
+  <!-- 网站名 -->
+  <text x="180" y="132" font-family="'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#24231f">KZ. 手记</text>
+
+  <!-- 主标语 -->
+  <text x="72" y="290" font-family="'Microsoft YaHei', sans-serif" font-size="62" font-weight="700" fill="#24231f">把想法写下来，</text>
+  <text x="72" y="375" font-family="'Microsoft YaHei', sans-serif" font-size="62" font-weight="700" fill="#24231f">让它慢慢生长。</text>
+
+  <!-- 网站介绍 -->
+  <text x="72" y="450" font-family="'Microsoft YaHei', sans-serif" font-size="26" fill="#5c5950">电气控制 · 电子技术 · 前端开发 · 独立建站</text>
+  <text x="72" y="492" font-family="'Microsoft YaHei', sans-serif" font-size="22" fill="#918d80">Kzure 的个人技术博客 — 学习笔记与实践经验</text>
+
+  <!-- 底部网址 -->
+  <text x="72" y="570" font-family="Arial, sans-serif" font-size="20" fill="#918d80">azurelab-azure.github.io/kzureblog</text>
+
+  <!-- 边框 -->
+  <rect x="24" y="24" width="1152" height="582" rx="12" fill="none" stroke="#c2410c" stroke-opacity="0.18" stroke-width="2"/>
+</svg>

@@ -2,32 +2,95 @@
   "groups": [
     {
       "name": "电气技术",
+      "nameEn": "Electrical Tech",
       "slug": "electrical",
       "description": "从电路基础到工厂电器的系统学习",
+      "descriptionEn": "From circuit basics to factory electrical apparatus",
       "icon": "target",
-      "categories": ["电工基础", "工厂电气", "电子技术"]
+      "categories": [
+        "电工基础",
+        "工厂电气",
+        "电子技术"
+      ]
     },
     {
       "name": "创作与记录",
+      "nameEn": "Creation & Notes",
       "slug": "creation",
       "description": "写代码、写想法，也写生活",
+      "descriptionEn": "Writing code, ideas and life",
       "icon": "pen",
-      "categories": ["开发", "随笔"]
+      "categories": [
+        "开发",
+        "随笔"
+      ]
     },
     {
       "name": "站点信息",
+      "nameEn": "Site Info",
       "slug": "site",
       "description": "博客公告与更新说明",
+      "descriptionEn": "Blog announcements and updates",
       "icon": "info",
-      "categories": ["公告"]
+      "categories": [
+        "公告"
+      ]
     }
   ],
   "categories": [
-    { "name": "电子技术", "slug": "electronics", "group": "电气技术", "icon": "layers", "description": "半导体、二极管、三极管与放大电路" },
-    { "name": "电工基础", "slug": "electrical-basic", "group": "电气技术", "icon": "book", "description": "电路概念、串并联与复杂电路分析" },
-    { "name": "工厂电气", "slug": "factory-electrical", "group": "电气技术", "icon": "target", "description": "低压电器、断路器、熔断器等控制元件" },
-    { "name": "开发", "slug": "development", "group": "创作与记录", "icon": "code", "description": "前端、建站与开发实践" },
-    { "name": "随笔", "slug": "essay", "group": "创作与记录", "icon": "pen", "description": "想法、日记与不成体系的文字" },
-    { "name": "公告", "slug": "notice", "group": "站点信息", "icon": "info", "description": "博客更新、公告与说明" }
+    {
+      "name": "电子技术",
+      "nameEn": "Electronics",
+      "slug": "electronics",
+      "group": "电气技术",
+      "icon": "layers",
+      "description": "半导体、二极管、三极管与放大电路",
+      "descriptionEn": "Semiconductors, diodes, transistors and amplifiers"
+    },
+    {
+      "name": "电工基础",
+      "nameEn": "Electrical Basics",
+      "slug": "electrical-basic",
+      "group": "电气技术",
+      "icon": "book",
+      "description": "电路概念、串并联与复杂电路分析",
+      "descriptionEn": "Circuit concepts, series/parallel and complex circuit analysis"
+    },
+    {
+      "name": "工厂电气",
+      "nameEn": "Factory Electrical",
+      "slug": "factory-electrical",
+      "group": "电气技术",
+      "icon": "target",
+      "description": "低压电器、断路器、熔断器等控制元件",
+      "descriptionEn": "Low-voltage apparatus, breakers, fuses and control components"
+    },
+    {
+      "name": "开发",
+      "nameEn": "Development",
+      "slug": "development",
+      "group": "创作与记录",
+      "icon": "code",
+      "description": "前端、建站与开发实践",
+      "descriptionEn": "Frontend, web building and development practice"
+    },
+    {
+      "name": "随笔",
+      "nameEn": "Essays",
+      "slug": "essay",
+      "group": "创作与记录",
+      "icon": "pen",
+      "description": "想法、日记与不成体系的文字",
+      "descriptionEn": "Thoughts, diaries and unstructured writing"
+    },
+    {
+      "name": "公告",
+      "nameEn": "Announcements",
+      "slug": "notice",
+      "group": "站点信息",
+      "icon": "info",
+      "description": "博客更新、公告与说明",
+      "descriptionEn": "Blog updates, announcements and notes"
+    }
   ]
 }

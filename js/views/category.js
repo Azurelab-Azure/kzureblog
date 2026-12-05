@@ -5,6 +5,7 @@
 import { store } from '../core/store.js';
 import { icon } from '../core/icons.js';
 import { escapeHtml } from '../core/utils.js';
+import { t, pick } from '../core/i18n.js';
 import { setMain } from '../ui/layout.js';
 import { pageHeader, postList, breadcrumb, sidebar } from '../ui/components.js';
 
@@ -15,18 +16,18 @@ export function renderCategory(params) {
   const group = store.getGroupOfCategory(name);
 
   const crumbs = [
-    { label: '首页', href: '#/' },
-    { label: '分类', href: '#/categories' }
+    { label: t('label.home'), href: '#/' },
+    { label: t('label.categories'), href: '#/categories' }
   ];
-  if (group) crumbs.push({ label: group.name, href: `#/group/${encodeURIComponent(group.name)}` });
-  crumbs.push({ label: name || '' });
+  if (group) crumbs.push({ label: pick(group, 'name', 'nameEn'), href: `#/group/${encodeURIComponent(group.name)}` });
+  crumbs.push({ label: cat ? pick(cat, 'name', 'nameEn') : name || '' });
 
   setMain(`
     ${breadcrumb(crumbs)}
-    ${pageHeader(name || '分类', cat?.description || `分类「${name || ''}」下的全部文章`, cat?.icon || 'folder')}
+    ${pageHeader(cat ? pick(cat, 'name', 'nameEn') : name || t('label.categories'), cat ? pick(cat, 'description', 'descriptionEn') : '', cat?.icon || 'folder')}
     <div class="content-layout">
       <div class="content-primary">
-        ${posts.length ? `<div class="group-summary"><span>${icon('layers', 15)}共 ${posts.length} 篇文章</span></div>` : ''}
+        ${posts.length ? `<div class="group-summary"><span>${icon('layers', 15)}${posts.length} ${t('label.articles')}</span></div>` : ''}
         ${postList(posts)}
       </div>
       ${sidebar()}

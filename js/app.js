@@ -9,7 +9,9 @@ import { icon } from './core/icons.js';
 import { initTheme, setTheme, cycleTheme, currentPref, current as currentTheme, THEME_OPTIONS } from './core/theme.js';
 import { initDevice, exposeDevAPI } from './core/device.js';
 import { initSEO, seoHome, seoPost, seoPage } from './core/seo.js';
-import { renderShell, renderHeader, highlightNav, updateThemeButton } from './ui/layout.js';
+import { initI18n, toggleLang, setLang, lang } from './core/i18n.js';
+import { renderShell, rerenderCurrent } from './ui/layout.js';
+import { renderDocks, highlightDockNav } from './ui/dock.js';
 import { renderHome } from './views/home.js';
 import { renderPost } from './views/post.js';
 import { renderArchive } from './views/archive.js';
@@ -20,37 +22,33 @@ import { renderTags } from './views/tags.js';
 import { renderTag } from './views/tag.js';
 import { renderLinks } from './views/links.js';
 import { renderAbout } from './views/about.js';
+import { renderGuestbook } from './views/guestbook.js';
+import { renderBookmarks } from './views/bookmarks.js';
 import { renderSearch } from './views/search.js';
 import { renderNotFound } from './views/notfound.js';
 
 /** 绑定全局交互事件 */
 function bindEvents() {
-  // 主题选择菜单
   document.addEventListener('click', (event) => {
-    const themeBtn = event.target.closest('#theme-toggle');
-    if (themeBtn) {
-      const menu = document.getElementById('theme-menu');
-      const willOpen = menu.hidden;
-      menu.hidden = !willOpen;
-      themeBtn.setAttribute('aria-expanded', String(willOpen));
+    // 悬浮功能坞：语言 / 搜索 / 主题 / 返回顶部
+    const langBtn = event.target.closest('#dock-lang, #lang-toggle');
+    if (langBtn) {
+      toggleLang();
+      renderDocks();
+      rerenderCurrent();
       return;
     }
-
-    const themeOption = event.target.closest('[data-theme-option]');
-    if (themeOption) {
-      setTheme(themeOption.dataset.themeOption);
-      document.getElementById('theme-menu').hidden = true;
-      document.getElementById('theme-toggle').setAttribute('aria-expanded', 'false');
+    if (event.target.closest('#dock-search')) {
+      router.navigate('/search');
       return;
     }
-
-    if (!event.target.closest('.theme-picker')) {
-      const menu = document.getElementById('theme-menu');
-      if (menu && !menu.hidden) {
-        menu.hidden = true;
-        const btn = document.getElementById('theme-toggle');
-        if (btn) btn.setAttribute('aria-expanded', 'false');
-      }
+    if (event.target.closest('#dock-top')) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    if (event.target.closest('#dock-theme')) {
+      cycleTheme();
+      return;
     }
 
     // 代码复制
@@ -73,35 +71,6 @@ function bindEvents() {
       return;
     }
 
-    // 搜索按钮
-    const searchBtn = event.target.closest('#search-toggle');
-    if (searchBtn) {
-      router.navigate('/search');
-      return;
-    }
-
-    // 移动端菜单
-    const menuBtn = event.target.closest('#menu-toggle');
-    if (menuBtn) {
-      document.getElementById('site-nav').classList.toggle('open');
-      return;
-    }
-
-    // 点击导航链接后关闭移动菜单
-    const navLink = event.target.closest('.nav-link');
-    if (navLink) {
-      document.getElementById('site-nav').classList.remove('open');
-    }
-  });
-
-  // 返回顶部
-  const backToTop = document.getElementById('back-to-top');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 400) backToTop.classList.add('show');
-    else backToTop.classList.remove('show');
-  }, { passive: true });
-  backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   // 键盘快捷键：Ctrl/⌘ + K 打开搜索
@@ -158,8 +127,10 @@ function applySeo(path) {
     '/archive': ['归档', '按时间与月份整理的全部文章'],
     '/categories': ['分类', '按主题浏览全部文章分类'],
     '/tags': ['标签', '通过标签快速找到相关文章'],
-    '/links': ['友联', '友情链接与相关站点'],
+    '/links': ['友情链接', '友情链接与相关站点'],
     '/about': ['关于', `关于 ${site.name || '本站'} 与这个博客的故事`],
+    '/guestbook': ['留言板', '留下你的想法，一起交流'],
+    '/bookmarks': ['网站收藏', '日常喜欢用的网站与工具'],
     '/search': ['搜索', '在全部文章中搜索关键词']
   };
 
@@ -197,8 +168,14 @@ function applySeo(path) {
 async function boot() {
   try {
     initTheme();
+    initI18n();
     initDevice();
     exposeDevAPI({
+      lang: {
+        get: lang,
+        set: setLang,
+        toggle: toggleLang
+      },
       theme: {
         list: () => THEME_OPTIONS.map((t) => t.value),
         get: currentPref,
@@ -210,6 +187,7 @@ async function boot() {
     await store.init();
     initSEO();
     renderShell();
+    renderDocks();
 
     // 注册路由
     router
@@ -224,6 +202,8 @@ async function boot() {
       .on('/tag/:name', renderTag)
       .on('/links', renderLinks)
       .on('/about', renderAbout)
+      .on('/guestbook', renderGuestbook)
+      .on('/bookmarks', renderBookmarks)
       .on('/search', renderSearch)
       .fallback(renderNotFound);
 
@@ -231,7 +211,7 @@ async function boot() {
       // 渲染前可在此处理加载态
     };
     router.afterRender = (path) => {
-      highlightNav(path);
+      highlightDockNav(path);
       applySeo(path);
     };
 

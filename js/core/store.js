@@ -5,6 +5,7 @@
 
 import { fetchJSON, fetchText } from './http.js';
 import { sortByDateDesc, groupBy, getYearMonth, getYear } from './utils.js';
+import { lang } from './i18n.js';
 
 class Store {
   constructor() {
@@ -15,17 +16,19 @@ class Store {
     this.groups = [];
     this.tags = [];
     this.links = null;
+    this.bookmarks = null;
     this.about = null;
   }
 
   /** 并行加载全部索引文件 */
   async init() {
-    const [site, postsData, categoriesData, tagsData, links, about] = await Promise.all([
+    const [site, postsData, categoriesData, tagsData, links, bookmarks, about] = await Promise.all([
       fetchJSON('data/site.json'),
       fetchJSON('data/posts.json'),
       fetchJSON('data/categories.json'),
       fetchJSON('data/tags.json'),
       fetchJSON('data/links.json'),
+      fetchJSON('data/bookmarks.json'),
       fetchJSON('data/about.json')
     ]);
     this.site = site;
@@ -34,6 +37,7 @@ class Store {
     this.groups = categoriesData.groups || [];
     this.tags = tagsData.tags || [];
     this.links = links;
+    this.bookmarks = bookmarks;
     this.about = about;
     this.ready = true;
     return this;
@@ -44,10 +48,12 @@ class Store {
     return this.posts.find((post) => post.id === id) || null;
   }
 
-  /** 读取文章正文（Markdown 或 HTML） */
+  /** 读取文章正文：按当前语言选择中文/英文文件，图片路径共用 */
   getPostContent(post) {
-    if (!post || !post.file) return Promise.resolve('');
-    return fetchText(post.file);
+    if (!post) return Promise.resolve('');
+    const file = lang() === 'en' && post.fileEn ? post.fileEn : post.file;
+    if (!file) return Promise.resolve('');
+    return fetchText(file);
   }
 
   /** 上一篇文章（按时间顺序更旧的一篇） */

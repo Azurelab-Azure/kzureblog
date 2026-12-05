@@ -5,24 +5,25 @@
 import { icon } from '../core/icons.js';
 import { escapeHtml, debounce } from '../core/utils.js';
 import { search, highlight } from '../core/search.js';
+import { t, pick } from '../core/i18n.js';
 import { setMain } from '../ui/layout.js';
 import { pageHeader, sidebar, emptyState } from '../ui/components.js';
 
 export function renderSearch() {
   setMain(`
-    ${pageHeader('搜索', '在全部文章中查找关键词', 'search')}
+    ${pageHeader(t('page.search.title'), t('page.search.sub'), 'search')}
     <div class="content-layout">
       <div class="content-primary">
         <div class="search-panel">
           <div class="search-field">
             ${icon('search', 20)}
-            <input id="search-input" type="search" placeholder="输入关键词，如：断路器、低压、Markdown" autocomplete="off" aria-label="搜索关键词">
+            <input id="search-input" type="search" placeholder="${t('page.search.placeholder')}" autocomplete="off" aria-label="${t('nav.search')}">
             <kbd class="search-kbd">↵</kbd>
           </div>
         </div>
         <div class="search-meta" id="search-meta"></div>
         <div class="search-results" id="search-results">
-          <div class="search-placeholder">${icon('target', 32)}<p>输入关键词开始搜索</p><span>支持标题、摘要、标签与正文内容</span></div>
+          <div class="search-placeholder">${icon('target', 32)}<p>${t('page.search.hint')}</p><span>${t('page.search.hintSub')}</span></div>
         </div>
       </div>
       ${sidebar()}
@@ -37,20 +38,20 @@ export function renderSearch() {
     const q = query.trim();
     if (!q) {
       meta.textContent = '';
-      results.innerHTML = `<div class="search-placeholder">${icon('target', 32)}<p>输入关键词开始搜索</p><span>支持标题、摘要、标签与正文内容</span></div>`;
+      results.innerHTML = `<div class="search-placeholder">${icon('target', 32)}<p>${t('page.search.hint')}</p><span>${t('page.search.hintSub')}</span></div>`;
       return;
     }
 
-    meta.textContent = '搜索中…';
+    meta.textContent = t('label.searching');
     const list = await search(q);
 
     if (!list.length) {
       meta.textContent = '';
-      results.innerHTML = `<div class="search-no-result">${icon('search', 36)}<p>没有找到与「${escapeHtml(q)}」相关的文章</p><span>换个关键词试试</span></div>`;
+      results.innerHTML = `<div class="search-no-result">${icon('search', 36)}<p>${t('page.search.noResult', { q: escapeHtml(q) })}</p><span>${t('page.search.tryAnother')}</span></div>`;
       return;
     }
 
-    meta.textContent = `找到 ${list.length} 篇相关文章`;
+    meta.textContent = t('page.search.result', { n: list.length });
     results.innerHTML = list.map(({ post, snippet }) => {
       const tags = (post.tags || []).slice(0, 3)
         .map((t) => `<span class="chip chip-static">${icon('hash', 12)}${escapeHtml(t)}</span>`).join('');

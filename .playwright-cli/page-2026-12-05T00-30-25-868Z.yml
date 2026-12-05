@@ -1,0 +1,220 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "返回首页" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: KZ.
+        - generic [ref=e7]: KZ. Notes
+      - navigation "主导航" [ref=e8]:
+        - link "Posts" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+        - link "Archive" [ref=e14] [cursor=pointer]:
+          - /url: "#/archive"
+        - link "Tags" [ref=e19] [cursor=pointer]:
+          - /url: "#/tags"
+        - link "Categories" [ref=e24] [cursor=pointer]:
+          - /url: "#/categories"
+        - link "About" [ref=e31] [cursor=pointer]:
+          - /url: "#/about"
+        - link "Links" [ref=e36] [cursor=pointer]:
+          - /url: "#/links"
+        - link "Guestbook" [ref=e41] [cursor=pointer]:
+          - /url: "#/guestbook"
+        - link "Bookmarks" [ref=e46] [cursor=pointer]:
+          - /url: "#/bookmarks"
+      - generic [ref=e50]:
+        - button "切换语言" [ref=e51] [cursor=pointer]:
+          - generic [ref=e52]: 中
+        - button "打开搜索" [ref=e53] [cursor=pointer]
+        - button "选择主题" [ref=e58] [cursor=pointer]:
+          - generic [ref=e62]: 自动
+  - main [ref=e63]:
+    - generic [ref=e542]:
+      - heading "Bookmarks" [level=1] [ref=e543]
+      - paragraph [ref=e544]: Sites and tools I use every day
+    - generic [ref=e545]:
+      - generic [ref=e546]:
+        - paragraph [ref=e551]: Sites I visit regularly, organized by category.
+        - generic [ref=e552]:
+          - heading "Development" [level=2] [ref=e553]
+          - generic [ref=e556]:
+            - link [ref=e557] [cursor=pointer]:
+              - /url: https://developer.mozilla.org/
+              - generic [ref=e562]:
+                - heading "MDN Web Docs" [level=3] [ref=e563]
+                - paragraph [ref=e567]: The authoritative Web platform docs, first stop for API reference
+            - link [ref=e568] [cursor=pointer]:
+              - /url: https://caniuse.com/
+              - generic [ref=e573]:
+                - heading "Can I use" [level=3] [ref=e574]
+                - paragraph [ref=e578]: Browser compatibility tables
+            - link [ref=e579] [cursor=pointer]:
+              - /url: https://github.com/
+              - generic [ref=e583]:
+                - heading "GitHub" [level=3] [ref=e584]
+                - paragraph [ref=e588]: Code hosting and open source community
+        - generic [ref=e589]:
+          - heading "Design" [level=2] [ref=e590]
+          - generic [ref=e593]:
+            - link [ref=e594] [cursor=pointer]:
+              - /url: https://css-tricks.com/
+              - generic [ref=e601]:
+                - heading "CSS-Tricks" [level=3] [ref=e602]
+                - paragraph [ref=e606]: CSS tips and layout inspiration
+            - link [ref=e607] [cursor=pointer]:
+              - /url: https://www.figma.com/
+              - generic [ref=e614]:
+                - heading "Figma" [level=3] [ref=e615]
+                - paragraph [ref=e619]: Interface design and collaboration tool
+        - generic [ref=e620]:
+          - heading "Reading" [level=2] [ref=e621]
+          - generic [ref=e624]:
+            - link [ref=e625] [cursor=pointer]:
+              - /url: https://sspai.com/
+              - generic [ref=e630]:
+                - heading "SSPAI" [level=3] [ref=e631]
+                - paragraph [ref=e635]: Digital lifestyle guide for productive work and quality living
+            - link [ref=e636] [cursor=pointer]:
+              - /url: https://invaliddate.org/
+              - generic [ref=e642]:
+                - heading "Invalid Date" [level=3] [ref=e643]
+                - paragraph [ref=e647]: Chinese podcast about design and independent creation
+        - generic [ref=e648]:
+          - heading "Blogs" [level=2] [ref=e649]
+          - link [ref=e653] [cursor=pointer]:
+            - /url: https://codegin.top/
+            - generic [ref=e658]:
+              - heading "CodeGin's Blog" [level=3] [ref=e659]
+              - paragraph [ref=e663]: Live in the present with clarity and gain higher awareness
+      - complementary [ref=e664]:
+        - generic [ref=e665]:
+          - generic [ref=e666]: KZ
+          - heading "Kzure" [level=3] [ref=e667]
+          - paragraph [ref=e668]: 记录代码、设计与生活之间的缝隙
+          - link "了解更多" [ref=e669] [cursor=pointer]:
+            - /url: "#/about"
+        - generic [ref=e672]:
+          - heading "分类" [level=3] [ref=e673]
+          - list [ref=e676]:
+            - listitem [ref=e677]:
+              - link "电子技术 2" [ref=e678] [cursor=pointer]:
+                - /url: "#/category/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                - generic [ref=e679]: 电子技术
+                - generic [ref=e680]: "2"
+            - listitem [ref=e681]:
+              - link "电工基础 3" [ref=e682] [cursor=pointer]:
+                - /url: "#/category/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                - generic [ref=e683]: 电工基础
+                - generic [ref=e684]: "3"
+            - listitem [ref=e685]:
+              - link "工厂电气 3" [ref=e686] [cursor=pointer]:
+                - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+                - generic [ref=e687]: 工厂电气
+                - generic [ref=e688]: "3"
+            - listitem [ref=e689]:
+              - link "开发 1" [ref=e690] [cursor=pointer]:
+                - /url: "#/category/%E5%BC%80%E5%8F%91"
+                - generic [ref=e691]: 开发
+                - generic [ref=e692]: "1"
+            - listitem [ref=e693]:
+              - link "随笔 0" [ref=e694] [cursor=pointer]:
+                - /url: "#/category/%E9%9A%8F%E7%AC%94"
+                - generic [ref=e695]: 随笔
+                - generic [ref=e696]: "0"
+            - listitem [ref=e697]:
+              - link "公告 0" [ref=e698] [cursor=pointer]:
+                - /url: "#/category/%E5%85%AC%E5%91%8A"
+                - generic [ref=e699]: 公告
+                - generic [ref=e700]: "0"
+        - generic [ref=e701]:
+          - heading "标签" [level=3] [ref=e702]
+          - generic [ref=e706]:
+            - link "开始" [ref=e707] [cursor=pointer]:
+              - /url: "#/tag/%E5%BC%80%E5%A7%8B"
+            - link "独立开发" [ref=e708] [cursor=pointer]:
+              - /url: "#/tag/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91"
+            - link "静态站点" [ref=e709] [cursor=pointer]:
+              - /url: "#/tag/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9"
+            - link "工厂电气" [ref=e710] [cursor=pointer]:
+              - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - link "低压电器" [ref=e711] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+            - link "低压断路器" [ref=e712] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+            - link "电器分类" [ref=e713] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%99%A8%E5%88%86%E7%B1%BB"
+            - link "熔断器" [ref=e714] [cursor=pointer]:
+              - /url: "#/tag/%E7%86%94%E6%96%AD%E5%99%A8"
+            - link "电工基础" [ref=e715] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+            - link "电路概念" [ref=e716] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E6%A6%82%E5%BF%B5"
+            - link "元器件" [ref=e717] [cursor=pointer]:
+              - /url: "#/tag/%E5%85%83%E5%99%A8%E4%BB%B6"
+            - link "电阻" [ref=e718] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E9%98%BB"
+            - link "电路化简" [ref=e719] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%8C%96%E7%AE%80"
+            - link "电路分析" [ref=e720] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90"
+            - link "戴维南" [ref=e721] [cursor=pointer]:
+              - /url: "#/tag/%E6%88%B4%E7%BB%B4%E5%8D%97"
+            - link "电子技术" [ref=e722] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+            - link "二极管" [ref=e723] [cursor=pointer]:
+              - /url: "#/tag/%E4%BA%8C%E6%9E%81%E7%AE%A1"
+            - link "三极管" [ref=e724] [cursor=pointer]:
+              - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+            - link "公式速查" [ref=e725] [cursor=pointer]:
+              - /url: "#/tag/%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5"
+            - link "复习" [ref=e726] [cursor=pointer]:
+              - /url: "#/tag/%E5%A4%8D%E4%B9%A0"
+        - generic [ref=e727]:
+          - heading "最近更新" [level=3] [ref=e728]
+          - list [ref=e732]:
+            - listitem [ref=e733]:
+              - link "电子技术核心公式速查：二极管、三极管与放大电路" [ref=e734] [cursor=pointer]:
+                - /url: "#/post/class2-2"
+              - time [ref=e736]: 2026年12月
+            - listitem [ref=e737]:
+              - link "半导体与二极管：从PN结到整流电路" [ref=e738] [cursor=pointer]:
+                - /url: "#/post/class2-1"
+              - time [ref=e740]: 2026年12月
+            - listitem [ref=e741]:
+              - link "复杂直流电路分析：支路电流法、戴维南与叠加定理" [ref=e742] [cursor=pointer]:
+                - /url: "#/post/class1-5"
+              - time [ref=e744]: 2026年12月
+            - listitem [ref=e745]:
+              - link "电阻的串联与并联：分压、分流与混联化简" [ref=e746] [cursor=pointer]:
+                - /url: "#/post/class1-4"
+              - time [ref=e748]: 2026年12月
+            - listitem [ref=e749]:
+              - link "电路的基本概念：电流、电压与三大元件" [ref=e750] [cursor=pointer]:
+                - /url: "#/post/class1-3"
+              - time [ref=e752]: 2026年12月
+  - contentinfo [ref=e357]:
+    - generic [ref=e358]:
+      - generic [ref=e359]:
+        - generic [ref=e360]:
+          - generic [ref=e361]: KZ.
+          - paragraph [ref=e362]: Notes between code, design and life
+        - navigation "页脚导航" [ref=e363]:
+          - link "Posts" [ref=e364] [cursor=pointer]:
+            - /url: "#/"
+          - link "Archive" [ref=e369] [cursor=pointer]:
+            - /url: "#/archive"
+          - link "Tags" [ref=e374] [cursor=pointer]:
+            - /url: "#/tags"
+          - link "Categories" [ref=e379] [cursor=pointer]:
+            - /url: "#/categories"
+          - link "About" [ref=e386] [cursor=pointer]:
+            - /url: "#/about"
+          - link "Links" [ref=e391] [cursor=pointer]:
+            - /url: "#/links"
+          - link "Guestbook" [ref=e396] [cursor=pointer]:
+            - /url: "#/guestbook"
+          - link "Bookmarks" [ref=e401] [cursor=pointer]:
+            - /url: "#/bookmarks"
+      - generic [ref=e405]:
+        - paragraph [ref=e406]: © 2026 Kzure Lab All rights reserved
+        - paragraph [ref=e407]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown

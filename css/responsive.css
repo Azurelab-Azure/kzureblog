@@ -4,6 +4,14 @@
    开发者可在控制台用 __forceDevice('watch') 强制预览任意档位。
    ============================================================ */
 
+/* ---------- 全站样式铁律：无阴影 + 圆角最小 12px ---------- */
+*,
+*::before,
+*::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
 /* ---------- 电脑（≥1200px）：基线，无需额外覆盖 ---------- */
 html[data-device="desktop"] {
   --device-scale: 1;
@@ -83,7 +91,7 @@ html[data-device="phone"] .header-inner {
 html[data-device="phone"] .brand-mark {
   width: 34px;
   height: 34px;
-  border-radius: 9px;
+  border-radius: 12px;
 }
 html[data-device="phone"] .brand-text {
   display: none;
@@ -116,7 +124,6 @@ html[data-device="phone"] .site-nav {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   padding: 10px 14px;
-  box-shadow: var(--shadow-md);
   display: none;
 }
 html[data-device="phone"] .site-nav.open {
@@ -233,7 +240,7 @@ html[data-device="watch"] .header-inner {
 html[data-device="watch"] .brand-mark {
   width: 28px;
   height: 28px;
-  border-radius: 7px;
+  border-radius: 12px;
   font-size: 0.8rem;
 }
 html[data-device="watch"] .brand-text,
@@ -356,12 +363,51 @@ html[data-device="watch"] .search-result-snippet {
   font-size: 0.8rem;
 }
 
+/* ---------- 首页新布局的设备适配 ---------- */
+html[data-device="tablet"] .home-hero-decor { right: -140px; opacity: 0.6; }
+html[data-device="tablet"] .home-hero-content { padding: 40px 32px; }
+html[data-device="tablet"] .home-hero-content h1 { font-size: 2rem; }
+html[data-device="tablet"] .home-post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+html[data-device="fold"] .home-hero-content { padding: 32px 24px; }
+html[data-device="fold"] .home-hero-content h1 { font-size: 1.8rem; }
+html[data-device="fold"] .home-category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html[data-device="fold"] .home-post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+html[data-device="phone"] .home-hero-decor { right: -220px; opacity: 0.4; }
+html[data-device="phone"] .home-hero { min-height: auto; }
+html[data-device="phone"] .home-hero-content { padding: 28px 20px; }
+html[data-device="phone"] .home-hero-content h1 { font-size: 1.6rem; }
+html[data-device="phone"] .home-hero-content p { font-size: 0.9rem; }
+html[data-device="phone"] .home-category-grid { grid-template-columns: 1fr; }
+html[data-device="phone"] .home-post-grid { grid-template-columns: 1fr; }
+html[data-device="phone"] .home-post-text { padding: 16px; }
+html[data-device="phone"] .home-post-text h3 { font-size: 1.05rem; }
+
+html[data-device="watch"] .home-hero-decor { display: none; }
+html[data-device="watch"] .home-hero { min-height: auto; }
+html[data-device="watch"] .home-hero-content { padding: 18px 12px; }
+html[data-device="watch"] .home-hero-content h1 { font-size: 1.3rem; }
+html[data-device="watch"] .home-hero-content p { display: none; }
+html[data-device="watch"] .home-category-grid,
+html[data-device="watch"] .home-post-grid { grid-template-columns: 1fr; }
+html[data-device="watch"] .home-category { padding: 12px; }
+html[data-device="watch"] .home-category-icon { width: 34px; height: 34px; }
+html[data-device="watch"] .home-post-text { padding: 12px; }
+html[data-device="watch"] .home-post-text h3 { font-size: 0.98rem; }
+html[data-device="watch"] .home-post-cover { aspect-ratio: 16 / 10; }
+
+/* 文章详情封面的设备适配 */
+html[data-device="tablet"] .post-detail-cover { aspect-ratio: 16 / 8; }
+html[data-device="fold"] .post-detail-cover { aspect-ratio: 16 / 8; }
+html[data-device="phone"] .post-detail-cover { aspect-ratio: 16 / 9; margin: 16px 0 24px; }
+html[data-device="watch"] .post-detail-cover { aspect-ratio: 4 / 3; margin: 12px 0 18px; }
+
 /* ---------- 强制预览：模拟设备视口宽度 ---------- */
 html[data-device-forced="true"] #app {
   margin: 0 auto;
   min-height: 100vh;
   background: var(--bg);
-  box-shadow: 0 0 0 1px var(--border), 0 0 40px rgba(0, 0, 0, 0.12);
 }
 html[data-device-forced="true"][data-device="watch"] #app { max-width: 300px; }
 html[data-device-forced="true"][data-device="phone"] #app { max-width: 400px; }
@@ -376,7 +422,7 @@ html[data-device-forced="true"]::after {
   bottom: 8px;
   z-index: 9999;
   padding: 3px 8px;
-  border-radius: 5px;
+  border-radius: 12px;
   background: var(--accent);
   color: var(--accent-contrast);
   font: 600 10px/1.4 var(--mono);
@@ -384,6 +430,264 @@ html[data-device-forced="true"]::after {
   pointer-events: none;
   opacity: 0.85;
 }
+
+/* ---------- 语言切换按钮 ---------- */
+.lang-toggle {
+  width: auto;
+  min-width: 36px;
+  padding: 0 8px;
+}
+.lang-text {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- 悬浮任务栏：磨砂玻璃 + 主题色 ---------- */
+.kz-dock {
+  position: fixed;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 8px;
+  /* 跟随主题的半透明磨砂底色 */
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid color-mix(in srgb, var(--border-strong) 55%, transparent);
+  border-radius: 12px;
+  color: var(--text);
+  user-select: none;
+  touch-action: none;
+  transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+.kz-dock.dragging {
+  opacity: 0.92;
+  cursor: grabbing;
+  transition: none;
+}
+
+/* 合并模式（上/下）：Win11 横排胶囊，水平居中 */
+.kz-dock.is-horizontal {
+  transform: translateX(-50%);
+  flex-direction: row;
+  border-radius: 12px;
+}
+.kz-dock[data-edge="top"] { top: 14px; }
+.kz-dock[data-edge="bottom"] { bottom: 14px; }
+
+/* 拆分模式（左/右）：灵动岛竖排胶囊，各占一侧 */
+.kz-dock.is-vertical {
+  transform: translateY(-50%);
+  flex-direction: column;
+  border-radius: 12px;
+  padding: 10px 6px;
+  gap: 6px;
+}
+.kz-dock[data-edge="left"] { left: 14px; }
+.kz-dock[data-edge="right"] { right: 14px; }
+
+/* 合并坞中的分隔线 */
+.dock-sep {
+  width: 1px;
+  height: 22px;
+  margin: 0 6px;
+  background: var(--border-strong);
+  opacity: 0.6;
+}
+.kz-dock.is-vertical .dock-sep { display: none; }
+
+/* 导航坞按钮 */
+.dock-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 12px;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  white-space: nowrap;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+.dock-nav-link:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+.dock-nav-link.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.dock-nav-icon { display: flex; }
+
+/* 拆分竖排时只显示图标（灵动岛风格） */
+.kz-dock.is-vertical .dock-nav-link {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+/* 功能坞按钮 */
+.dock-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text-soft);
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+.dock-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+  transform: scale(1.06);
+}
+.kz-dock.is-vertical .dock-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+/* 拖动把手 */
+.dock-grip {
+  padding: 0 5px;
+  font-size: 0.75rem;
+  letter-spacing: -4px;
+  color: var(--text-mute);
+  opacity: 0.5;
+  cursor: grab;
+}
+.kz-dock.is-vertical .dock-grip {
+  padding: 5px 0;
+  letter-spacing: 0;
+}
+.kz-dock.dragging .dock-grip { cursor: grabbing; }
+
+/* 暗色主题下增强磨砂边框 */
+[data-theme="dark"] .kz-dock {
+}
+
+/* ---------- 文章页翻译提示 ---------- */
+.post-summary {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+.translate-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.8rem;
+  color: var(--text-mute);
+}
+.translate-note .icon { color: var(--accent); flex: none; }
+
+/* ---------- 留言板 ---------- */
+.guestbook-form {
+  padding: 22px;
+  margin-bottom: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.guestbook-form-row { margin-bottom: 14px; }
+.guestbook-form input,
+.guestbook-form textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.guestbook-form input:focus,
+.guestbook-form textarea:focus {
+  border-color: var(--accent);
+}
+.guestbook-form textarea { resize: vertical; min-height: 100px; }
+.guestbook-form-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.guestbook-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 0.78rem;
+  color: var(--text-mute);
+  line-height: 1.6;
+}
+.guestbook-hint .icon { flex: none; margin-top: 3px; }
+.guestbook-notice {
+  display: none;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+.guestbook-notice.show { display: block; }
+.guestbook-notice.success { background: var(--surface-2); color: var(--text-soft); }
+.guestbook-list { display: flex; flex-direction: column; gap: 12px; }
+.guestbook-item {
+  display: flex;
+  gap: 14px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.guestbook-avatar {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-family: var(--serif);
+  font-weight: 800;
+}
+.guestbook-body { flex: 1; min-width: 0; }
+.guestbook-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.guestbook-head strong { font-size: 0.95rem; }
+.guestbook-head time { font-size: 0.76rem; color: var(--text-mute); }
+.guestbook-body p { font-size: 0.9rem; color: var(--text-soft); line-height: 1.7; white-space: pre-wrap; }
+
+/* ---------- 网站收藏 ---------- */
+.bookmark-group { margin-bottom: 28px; }
+.bookmark-group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+.bookmark-group-title .icon { color: var(--accent); }
 
 /* ---------- 主题按钮 ---------- */
 .theme-picker {
@@ -408,7 +712,6 @@ html[data-device-forced="true"]::after {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-lg);
 }
 .theme-menu[hidden] {
   display: none;

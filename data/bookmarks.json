@@ -1,0 +1,86 @@
+{
+  "bookmarks": [
+    {
+      "name": "MDN Web Docs",
+      "nameEn": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "desc": "Web 技术权威文档，查 API 的第一站",
+      "descEn": "The authoritative Web platform docs, first stop for API reference",
+      "icon": "book",
+      "category": "开发",
+      "categoryEn": "Development"
+    },
+    {
+      "name": "Can I use",
+      "nameEn": "Can I use",
+      "url": "https://caniuse.com/",
+      "desc": "浏览器兼容性查询",
+      "descEn": "Browser compatibility tables",
+      "icon": "globe",
+      "category": "开发",
+      "categoryEn": "Development"
+    },
+    {
+      "name": "GitHub",
+      "nameEn": "GitHub",
+      "url": "https://github.com/",
+      "desc": "代码托管与开源社区",
+      "descEn": "Code hosting and open source community",
+      "icon": "github",
+      "category": "开发",
+      "categoryEn": "Development"
+    },
+    {
+      "name": "CSS-Tricks",
+      "nameEn": "CSS-Tricks",
+      "url": "https://css-tricks.com/",
+      "desc": "CSS 技巧与布局灵感",
+      "descEn": "CSS tips and layout inspiration",
+      "icon": "palette",
+      "category": "设计",
+      "categoryEn": "Design"
+    },
+    {
+      "name": "Figma",
+      "nameEn": "Figma",
+      "url": "https://www.figma.com/",
+      "desc": "界面设计与协作工具",
+      "descEn": "Interface design and collaboration tool",
+      "icon": "palette",
+      "category": "设计",
+      "categoryEn": "Design"
+    },
+    {
+      "name": "少数派",
+      "nameEn": "SSPAI",
+      "url": "https://sspai.com/",
+      "desc": "高效工作、品质生活的数字生活方式指南",
+      "descEn": "Digital lifestyle guide for productive work and quality living",
+      "icon": "pen",
+      "category": "阅读",
+      "categoryEn": "Reading"
+    },
+    {
+      "name": "Invalid Date",
+      "nameEn": "Invalid Date",
+      "url": "https://invaliddate.org/",
+      "desc": "关于设计与独立创作的中文播客",
+      "descEn": "Chinese podcast about design and independent creation",
+      "icon": "headphones",
+      "category": "阅读",
+      "categoryEn": "Reading"
+    },
+    {
+      "name": "CodeGin's Blog",
+      "nameEn": "CodeGin's Blog",
+      "url": "https://codegin.top/",
+      "desc": "让你清醒的活在当下，获得更高的认知",
+      "descEn": "Live in the present with clarity and gain higher awareness",
+      "icon": "pen",
+      "category": "博客",
+      "categoryEn": "Blogs"
+    }
+  ],
+  "note": "这些是我日常会反复打开的网站，按类别整理。",
+  "noteEn": "Sites I visit regularly, organized by category."
+}

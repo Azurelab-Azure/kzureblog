@@ -5,8 +5,11 @@
 import { store } from '../core/store.js';
 import { icon } from '../core/icons.js';
 import { escapeHtml, formatDate } from '../core/utils.js';
+import { t, pick, lang } from '../core/i18n.js';
 import { setMain } from '../ui/layout.js';
 import { pageHeader, sidebar } from '../ui/components.js';
+
+const MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 export function renderArchive() {
   const archive = store.archive();
@@ -17,9 +20,10 @@ export function renderArchive() {
     const yearCount = months.reduce((sum, m) => sum + m.posts.length, 0);
     return `
       <section class="archive-year">
-        <h2 class="archive-year-title">${year}<span class="archive-year-count">${yearCount} 篇</span></h2>
+        <h2 class="archive-year-title">${year}<span class="archive-year-count">${yearCount} ${t('label.articles')}</span></h2>
         ${months.map(({ month, posts }) => {
-          const monthName = parseInt(month.slice(5), 10) + '月';
+          const m = parseInt(month.slice(5), 10);
+          const monthName = lang() === 'en' ? (MONTHS_EN[m - 1] || month) : m + '月';
           return `
             <div class="archive-month">
               <div class="archive-month-label">${monthName}<span>${posts.length}</span></div>
@@ -27,7 +31,7 @@ export function renderArchive() {
                 ${posts.map((post) => `
                   <a class="archive-item" href="#/post/${encodeURIComponent(post.id)}">
                     <time>${formatDate(post.date)}</time>
-                    <span class="archive-item-title">${escapeHtml(post.title)}</span>
+                    <span class="archive-item-title">${escapeHtml(pick(post, 'title', 'titleEn'))}</span>
                     ${icon('arrow-right', 15)}
                   </a>`).join('')}
               </div>
@@ -37,7 +41,7 @@ export function renderArchive() {
   }).join('');
 
   setMain(`
-    ${pageHeader('归档', '按时间与月份整理的全部文章', 'archive')}
+    ${pageHeader(t('page.archive.title'), t('page.archive.sub'), 'archive')}
     <div class="content-layout">
       <div class="content-primary">
         <div class="archive-list">${body}</div>
