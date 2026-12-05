@@ -256,7 +256,7 @@ export class Markdown {
 
     // 图片（title 中的引号在转义后变为 &quot;，此处兼容两种形式）
     s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+(?:&quot;|")([^&")]*)(?:&quot;|"))?\)/g, (_, alt, src, title) =>
-      keep(`<img class="md-image" src="${escapeAttr(src)}" alt="${escapeAttr(alt)}"${title ? ` title="${title}"` : ''} loading="lazy">`)
+      keep(`<img class="md-image" src="${escapeAttr(src)}" alt="${escapeAttr(alt)}"${title ? ` title="${title}"` : ''}>`)
     );
 
     // 链接

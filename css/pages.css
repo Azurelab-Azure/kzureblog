@@ -963,6 +963,68 @@ a.post-nav-item:hover strong { color: var(--accent); }
 .not-found h1 { font-size: 1.8rem; margin-bottom: 10px; }
 .not-found p { color: var(--text-soft); margin-bottom: 24px; }
 
+/* ---------- Hero 统计与最新文章 ---------- */
+.hero-stats {
+  display: flex;
+  gap: 36px;
+  margin: 12px 0 20px;
+}
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero-stat strong {
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.hero-stat span {
+  font-size: 0.8rem;
+  color: var(--text-mute);
+  margin-top: 2px;
+}
+.hero-latest {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-soft);
+  transition: border-color 0.2s ease;
+}
+.hero-latest:hover { border-color: var(--accent); }
+.hero-latest-badge {
+  flex: none;
+  padding: 3px 8px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.hero-latest-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.88rem;
+  color: var(--text);
+}
+.hero-latest-date {
+  flex: none;
+  font-size: 0.75rem;
+  color: var(--text-mute);
+}
+.hero-latest .icon { flex: none; color: var(--accent); }
+
 /* ---------- 文章详情全框封面 ---------- */
 .post-detail-cover {
   width: 100%;
@@ -1026,7 +1088,7 @@ a.post-nav-item:hover strong { color: var(--accent); }
 .home-hero-content {
   position: relative;
   z-index: 1;
-  padding: 52px 48px;
+  padding: 40px 48px;
   max-width: 680px;
 }
 .home-hero-content h1 {

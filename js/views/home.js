@@ -12,8 +12,6 @@ const PAGE_SIZE = 6;
 
 export function renderHome(params, path) {
   const site = store.site;
-  const titleLines = String(pick(site, 'seoTitle', 'seoTitleEn') || '').split('\n');
-  const heroTitle = titleLines.map((line) => escapeHtml(line)).join('<br>') || escapeHtml(pick(site, 'title', 'titleEn'));
 
   // 页码
   let page = 1;
@@ -67,6 +65,24 @@ export function renderHome(params, path) {
       </nav>`
     : '';
 
+  // 统计：文章数、分类数、更新天数
+  const postCount = all.length;
+  const catCount = store.categoryStats().filter((c) => c.count > 0).length;
+  const dates = all.map((p) => p.date).filter(Boolean).map((d) => new Date(d).getTime()).sort((a, b) => a - b);
+  const daySpan = dates.length > 1
+    ? Math.max(1, Math.round((dates[dates.length - 1] - dates[0]) / 86400000) + 1)
+    : 1;
+
+  // 最新文章（按日期第一条）
+  const latest = all[0];
+  const latestHtml = latest ? `
+    <a class="hero-latest" href="#/post/${encodeURIComponent(latest.id)}">
+      <span class="hero-latest-badge">${t('hero.latestLabel')}</span>
+      <span class="hero-latest-title">${escapeHtml(pick(latest, 'title', 'titleEn'))}</span>
+      <span class="hero-latest-date">${escapeHtml(latest.date)}</span>
+      ${icon('arrow-right', 15)}
+    </a>` : '';
+
   setMain(`
     <section class="home-hero">
       <div class="home-hero-decor" aria-hidden="true">
@@ -76,12 +92,12 @@ export function renderHome(params, path) {
       </div>
       <div class="home-hero-content">
         <div class="hero-eyebrow">${escapeHtml(site?.hero?.eyebrow || '')}</div>
-        <h1>${heroTitle}</h1>
-        <p>${escapeHtml(pick(site, 'description', 'descriptionEn') || '')}</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#/archive">${t('nav.archive')} ${icon('arrow-right', 16)}</a>
-          <a class="btn btn-ghost" href="#/about">${t('nav.about')}</a>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>${postCount}</strong><span>${t('hero.stat.posts')}</span></div>
+          <div class="hero-stat"><strong>${catCount}</strong><span>${t('hero.stat.categories')}</span></div>
+          <div class="hero-stat"><strong>${daySpan}</strong><span>${t('hero.stat.days')}</span></div>
         </div>
+        ${latestHtml}
       </div>
     </section>
 

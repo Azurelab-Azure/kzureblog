@@ -31,9 +31,9 @@ Also called an **automatic air switch** or **air circuit breaker**, it is a comm
 
 - Letter symbol: **QF**
 
-![Low-voltage circuit breaker](assets/class1-2/低压断路器-外观图.png)
+![Low-voltage circuit breaker](./assets/class1-2/breaker-appearance.png)
 
-> Graphic symbol: ![Circuit breaker symbol](assets/class1-2/低压断路器-图形符号.png)
+> Graphic symbol: ![Circuit breaker symbol](./assets/class1-2/breaker-symbol.png)
 
 ## 3. Structure and working principle
 

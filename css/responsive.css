@@ -469,7 +469,7 @@ html[data-device-forced="true"]::after {
   transition: none;
 }
 
-/* 合并模式（上/下）：Win11 横排胶囊，水平居中 */
+/* 合并模式（上/下）：Win11 横排胶囊，水平居中 —— 外圆 */
 .kz-dock.is-horizontal {
   transform: translateX(-50%);
   flex-direction: row;
@@ -478,7 +478,7 @@ html[data-device-forced="true"]::after {
 .kz-dock[data-edge="top"] { top: 14px; }
 .kz-dock[data-edge="bottom"] { bottom: 14px; }
 
-/* 拆分模式（左/右）：灵动岛竖排胶囊，各占一侧 */
+/* 拆分模式（左/右）：灵动岛竖排胶囊，各占一侧 —— 外圆 */
 .kz-dock.is-vertical {
   transform: translateY(-50%);
   flex-direction: column;
@@ -486,8 +486,8 @@ html[data-device-forced="true"]::after {
   padding: 10px 6px;
   gap: 6px;
 }
-.kz-dock[data-edge="left"] { left: 14px; }
-.kz-dock[data-edge="right"] { right: 14px; }
+.kz-dock[data-edge="left"] { left: 10px; }
+.kz-dock[data-edge="right"] { right: 10px; }
 
 /* 合并坞中的分隔线 */
 .dock-sep {
@@ -570,6 +570,68 @@ html[data-device-forced="true"]::after {
   letter-spacing: 0;
 }
 .kz-dock.dragging .dock-grip { cursor: grabbing; }
+
+/* ---------- 手机端坞适配 ---------- */
+html[data-device="phone"] .kz-dock {
+  gap: 1px;
+  padding: 5px 5px;
+  max-width: calc(100vw - 16px);
+}
+/* 手机端合并坞：隐藏文字、缩小图标、可横向滚动 */
+html[data-device="phone"] .kz-dock.is-horizontal {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+  scrollbar-width: none;
+}
+html[data-device="phone"] .kz-dock.is-horizontal::-webkit-scrollbar { display: none; }
+html[data-device="phone"] .dock-nav-label { display: none; }
+html[data-device="phone"] .dock-nav-link {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  flex: none;
+  justify-content: center;
+  border-radius: 12px;
+}
+html[data-device="phone"] .dock-btn {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 12px;
+}
+html[data-device="phone"] .dock-btn svg,
+html[data-device="phone"] .dock-nav-icon svg { width: 16px; height: 16px; }
+html[data-device="phone"] .dock-sep { margin: 0 3px; height: 18px; }
+html[data-device="phone"] .dock-grip { padding: 0 3px; }
+html[data-device="phone"] .kz-dock.is-vertical {
+  padding: 8px 4px;
+  gap: 3px;
+}
+html[data-device="phone"] .kz-dock.is-vertical .dock-nav-link,
+html[data-device="phone"] .kz-dock.is-vertical .dock-btn {
+  width: 34px;
+  height: 34px;
+}
+
+/* 手表档位：极紧凑 */
+html[data-device="watch"] .kz-dock {
+  gap: 0;
+  padding: 4px;
+  max-width: calc(100vw - 8px);
+}
+html[data-device="watch"] .kz-dock.is-horizontal { overflow-x: auto; }
+html[data-device="watch"] .dock-nav-link,
+html[data-device="watch"] .dock-btn {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 12px;
+}
+html[data-device="watch"] .dock-btn svg,
+html[data-device="watch"] .dock-nav-icon svg { width: 14px; height: 14px; }
+html[data-device="watch"] .dock-grip { display: none; }
+html[data-device="watch"] .dock-sep { margin: 0 2px; height: 14px; }
 
 /* 暗色主题下增强磨砂边框 */
 [data-theme="dark"] .kz-dock {
