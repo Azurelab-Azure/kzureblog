@@ -37,10 +37,10 @@
 
 常用低压断路器的外形如图 1-4 所示，常见系列有 DZ5 系列塑壳式、DZ15 系列塑壳式和 DZ15 系列万能式。
 
-![低压断路器外观图](./assets/class1-2/breaker-appearance.png)
+![低压断路器外观图](./assets/class1-2/breaker-appearance.webp)
 
 > 文字符号：**QF**
-> 图形符号：![低压断路器图形符号](./assets/class1-2/breaker-symbol.png)
+> 图形符号：![低压断路器图形符号](./assets/class1-2/breaker-symbol.webp)
 
 ## 3. 结构与工作原理
 

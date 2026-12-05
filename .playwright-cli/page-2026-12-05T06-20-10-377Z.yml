@@ -1,0 +1,178 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: Independent Notes
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - strong [ref=e9]: "13"
+            - generic [ref=e10]: 篇文章
+          - generic [ref=e11]:
+            - strong [ref=e12]: "6"
+            - generic [ref=e13]: 个分类
+          - generic [ref=e14]:
+            - strong [ref=e15]: "2"
+            - generic [ref=e16]: 天更新
+        - link "最新 公告：旧博客迁移完成，新博客正式启用 2026-12-5" [ref=e17] [cursor=pointer]:
+          - /url: "#/post/notice-migration"
+          - generic [ref=e18]: 最新
+          - generic [ref=e19]: 公告：旧博客迁移完成，新博客正式启用
+          - generic [ref=e20]: 2026-12-5
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - text: 分类
+          - link "查看组合" [ref=e30] [cursor=pointer]:
+            - /url: "#/categories"
+        - generic [ref=e33]:
+          - link "电子技术 3 篇文章" [ref=e34] [cursor=pointer]:
+            - /url: "#/category/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+            - generic [ref=e39]:
+              - strong [ref=e40]: 电子技术
+              - generic [ref=e41]: 3 篇文章
+          - link "电工基础 3 篇文章" [ref=e44] [cursor=pointer]:
+            - /url: "#/category/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+            - generic [ref=e49]:
+              - strong [ref=e50]: 电工基础
+              - generic [ref=e51]: 3 篇文章
+          - link "工厂电气 4 篇文章" [ref=e54] [cursor=pointer]:
+            - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - generic [ref=e60]:
+              - strong [ref=e61]: 工厂电气
+              - generic [ref=e62]: 4 篇文章
+          - link "开发 1 篇文章" [ref=e65] [cursor=pointer]:
+            - /url: "#/category/%E5%BC%80%E5%8F%91"
+            - generic [ref=e69]:
+              - strong [ref=e70]: 开发
+              - generic [ref=e71]: 1 篇文章
+          - link "随笔 1 篇文章" [ref=e74] [cursor=pointer]:
+            - /url: "#/category/%E9%9A%8F%E7%AC%94"
+            - generic [ref=e79]:
+              - strong [ref=e80]: 随笔
+              - generic [ref=e81]: 1 篇文章
+          - link "公告 1 篇文章" [ref=e84] [cursor=pointer]:
+            - /url: "#/category/%E5%85%AC%E5%91%8A"
+            - generic [ref=e89]:
+              - strong [ref=e90]: 公告
+              - generic [ref=e91]: 1 篇文章
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - text: 最新文章
+          - generic [ref=e99]: 13 篇文章
+        - generic [ref=e100]:
+          - link "站点信息 2026-12-5 公告：旧博客迁移完成，新博客正式启用 旧博客全部文章已迁移至新站，所有迁移文章日期统一标注为 2026 年 12 月 5 日。同时介绍新博客的纯静态架构、双语阅读、悬浮任务栏、四种主题、五档设备适配等新功能。 阅读全文 公告：旧博客迁移完成，新博客正式启用" [ref=e101] [cursor=pointer]:
+            - /url: "#/post/notice-migration"
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: 站点信息
+                - time [ref=e105]: 2026-12-5
+              - heading "公告：旧博客迁移完成，新博客正式启用" [level=3] [ref=e106]
+              - paragraph [ref=e107]: 旧博客全部文章已迁移至新站，所有迁移文章日期统一标注为 2026 年 12 月 5 日。同时介绍新博客的纯静态架构、双语阅读、悬浮任务栏、四种主题、五档设备适配等新功能。
+              - generic [ref=e108]: 阅读全文
+            - img "公告：旧博客迁移完成，新博客正式启用" [ref=e112]
+          - link "创作与记录 2026-12-5 哈利波特剧版预告：那个世界又回来了 哈利波特电视剧预告观后感：场景、选角、剧版与电影版的差异，以及为什么我们依然会被那个魔法世界打动。一篇技术之外的随笔。 阅读全文 哈利波特剧版预告：那个世界又回来了" [ref=e113] [cursor=pointer]:
+            - /url: "#/post/harry-potter-preview"
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - generic [ref=e116]: 创作与记录
+                - time [ref=e117]: 2026-12-5
+              - heading "哈利波特剧版预告：那个世界又回来了" [level=3] [ref=e118]
+              - paragraph [ref=e119]: 哈利波特电视剧预告观后感：场景、选角、剧版与电影版的差异，以及为什么我们依然会被那个魔法世界打动。一篇技术之外的随笔。
+              - generic [ref=e120]: 阅读全文
+            - img "哈利波特剧版预告：那个世界又回来了" [ref=e124]
+          - link "电气技术 2026-12-5 认识交流接触器：结构原理、技术参数与选用方法 交流接触器（KM）完全指南：定义、结构组成、主触点与辅助触点、电磁吸合原理、短路环、技术参数、选用原则与常见故障处理。 阅读全文 认识交流接触器：结构原理、技术参数与选用方法" [ref=e125] [cursor=pointer]:
+            - /url: "#/post/class1-7"
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: 电气技术
+                - time [ref=e129]: 2026-12-5
+              - heading "认识交流接触器：结构原理、技术参数与选用方法" [level=3] [ref=e130]
+              - paragraph [ref=e131]: 交流接触器（KM）完全指南：定义、结构组成、主触点与辅助触点、电磁吸合原理、短路环、技术参数、选用原则与常见故障处理。
+              - generic [ref=e132]: 阅读全文
+            - img "认识交流接触器：结构原理、技术参数与选用方法" [ref=e136]
+          - link "电气技术 2026-12-5 三极管的导通与截止：开关状态判断与电路分析 三极管开关电路入门：发射结与集电结的偏置组合、截止与饱和导通条件、NPN开关电路分析与基极电阻计算，含典型例题与自测题。 阅读全文 三极管的导通与截止：开关状态判断与电路分析" [ref=e137] [cursor=pointer]:
+            - /url: "#/post/class2-3"
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: 电气技术
+                - time [ref=e141]: 2026-12-5
+              - heading "三极管的导通与截止：开关状态判断与电路分析" [level=3] [ref=e142]
+              - paragraph [ref=e143]: 三极管开关电路入门：发射结与集电结的偏置组合、截止与饱和导通条件、NPN开关电路分析与基极电阻计算，含典型例题与自测题。
+              - generic [ref=e144]: 阅读全文
+            - img "三极管的导通与截止：开关状态判断与电路分析" [ref=e148]
+          - link "电气技术 2026-12-5 半导体与二极管：从PN结到整流电路 电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。 阅读全文 半导体与二极管：从PN结到整流电路" [ref=e149] [cursor=pointer]:
+            - /url: "#/post/class2-1"
+            - generic [ref=e150]:
+              - generic [ref=e151]:
+                - generic [ref=e152]: 电气技术
+                - time [ref=e153]: 2026-12-5
+              - heading "半导体与二极管：从PN结到整流电路" [level=3] [ref=e154]
+              - paragraph [ref=e155]: 电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。
+              - generic [ref=e156]: 阅读全文
+            - img "半导体与二极管：从PN结到整流电路" [ref=e160]
+          - link "电气技术 2026-12-5 电阻的串联与并联：分压、分流与混联化简 电阻串并联完全指南：串联分压、并联分流的公式与推导，混联电路的化简步骤，等效电阻、功率分配规律与高频易错点，附典型例题。 阅读全文 电阻的串联与并联：分压、分流与混联化简" [ref=e161] [cursor=pointer]:
+            - /url: "#/post/class1-4"
+            - generic [ref=e162]:
+              - generic [ref=e163]:
+                - generic [ref=e164]: 电气技术
+                - time [ref=e165]: 2026-12-5
+              - heading "电阻的串联与并联：分压、分流与混联化简" [level=3] [ref=e166]
+              - paragraph [ref=e167]: 电阻串并联完全指南：串联分压、并联分流的公式与推导，混联电路的化简步骤，等效电阻、功率分配规律与高频易错点，附典型例题。
+              - generic [ref=e168]: 阅读全文
+            - img "电阻的串联与并联：分压、分流与混联化简" [ref=e172]
+        - navigation "分页" [ref=e173]:
+          - link "1" [ref=e174] [cursor=pointer]:
+            - /url: "#/"
+          - link "2" [ref=e175] [cursor=pointer]:
+            - /url: "#/page/2"
+          - link "3" [ref=e176] [cursor=pointer]:
+            - /url: "#/page/3"
+          - link [ref=e177] [cursor=pointer]:
+            - /url: "#/page/2"
+    - contentinfo [ref=e180]:
+      - generic [ref=e181]:
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - generic [ref=e184]: KZ.
+            - paragraph [ref=e185]: 记录代码、设计与生活之间的缝隙
+          - navigation "分类" [ref=e186]:
+            - link "文章" [ref=e187] [cursor=pointer]:
+              - /url: "#/"
+            - link "归档" [ref=e192] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "标签" [ref=e197] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "分类" [ref=e202] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "关于" [ref=e209] [cursor=pointer]:
+              - /url: "#/about"
+            - link "友情链接" [ref=e214] [cursor=pointer]:
+              - /url: "#/links"
+            - link "留言板" [ref=e219] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "网站收藏" [ref=e224] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e228]:
+          - paragraph [ref=e229]: © 2026 Kzure Lab 保留所有权利
+          - paragraph [ref=e230]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown
+  - toolbar "Quick actions" [ref=e231]:
+    - generic "拖动" [ref=e232]: ⋮⋮
+    - link "文章" [ref=e233] [cursor=pointer]:
+      - /url: "#/"
+    - link "归档" [ref=e239] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "标签" [ref=e245] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "分类" [ref=e251] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "关于" [ref=e259] [cursor=pointer]:
+      - /url: "#/about"
+    - link "友情链接" [ref=e265] [cursor=pointer]:
+      - /url: "#/links"
+    - link "留言板" [ref=e271] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "网站收藏" [ref=e277] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "搜索" [ref=e283] [cursor=pointer]
+    - button "Language" [ref=e287] [cursor=pointer]
+    - button "选择主题" [ref=e291] [cursor=pointer]
+    - button "Back to top" [ref=e295] [cursor=pointer]

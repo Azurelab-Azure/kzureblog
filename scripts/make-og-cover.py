@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'assets', 'media', 'og-cover.png')
+OUT = os.path.join(ROOT, 'assets', 'media', 'og-cover.webp')
 
 W, H = 1200, 630
 img = Image.new('RGB', (W, H), '#faf9f6')

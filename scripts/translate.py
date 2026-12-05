@@ -84,7 +84,7 @@ for post in posts_data.get('posts', []):
     post['file'] = 'content/posts/ch/%s.md' % stem
     post['fileEn'] = 'content/posts/en/%sen.md' % stem
     # 封面规则：assets/covers/{id}.png（SVG 作备份，PNG 保证浏览器兼容）
-    post['cover'] = './assets/covers/%s.png' % pid
+    post['cover'] = './assets/covers/%s.webp' % pid
 write_json(posts_path, posts_data)
 
 # ---------- 3. 站点/分类/标签/友链/关于/收藏 ----------

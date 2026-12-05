@@ -172,9 +172,9 @@ def make_cover(post):
     d.rounded_rectangle([76, 570, 132, 626], radius=12, fill=hexrgb(accent))
     d.text((104, 598), 'KZ', font=font(22, True), fill=WHITE, anchor='mm')
 
-    path = os.path.join(OUT, pid + '.png')
+    path = os.path.join(OUT, pid + '.webp')
     img.save(path, 'PNG', optimize=True)
-    print('created', pid + '.png')
+    print('created', pid + '.webp')
 
 # 从 posts.json 读取全部文章
 # 注意：harry-potter-preview 使用 AI 生成的电影质感封面，跳过模板生成

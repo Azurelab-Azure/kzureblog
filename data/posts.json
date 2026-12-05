@@ -25,7 +25,7 @@
         "博客"
       ],
       "featured": true,
-      "cover": "./assets/covers/notice-migration.png",
+      "cover": "./assets/covers/notice-migration.webp",
       "titleEn": "Announcement: Old Blog Migration Complete, New Site Live",
       "summaryEn": "All posts from the old blog have been migrated, dated December 5, 2026. This post also introduces the new static site with bilingual reading, floating dock, four themes and five device tiers."
     },
@@ -55,7 +55,7 @@
         "哈利波特"
       ],
       "featured": false,
-      "cover": "./assets/covers/harry-potter-preview.png",
+      "cover": "./assets/covers/harry-potter-preview.webp",
       "titleEn": "The Harry Potter Series Trailer: That World Is Back",
       "summaryEn": "Thoughts on the Harry Potter TV trailer: settings, casting, differences from the films, and why that magical world still moves us. A post outside of tech."
     },
@@ -89,7 +89,7 @@
         "电动机控制"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-7.png",
+      "cover": "./assets/covers/class1-7.webp",
       "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
       "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
     },
@@ -122,7 +122,7 @@
         "开关电路"
       ],
       "featured": false,
-      "cover": "./assets/covers/class2-3.png",
+      "cover": "./assets/covers/class2-3.webp",
       "titleEn": "Transistor Conduction and Cutoff: Switching States and Circuit Analysis",
       "summaryEn": "A guide to transistor switching: emitter and collector junction biasing, cutoff and saturation conditions, NPN switch analysis and base resistor calculation, with examples and self-tests."
     },
@@ -152,7 +152,7 @@
         "复习"
       ],
       "featured": false,
-      "cover": "./assets/covers/class2-2.png",
+      "cover": "./assets/covers/class2-2.webp",
       "titleEn": "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers",
       "summaryEn": "A one-page quick reference of electronics formulas covering semiconductors, diodes, zeners, rectifiers, transistors, quiescent points and amplifier gain.",
       "keywordsEn": [
@@ -192,7 +192,7 @@
         "三极管"
       ],
       "featured": true,
-      "cover": "./assets/covers/class2-1.png",
+      "cover": "./assets/covers/class2-1.webp",
       "titleEn": "Semiconductors and Diodes: From PN Junction to Rectifiers",
       "summaryEn": "Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridge rectifiers, transistor states and amplifiers.",
       "keywordsEn": [
@@ -231,7 +231,7 @@
         "戴维南"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-5.png",
+      "cover": "./assets/covers/class1-5.webp",
       "titleEn": "Complex DC Circuit Analysis: Branch Current, Thevenin and Superposition",
       "summaryEn": "Three classic methods for complex DC circuits: branch current with KCL/KVL, Thevenin's theorem with open-circuit voltage and equivalent resistance, and superposition.",
       "keywordsEn": [
@@ -269,7 +269,7 @@
         "电路化简"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-4.png",
+      "cover": "./assets/covers/class1-4.webp",
       "titleEn": "Resistors in Series and Parallel: Voltage and Current Division",
       "summaryEn": "A complete guide to series and parallel resistors: formulas, mixed-circuit simplification, equivalent resistance, power distribution and common pitfalls, with examples.",
       "keywordsEn": [
@@ -309,7 +309,7 @@
         "元器件"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-3.png",
+      "cover": "./assets/covers/class1-3.webp",
       "titleEn": "Circuit Basics: Current, Voltage and Three Key Components",
       "summaryEn": "Introductory electrical engineering: circuit composition, current, voltage, potential and power, the three passive components and ideal sources, with examples and self-tests.",
       "keywordsEn": [
@@ -351,7 +351,7 @@
         "低压电器"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-6.png",
+      "cover": "./assets/covers/class1-6.webp",
       "titleEn": "Understanding Fuses: Structure, Parameters and Selection",
       "summaryEn": "A complete guide to fuses (FU): definition, types, structure and the Joule-heating principle, time-current characteristics, parameters, eight selection rules and breaker comparison.",
       "keywordsEn": [
@@ -393,7 +393,7 @@
         "低压电器"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-2.png",
+      "cover": "./assets/covers/class1-2.webp",
       "titleEn": "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection",
       "summaryEn": "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters, five selection rules and engineering examples.",
       "keywordsEn": [
@@ -434,7 +434,7 @@
         "电器分类"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-1.png",
+      "cover": "./assets/covers/class1-1.webp",
       "titleEn": "Low-Voltage vs High-Voltage Apparatus: Classification and Selection",
       "summaryEn": "First lesson in factory electrical control: the boundary between low and high voltage, and a systematic classification of common electrical apparatus by purpose and operation.",
       "keywordsEn": [
@@ -473,7 +473,7 @@
         "静态站点"
       ],
       "featured": true,
-      "cover": "./assets/covers/hello-kz.png",
+      "cover": "./assets/covers/hello-kz.webp",
       "titleEn": "Hello, KZ. Notes: Birth of a Static Blog",
       "summaryEn": "How a static blog was built from scratch: no backend, data in JSON, posts in Markdown, and how minimal vanilla HTML/CSS/JS powers archives, categories, tags and search.",
       "keywordsEn": [
