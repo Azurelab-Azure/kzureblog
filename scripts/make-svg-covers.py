@@ -17,6 +17,8 @@ COVERS = {
     'class1-6': ('Fuses', 'Structure & Protection', '#c2410c', 'circuit'),
     'class2-1': ('Semiconductors', 'Diodes & Rectifiers', '#2563eb', 'chip'),
     'class2-2': ('Electronics Formulas', 'Quick Reference', '#2563eb', 'chip'),
+    'class2-3': ('Conduction & Cutoff', 'Transistor Switching', '#2563eb', 'chip'),
+    'class1-7': ('AC Contactor', 'Structure & Working Principle', '#c2410c', 'circuit'),
     'hello-kz': ('Hello, KZ. Notes', 'A Static Blog Is Born', '#059669', 'pen'),
 }
 

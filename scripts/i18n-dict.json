@@ -35,6 +35,14 @@
     "class2-2": {
       "titleEn": "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers",
       "summaryEn": "A one-page quick reference of electronics formulas covering semiconductors, diodes, zeners, rectifiers, transistors, quiescent points and amplifier gain."
+    },
+    "class2-3": {
+      "titleEn": "Transistor Conduction and Cutoff: Switching States and Circuit Analysis",
+      "summaryEn": "A guide to transistor switching: emitter and collector junction biasing, cutoff and saturation conditions, NPN switch analysis and base resistor calculation, with examples and self-tests."
+    },
+    "class1-7": {
+      "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
+      "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
     }
   },
   "keywords": {
@@ -96,6 +104,25 @@
     "JSON": "JSON",
     "Markdown": "Markdown",
     "原生 JavaScript": "Vanilla JavaScript",
-    "独立开发": "Indie development"
+    "独立开发": "Indie development",
+    "导通": "Conduction",
+    "截止": "Cutoff",
+    "饱和": "Saturation",
+    "放大区": "Active region",
+    "发射结": "Emitter junction",
+    "集电结": "Collector junction",
+    "开关电路": "Switching circuit",
+    "基极电阻": "Base resistor",
+    "交流接触器": "AC contactor",
+    "接触器": "Contactor",
+    "电磁铁": "Electromagnet",
+    "主触点": "Main contact",
+    "辅助触点": "Auxiliary contact",
+    "线圈": "Coil",
+    "衔铁": "Armature",
+    "灭弧": "Arc extinguishing",
+    "自锁": "Self-locking",
+    "互锁": "Interlocking",
+    "短路环": "Shading ring"
   }
 }

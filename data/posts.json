@@ -1,6 +1,73 @@
 {
   "posts": [
     {
+      "id": "class1-7",
+      "title": "认识交流接触器：结构原理、技术参数与选用方法",
+      "date": "2026-12-12",
+      "updated": "2026-12-12",
+      "type": "md",
+      "file": "content/posts/ch/class1-7.md",
+      "fileEn": "content/posts/en/class1-7en.md",
+      "summary": "交流接触器（KM）完全指南：定义、结构组成、主触点与辅助触点、电磁吸合原理、短路环、技术参数、选用原则与常见故障处理。",
+      "keywords": [
+        "交流接触器",
+        "KM",
+        "主触点",
+        "辅助触点",
+        "电磁铁",
+        "自锁",
+        "互锁",
+        "短路环",
+        "低压电器"
+      ],
+      "categories": [
+        "工厂电气"
+      ],
+      "tags": [
+        "工厂电气",
+        "接触器",
+        "低压电器",
+        "电动机控制"
+      ],
+      "featured": false,
+      "cover": "./assets/covers/class1-7.png",
+      "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
+      "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
+    },
+    {
+      "id": "class2-3",
+      "title": "三极管的导通与截止：开关状态判断与电路分析",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "type": "md",
+      "file": "content/posts/ch/class2-3.md",
+      "fileEn": "content/posts/en/class2-3en.md",
+      "summary": "三极管开关电路入门：发射结与集电结的偏置组合、截止与饱和导通条件、NPN开关电路分析与基极电阻计算，含典型例题与自测题。",
+      "keywords": [
+        "三极管",
+        "导通",
+        "截止",
+        "饱和",
+        "放大区",
+        "发射结",
+        "集电结",
+        "开关电路",
+        "基极电阻"
+      ],
+      "categories": [
+        "电子技术"
+      ],
+      "tags": [
+        "电子技术",
+        "三极管",
+        "开关电路"
+      ],
+      "featured": false,
+      "cover": "./assets/covers/class2-3.png",
+      "titleEn": "Transistor Conduction and Cutoff: Switching States and Circuit Analysis",
+      "summaryEn": "A guide to transistor switching: emitter and collector junction biasing, cutoff and saturation conditions, NPN switch analysis and base resistor calculation, with examples and self-tests."
+    },
+    {
       "id": "class2-2",
       "title": "电子技术核心公式速查：二极管、三极管与放大电路",
       "date": "2026-12-9",

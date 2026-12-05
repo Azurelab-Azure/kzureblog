@@ -1,0 +1,460 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - link "Home" [ref=e7] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e10] [cursor=pointer]:
+              - /url: "#/archive"
+            - generic [ref=e13]: "Understanding AC Contactors: Structure, Principle and Selection"
+          - generic [ref=e14]: Post
+          - 'heading "Understanding AC Contactors: Structure, Principle and Selection" [level=1] [ref=e18]'
+          - paragraph [ref=e19]: "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
+          - generic [ref=e20]: Article body is original; titles and summaries follow the selected language.
+          - generic [ref=e24]:
+            - time [ref=e29]: 2026年12月12日
+            - generic [ref=e30]: 32 分钟
+            - generic [ref=e34]: Kzure
+          - generic [ref=e38]:
+            - link "Factory Electrical" [ref=e39] [cursor=pointer]:
+              - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - generic [ref=e42]: Factory Electrical
+            - link "接触器" [ref=e45] [cursor=pointer]:
+              - /url: "#/tag/%E6%8E%A5%E8%A7%A6%E5%99%A8"
+            - link "Low Voltage" [ref=e48] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+            - link "电动机控制" [ref=e51] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%8A%A8%E6%9C%BA%E6%8E%A7%E5%88%B6"
+        - 'img "Understanding AC Contactors: Structure, Principle and Selection" [ref=e55]'
+        - generic [ref=e56]:
+          - blockquote [ref=e57]:
+            - paragraph [ref=e58]:
+              - text: In previous issues we met protection devices like circuit breakers and fuses. From this issue we enter the world of
+              - strong [ref=e59]: control devices
+              - text: .The AC contactor is one of the most common components in factory electrical control, with the letter symbol
+              - strong [ref=e60]: KM
+              - text: . Starting, stopping and reversing a three-phase induction motor almost always involve it. Once you grasp the idea of "an electromagnet driving contacts", it is no longer mysterious.
+          - heading "1. Definition" [level=2] [ref=e61]
+          - heading "Basic Concept" [level=3] [ref=e62]
+          - paragraph [ref=e63]:
+            - text: An
+            - strong [ref=e64]: AC contactor
+            - text: is an automatic control device that uses
+            - strong [ref=e65]: electromagnetic force
+            - text: to open or close contacts, thereby switching AC circuits remotely.
+          - paragraph [ref=e66]:
+            - text: "Letter symbol:"
+            - strong [ref=e67]: KM
+          - paragraph [ref=e68]:
+            - text: Its core function is to
+            - strong [ref=e69]: use a small control signal (coil current) to switch a large load current (main contact current)
+            - text: . A typical application is starting and stopping a three-phase induction motor.
+          - blockquote [ref=e70]:
+            - paragraph [ref=e71]: "Memory tip: a contactor is essentially a \"remote-controlled big switch\". When the coil is energized, contacts close; when de-energized, contacts open."
+          - heading "Why \"AC\"?" [level=3] [ref=e72]
+          - paragraph [ref=e73]:
+            - text: Because its coil is usually powered by
+            - strong [ref=e74]: AC
+            - text: (AC 380V or 220V) and its main contacts switch
+            - strong [ref=e75]: AC circuits
+            - text: . The counterpart is a DC contactor (DC coil).
+          - heading "2. Functions and Classification" [level=2] [ref=e76]
+          - heading "Main Functions" [level=3] [ref=e77]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - strong [ref=e80]: Switch circuits
+              - text: ": main contacts connect or disconnect high-current circuits;"
+            - listitem [ref=e81]:
+              - strong [ref=e82]: Frequent operation
+              - text: ": can operate thousands of times per hour, far more than a circuit breaker;"
+            - listitem [ref=e83]:
+              - strong [ref=e84]: Remote control
+              - text: ": achieved by energizing or de-energizing the coil;"
+            - listitem [ref=e85]:
+              - strong [ref=e86]: Undervoltage / no-voltage protection
+              - text: ": when the coil loses power, main contacts open automatically and the motor will not self-start when power returns."
+          - blockquote [ref=e87]:
+            - paragraph [ref=e88]:
+              - text: "Note: a contactor"
+              - strong [ref=e89]: cannot
+              - text: interrupt short-circuit currents (it lacks the arc-quenching capability). Short-circuit protection requires a breaker or fuse; overload protection requires a thermal relay.
+          - heading "Classification" [level=3] [ref=e90]
+          - table [ref=e92]:
+            - rowgroup [ref=e93]:
+              - row [ref=e94]:
+                - columnheader "Method" [ref=e95]
+                - columnheader "Categories" [ref=e96]
+            - rowgroup [ref=e97]:
+              - row [ref=e98]:
+                - cell "By operation" [ref=e99]
+                - cell "Electromagnetic, pneumatic, hydraulic" [ref=e100]
+              - row [ref=e101]:
+                - cell "By contact count" [ref=e102]
+                - cell "3-pole, 4-pole, 5-pole" [ref=e103]
+              - row [ref=e104]:
+                - cell "By arc medium" [ref=e105]
+                - cell "Air, vacuum" [ref=e106]
+              - row [ref=e107]:
+                - cell "By mounting" [ref=e108]
+                - cell "DIN-rail, screw-fixed" [ref=e109]
+              - row [ref=e110]:
+                - cell "By duty" [ref=e111]
+                - cell "General purpose (AC-3), special duty" [ref=e112]
+          - paragraph [ref=e113]:
+            - text: "Common series:"
+            - strong [ref=e114]: CJ10
+            - text: ","
+            - strong [ref=e115]: CJ20
+            - text: ","
+            - strong [ref=e116]: CJX2
+            - text: ","
+            - strong [ref=e117]: LC1
+            - text: .
+          - blockquote [ref=e118]:
+            - paragraph [ref=e119]: "Model example CJX2-3210: CJ = AC contactor, X = compact, 2 = design number, 32 = rated current 32A, 10 = 1 normally-open auxiliary contact, 0 normally-closed."
+          - heading "3. Structure and Working Principle" [level=2] [ref=e120]
+          - heading "Structure" [level=3] [ref=e121]
+          - table [ref=e123]:
+            - rowgroup [ref=e124]:
+              - row [ref=e125]:
+                - columnheader "Part" [ref=e126]
+                - columnheader "Components" [ref=e127]
+                - columnheader "Role" [ref=e128]
+            - rowgroup [ref=e129]:
+              - row [ref=e130]:
+                - cell [ref=e131]:
+                  - strong [ref=e132]: Electromagnetic system
+                - cell "Coil, fixed core, moving armature" [ref=e133]
+                - cell "Generates magnetic force to drive contacts" [ref=e134]
+              - row [ref=e135]:
+                - cell [ref=e136]:
+                  - strong [ref=e137]: Contact system
+                - cell "3 main contacts + auxiliary contacts" [ref=e138]
+                - cell "Switch the circuit" [ref=e139]
+              - row [ref=e140]:
+                - cell [ref=e141]:
+                  - strong [ref=e142]: Arc extinguisher
+                - cell "Arc chutes, covers" [ref=e143]
+                - cell "Quench arcs when contacts open" [ref=e144]
+              - row [ref=e145]:
+                - cell [ref=e146]:
+                  - strong [ref=e147]: Other parts
+                - cell "Springs, buffers, housing, terminals" [ref=e148]
+                - cell "Reset, damping, mounting, wiring" [ref=e149]
+          - heading "Contact Types" [level=3] [ref=e150]
+          - table [ref=e152]:
+            - rowgroup [ref=e153]:
+              - row [ref=e154]:
+                - columnheader "Type" [ref=e155]
+                - columnheader "Symbol" [ref=e156]
+                - columnheader "State" [ref=e157]
+                - columnheader "Use" [ref=e158]
+            - rowgroup [ref=e159]:
+              - row [ref=e160]:
+                - cell [ref=e161]:
+                  - strong [ref=e162]: Main contacts
+                - cell "KM (3 pairs)" [ref=e163]
+                - cell "Normally open" [ref=e164]
+                - cell "Switch the three-phase main circuit" [ref=e165]
+              - row [ref=e166]:
+                - cell [ref=e167]:
+                  - strong [ref=e168]: NO auxiliary
+                - cell "KM (NO)" [ref=e169]
+                - cell "Open when coil off" [ref=e170]
+                - cell "Self-locking, signal transfer" [ref=e171]
+              - row [ref=e172]:
+                - cell [ref=e173]:
+                  - strong [ref=e174]: NC auxiliary
+                - cell "KM (NC)" [ref=e175]
+                - cell "Closed when coil off" [ref=e176]
+                - cell "Interlocking, stop control" [ref=e177]
+          - blockquote [ref=e178]:
+            - paragraph [ref=e179]:
+              - text: "Memory tip:"
+              - strong [ref=e180]: main contacts are always normally open
+              - text: ; auxiliary contacts come in NO and NC types. Main contacts are drawn in the power circuit; auxiliary contacts in the control circuit.
+          - heading "Working Principle" [level=3] [ref=e181]
+          - paragraph [ref=e182]:
+            - strong [ref=e183]: Coil energized
+            - text: ":"
+          - list [ref=e184]:
+            - listitem [ref=e185]: Current flows through the coil, generating magnetic force;
+            - listitem [ref=e186]:
+              - text: The armature is pulled in,
+              - strong [ref=e187]: closing
+              - text: the main contacts and connecting power to the motor;
+            - listitem [ref=e188]: NO auxiliary contacts close, NC auxiliary contacts open;
+            - listitem [ref=e189]: The return spring is compressed, storing energy.
+          - paragraph [ref=e190]:
+            - strong [ref=e191]: Coil de-energized
+            - text: ":"
+          - list [ref=e192]:
+            - listitem [ref=e193]: Magnetic force disappears;
+            - listitem [ref=e194]: The return spring releases the armature;
+            - listitem [ref=e195]:
+              - text: Main contacts
+              - strong [ref=e196]: open
+              - text: ", cutting power to the motor;"
+            - listitem [ref=e197]: Auxiliary contacts return to their original state.
+          - blockquote [ref=e198]:
+            - paragraph [ref=e199]:
+              - text: "Memory tip:"
+              - strong [ref=e200]: energized = pull in, de-energized = release
+              - text: . This is the most important rule of contactors and the basis for analyzing control circuits.
+          - heading "Special Treatment of AC Cores" [level=3] [ref=e201]
+          - paragraph [ref=e202]: "AC current changes magnitude and direction continuously, causing the magnetic force to fluctuate and the armature to vibrate and make noise. Solutions:"
+          - list [ref=e203]:
+            - listitem [ref=e204]:
+              - text: Install a
+              - strong [ref=e205]: shading ring
+              - text: on the core face, creating a phase difference in part of the flux so the combined force always exceeds the spring force;
+            - listitem [ref=e206]:
+              - text: Laminate the core with
+              - strong [ref=e207]: silicon steel sheets
+              - text: to reduce eddy current losses and heating.
+          - blockquote [ref=e208]:
+            - paragraph [ref=e209]: "Pitfall: a broken shading ring causes loud buzzing when the contactor pulls in and can burn pits into the core face — replace it promptly."
+          - heading "4. Technical Parameters" [level=2] [ref=e210]
+          - table [ref=e212]:
+            - rowgroup [ref=e213]:
+              - row [ref=e214]:
+                - columnheader "Parameter" [ref=e215]
+                - columnheader "Meaning" [ref=e216]
+            - rowgroup [ref=e217]:
+              - row [ref=e218]:
+                - cell [ref=e219]:
+                  - text: Rated operating voltage
+                  - code [ref=e220]: U_N
+                - cell "Main contact voltage, typically 380V" [ref=e221]
+              - row [ref=e222]:
+                - cell [ref=e223]:
+                  - text: Rated current
+                  - code [ref=e224]: I_N
+                - cell "Maximum continuous main contact current" [ref=e225]
+              - row [ref=e226]:
+                - cell [ref=e227]:
+                  - text: Coil voltage
+                  - code [ref=e228]: U_c
+                - cell "AC 380V / 220V / 36V" [ref=e229]
+              - row [ref=e230]:
+                - cell "Mechanical life" [ref=e231]
+                - cell "Operations without load, millions" [ref=e232]
+              - row [ref=e233]:
+                - cell "Electrical life" [ref=e234]
+                - cell "Operations under load, hundreds of thousands" [ref=e235]
+              - row [ref=e236]:
+                - cell "Operating frequency" [ref=e237]
+                - cell "Typically 600–1200 operations/hour" [ref=e238]
+              - row [ref=e239]:
+                - cell "Pull-in voltage" [ref=e240]
+                - cell "About 85%–105% of rated coil voltage" [ref=e241]
+          - blockquote [ref=e242]:
+            - paragraph [ref=e243]: "Note: coil voltage must match the control supply. Connecting a 220V coil to 380V will burn it out; connecting to 36V will not pull it in."
+          - heading "5. Selection Principles" [level=2] [ref=e244]
+          - list [ref=e245]:
+            - listitem [ref=e246]:
+              - strong [ref=e247]: Type
+              - text: ": AC contactors (CJ series) for AC loads, DC contactors for DC loads."
+            - listitem [ref=e248]:
+              - strong [ref=e249]: Rated voltage
+              - text: ": main contact voltage ≥ circuit voltage (typically 380V)."
+            - listitem [ref=e250]:
+              - strong [ref=e251]: Rated current
+              - text: ": main contact current ≥ load current. For motors,"
+              - code [ref=e252]: I_N ≥ I_M / 0.8~1
+              - text: ", or roughly 2A per kW as a rule of thumb."
+            - listitem [ref=e253]:
+              - strong [ref=e254]: Coil voltage
+              - text: ": must match the control supply (AC 380V, 220V or 36V)."
+            - listitem [ref=e255]:
+              - strong [ref=e256]: Contact count
+              - text: ": enough main and auxiliary contacts for the control circuit; add auxiliary blocks if needed."
+            - listitem [ref=e257]:
+              - strong [ref=e258]: Operating frequency
+              - text: ": actual frequency must not exceed the rated value."
+          - heading "Selection Example" [level=3] [ref=e259]
+          - paragraph [ref=e260]: "A three-phase motor: 4kW, 380V, rated current about 8A. Control supply AC 220V."
+          - list [ref=e261]:
+            - listitem [ref=e262]:
+              - text: "Main contact current:"
+              - code [ref=e263]: 8A × 1.2 = 9.6A
+              - text: → choose
+              - strong [ref=e264]: 12A or 16A
+              - text: class with margin
+            - listitem [ref=e265]:
+              - text: "Coil voltage: choose"
+              - strong [ref=e266]: AC 220V
+            - listitem [ref=e267]: "Model: CJX2-1210 (12A, 1 NO auxiliary contact)"
+          - blockquote [ref=e268]:
+            - paragraph [ref=e269]:
+              - text: "Memory tip:"
+              - strong [ref=e270]: voltage from supply, current from load, coil from control circuit
+              - text: . Get these three right and selection is basically correct.
+          - heading "6. Common Faults" [level=2] [ref=e271]
+          - table [ref=e273]:
+            - rowgroup [ref=e274]:
+              - row [ref=e275]:
+                - columnheader "Symptom" [ref=e276]
+                - columnheader "Possible cause" [ref=e277]
+                - columnheader "Solution" [ref=e278]
+            - rowgroup [ref=e279]:
+              - row [ref=e280]:
+                - cell "Won't pull in" [ref=e281]
+                - cell "Broken coil, low supply voltage, mechanical jam" [ref=e282]
+                - cell "Measure coil resistance, check voltage, clean mechanism" [ref=e283]
+              - row [ref=e284]:
+                - cell "Buzzing after pull-in" [ref=e285]
+                - cell "Broken shading ring, dirty or uneven core face" [ref=e286]
+                - cell "Replace ring, clean core face" [ref=e287]
+              - row [ref=e288]:
+                - cell "Burnt contacts" [ref=e289]
+                - cell "Insufficient contact pressure, high frequency, short circuit" [ref=e290]
+                - cell "Adjust spring, replace contacts, check for short circuit" [ref=e291]
+              - row [ref=e292]:
+                - cell "Coil overheating" [ref=e293]
+                - cell "Overvoltage, frequent switching, shorted turns" [ref=e294]
+                - cell "Verify voltage, reduce frequency, replace coil" [ref=e295]
+              - row [ref=e296]:
+                - cell "Slow release" [ref=e297]
+                - cell "Tired spring, residual magnetism, jam" [ref=e298]
+                - cell "Replace spring, add non-magnetic shim, clean" [ref=e299]
+          - heading "7. Contactor vs Relay" [level=2] [ref=e300]
+          - table [ref=e302]:
+            - rowgroup [ref=e303]:
+              - row [ref=e304]:
+                - columnheader "Item" [ref=e305]
+                - columnheader "AC contactor" [ref=e306]
+                - columnheader "Intermediate relay" [ref=e307]
+            - rowgroup [ref=e308]:
+              - row [ref=e309]:
+                - cell "Main contacts" [ref=e310]
+                - cell "Yes, handle high current" [ref=e311]
+                - cell "No, small contact current (5–10A)" [ref=e312]
+              - row [ref=e313]:
+                - cell "Arc extinguisher" [ref=e314]
+                - cell "Yes" [ref=e315]
+                - cell "No" [ref=e316]
+              - row [ref=e317]:
+                - cell "Main use" [ref=e318]
+                - cell "Control motors and high-power loads" [ref=e319]
+                - cell "Signal transfer, expanding contact count" [ref=e320]
+              - row [ref=e321]:
+                - cell "Contact count" [ref=e322]
+                - cell "Few (3 main + auxiliaries)" [ref=e323]
+                - cell "Many (8 or more)" [ref=e324]
+          - blockquote [ref=e325]:
+            - paragraph [ref=e326]:
+              - text: "Memory tip:"
+              - strong [ref=e327]: contactors handle big currents, relays handle small signals
+              - text: . They are often used together to build complete control logic.
+          - heading "8. Self-test" [level=2] [ref=e328]
+          - list [ref=e329]:
+            - listitem [ref=e330]: What is the letter symbol for an AC contactor and what is its core function?
+          - group [ref=e331]:
+            - generic "Answer" [ref=e332]
+          - list [ref=e333]:
+            - listitem [ref=e334]: What happens to main and auxiliary contacts when the coil is energized or de-energized?
+          - group [ref=e335]:
+            - generic "Answer" [ref=e336]
+          - list [ref=e337]:
+            - listitem [ref=e338]: Why does an AC contactor core need a shading ring?
+          - group [ref=e339]:
+            - generic "Answer" [ref=e340]
+          - list [ref=e341]:
+            - listitem [ref=e342]: For a 10A motor with AC 380V control supply, how to select a contactor?
+          - group [ref=e343]:
+            - generic "Answer" [ref=e344]
+          - list [ref=e345]:
+            - listitem [ref=e346]: Can a contactor replace a circuit breaker for short-circuit protection?
+          - group [ref=e347]:
+            - generic "Answer" [ref=e348]
+          - separator [ref=e349]
+          - paragraph [ref=e350]: That's all for this issue. Next we continue with low-voltage control devices. By and happy.
+          - separator [ref=e351]
+          - list [ref=e352]:
+            - listitem [ref=e353]:
+              - strong [ref=e354]: Copyright
+              - text: ": © 2026 Kzure Lab. All rights reserved."
+            - listitem [ref=e355]:
+              - strong [ref=e356]: Usage
+              - text: ": For research. Questions to chzurelab@outlook.com"
+            - listitem [ref=e357]:
+              - strong [ref=e358]: Links
+              - text: ": www.codegin.top"
+        - generic [ref=e365]:
+          - heading "Related Posts" [level=2] [ref=e366]
+          - generic [ref=e370]:
+            - 'link "工厂电气 Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection A complete guide to low-voltage circuit breakers: definition…" [ref=e371] [cursor=pointer]':
+              - /url: "#/post/class1-2"
+              - generic [ref=e372]: 工厂电气
+              - strong [ref=e373]: "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection"
+              - generic [ref=e374]: "A complete guide to low-voltage circuit breakers: definition…"
+            - 'link "工厂电气 Low-Voltage vs High-Voltage Apparatus: Classification and Selection First lesson in factory electrical control: the boundary bet…" [ref=e375] [cursor=pointer]':
+              - /url: "#/post/class1-1"
+              - generic [ref=e376]: 工厂电气
+              - strong [ref=e377]: "Low-Voltage vs High-Voltage Apparatus: Classification and Selection"
+              - generic [ref=e378]: "First lesson in factory electrical control: the boundary bet…"
+            - 'link "工厂电气 Understanding Fuses: Structure, Parameters and Selection A complete guide to fuses (FU): definition, types, structure…" [ref=e379] [cursor=pointer]':
+              - /url: "#/post/class1-6"
+              - generic [ref=e380]: 工厂电气
+              - strong [ref=e381]: "Understanding Fuses: Structure, Parameters and Selection"
+              - generic [ref=e382]: "A complete guide to fuses (FU): definition, types, structure…"
+        - navigation [ref=e383]:
+          - link [ref=e384] [cursor=pointer]:
+            - /url: "#/post/class2-3"
+            - generic [ref=e385]: Previous
+            - strong [ref=e388]: "Transistor Conduction and Cutoff: Switching States and Circuit Analysis"
+          - link [ref=e389] [cursor=pointer]:
+            - /url: "#/post/hello-kz"
+            - generic [ref=e390]: Next
+            - strong [ref=e393]: "Hello, KZ. Notes: Birth of a Static Blog"
+    - contentinfo [ref=e394]:
+      - generic [ref=e395]:
+        - generic [ref=e396]:
+          - generic [ref=e397]:
+            - generic [ref=e398]: KZ.
+            - paragraph [ref=e399]: Notes between code, design and life
+          - navigation "Categories" [ref=e400]:
+            - link "Posts" [ref=e401] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e406] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "Tags" [ref=e411] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "Categories" [ref=e416] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "About" [ref=e423] [cursor=pointer]:
+              - /url: "#/about"
+            - link "Links" [ref=e428] [cursor=pointer]:
+              - /url: "#/links"
+            - link "Guestbook" [ref=e433] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "Bookmarks" [ref=e438] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e442]:
+          - paragraph [ref=e443]: © 2026 Kzure Lab All rights reserved
+          - paragraph [ref=e444]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown
+  - toolbar "Quick actions" [ref=e445]:
+    - generic "Drag to move" [ref=e446]: ⋮⋮
+    - link "Posts" [ref=e447] [cursor=pointer]:
+      - /url: "#/"
+    - link "Archive" [ref=e453] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "Tags" [ref=e459] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "Categories" [ref=e465] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "About" [ref=e473] [cursor=pointer]:
+      - /url: "#/about"
+    - link "Links" [ref=e479] [cursor=pointer]:
+      - /url: "#/links"
+    - link "Guestbook" [ref=e485] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "Bookmarks" [ref=e491] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "Search" [ref=e497] [cursor=pointer]
+    - button "Language" [ref=e501] [cursor=pointer]
+    - button "Choose theme" [ref=e505] [cursor=pointer]
+    - button "Back to top" [ref=e509] [cursor=pointer]

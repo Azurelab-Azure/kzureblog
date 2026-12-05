@@ -1,0 +1,456 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - link "Home" [ref=e7] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e10] [cursor=pointer]:
+              - /url: "#/archive"
+            - generic [ref=e13]: "Transistor Conduction and Cutoff: Switching States and Circuit Analysis"
+          - generic [ref=e14]: Post
+          - 'heading "Transistor Conduction and Cutoff: Switching States and Circuit Analysis" [level=1] [ref=e18]'
+          - paragraph [ref=e19]: "A guide to transistor switching: emitter and collector junction biasing, cutoff and saturation conditions, NPN switch analysis and base resistor calculation, with examples and self-tests."
+          - generic [ref=e20]: Article body is original; titles and summaries follow the selected language.
+          - generic [ref=e24]:
+            - time [ref=e29]: 2026年12月11日
+            - generic [ref=e30]: 25 分钟
+            - generic [ref=e34]: Kzure
+          - generic [ref=e38]:
+            - link "Electronics" [ref=e39] [cursor=pointer]:
+              - /url: "#/category/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+            - generic [ref=e42]: Electronics
+            - link "Transistor" [ref=e45] [cursor=pointer]:
+              - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+            - link "开关电路" [ref=e48] [cursor=pointer]:
+              - /url: "#/tag/%E5%BC%80%E5%85%B3%E7%94%B5%E8%B7%AF"
+        - 'img "Transistor Conduction and Cutoff: Switching States and Circuit Analysis" [ref=e52]'
+        - generic [ref=e53]:
+          - blockquote [ref=e54]:
+            - paragraph [ref=e55]:
+              - text: "In the last issue we learned about diodes, which use one PN junction for one-way conduction. A transistor has two PN junctions and a third terminal — giving it an extra \"control\" dimension.A transistor can amplify signals or work as an electronic switch. This issue focuses on switching:"
+              - strong [ref=e56]: conduction
+              - text: and
+              - strong [ref=e57]: cutoff
+              - text: . Master these two states and amplifier circuits will come easily.
+          - heading "1. The Three Terminals" [level=2] [ref=e58]
+          - paragraph [ref=e59]:
+            - text: A transistor is formally called a
+            - strong [ref=e60]: Bipolar Junction Transistor (BJT)
+            - text: ". It has three terminals:"
+          - table [ref=e62]:
+            - rowgroup [ref=e63]:
+              - row [ref=e64]:
+                - columnheader "Terminal" [ref=e65]
+                - columnheader "Symbol" [ref=e66]
+                - columnheader "Role" [ref=e67]
+                - columnheader "Feature" [ref=e68]
+            - rowgroup [ref=e69]:
+              - row [ref=e70]:
+                - cell "Emitter" [ref=e71]
+                - cell "e" [ref=e72]
+                - cell "Emits charge carriers" [ref=e73]
+                - cell "Highest doping" [ref=e74]
+              - row [ref=e75]:
+                - cell "Base" [ref=e76]
+                - cell "b" [ref=e77]
+                - cell "Controls carriers" [ref=e78]
+                - cell "Very thin, lightly doped" [ref=e79]
+              - row [ref=e80]:
+                - cell "Collector" [ref=e81]
+                - cell "c" [ref=e82]
+                - cell "Collects carriers" [ref=e83]
+                - cell "Largest area" [ref=e84]
+          - paragraph [ref=e85]:
+            - text: "Two types:"
+            - strong [ref=e86]: NPN
+            - text: and
+            - strong [ref=e87]: PNP
+            - text: .
+          - list [ref=e88]:
+            - listitem [ref=e89]:
+              - strong [ref=e90]: NPN
+              - text: ": P region in the middle (base), N regions on both sides"
+            - listitem [ref=e91]:
+              - strong [ref=e92]: PNP
+              - text: ": N region in the middle, P regions on both sides"
+          - blockquote [ref=e93]:
+            - paragraph [ref=e94]: "Memory tip: the arrow points from base to emitter for NPN (outward), and from emitter to base for PNP (inward). The arrow always points toward the N region."
+          - heading "2. Biasing the Two Junctions" [level=2] [ref=e95]
+          - paragraph [ref=e96]: "A transistor contains two PN junctions:"
+          - list [ref=e97]:
+            - listitem [ref=e98]:
+              - strong [ref=e99]: Emitter junction
+              - text: ": between base b and emitter e"
+            - listitem [ref=e100]:
+              - strong [ref=e101]: Collector junction
+              - text: ": between base b and collector c"
+          - table [ref=e103]:
+            - rowgroup [ref=e104]:
+              - row [ref=e105]:
+                - columnheader "Bias combination" [ref=e106]
+                - columnheader "Emitter" [ref=e107]
+                - columnheader "Collector" [ref=e108]
+                - columnheader "State" [ref=e109]
+            - rowgroup [ref=e110]:
+              - row [ref=e111]:
+                - cell "Forward + Reverse" [ref=e112]
+                - cell "Forward" [ref=e113]
+                - cell "Reverse" [ref=e114]
+                - cell "Active (amplification)" [ref=e115]
+              - row [ref=e116]:
+                - cell "Forward + Forward" [ref=e117]
+                - cell "Forward" [ref=e118]
+                - cell "Forward" [ref=e119]
+                - cell "Saturation (conduction)" [ref=e120]
+              - row [ref=e121]:
+                - cell "Reverse + Reverse" [ref=e122]
+                - cell "Reverse" [ref=e123]
+                - cell "Reverse" [ref=e124]
+                - cell "Cutoff" [ref=e125]
+          - blockquote [ref=e126]:
+            - paragraph [ref=e127]:
+              - text: "Key rule:"
+              - strong [ref=e128]: A forward-biased emitter junction "opens the door"; a reverse-biased collector junction makes it "amplify"; both forward means saturated conduction.
+          - heading "3. Cutoff (Switch OFF)" [level=2] [ref=e129]
+          - heading "Conditions" [level=3] [ref=e130]
+          - paragraph [ref=e131]: "Cutoff occurs when:"
+          - list [ref=e132]:
+            - listitem [ref=e133]:
+              - text: The emitter junction is
+              - strong [ref=e134]: reverse biased
+              - text: or has
+              - strong [ref=e135]: zero bias
+              - text: (no base drive)
+            - listitem [ref=e136]:
+              - text: Base current
+              - code [ref=e137]: I_B = 0
+          - paragraph [ref=e138]:
+            - text: "For NPN:"
+            - code [ref=e139]: U_BE < 0.5V
+            - text: (about 0.7V needed for reliable conduction).
+          - heading "Characteristics" [level=3] [ref=e140]
+          - table [ref=e142]:
+            - rowgroup [ref=e143]:
+              - row [ref=e144]:
+                - columnheader "Item" [ref=e145]
+                - columnheader "Behavior" [ref=e146]
+            - rowgroup [ref=e147]:
+              - row [ref=e148]:
+                - cell "Base current" [ref=e149]
+                - cell [ref=e150]:
+                  - code [ref=e151]: I_B ≈ 0
+              - row [ref=e152]:
+                - cell "Collector current" [ref=e153]
+                - cell [ref=e154]:
+                  - code [ref=e155]: I_C ≈ 0
+                  - text: (only tiny leakage
+                  - code [ref=e156]: I_CEO
+                  - text: )
+              - row [ref=e157]:
+                - cell "c-e voltage" [ref=e158]
+                - cell [ref=e159]:
+                  - code [ref=e160]: U_CE ≈ V_CC
+                  - text: (near supply voltage)
+              - row [ref=e161]:
+                - cell "Equivalent" [ref=e162]
+                - cell [ref=e163]:
+                  - text: c-e acts as an
+                  - strong [ref=e164]: open switch
+          - blockquote [ref=e165]:
+            - paragraph [ref=e166]:
+              - text: "Memory tip: cutoff is a"
+              - strong [ref=e167]: closed door
+              - text: — almost no current flows between collector and emitter, and the supply voltage drops across c-e.
+          - paragraph [ref=e168]:
+            - text: For PNP, cutoff is
+            - code [ref=e169]: U_BE > -0.5V
+            - text: ; just reverse all polarities.
+          - heading "4. Conduction (Switch ON)" [level=2] [ref=e170]
+          - heading "Conditions" [level=3] [ref=e171]
+          - paragraph [ref=e172]: "For reliable conduction (saturation):"
+          - list [ref=e173]:
+            - listitem [ref=e174]:
+              - strong [ref=e175]: Emitter junction forward biased
+              - text: ": for NPN, base about 0.7V above emitter"
+            - listitem [ref=e176]:
+              - strong [ref=e177]: Sufficient base current
+              - text: ":"
+              - code [ref=e178]: I_B ≥ I_C(sat) / β
+          - paragraph [ref=e179]:
+            - text: where
+            - code [ref=e180]: I_C(sat) ≈ (V_CC − U_CE(sat)) / R_C
+            - text: .
+          - heading "Conduction Characteristics" [level=3] [ref=e181]
+          - table [ref=e183]:
+            - rowgroup [ref=e184]:
+              - row [ref=e185]:
+                - columnheader "Item" [ref=e186]
+                - columnheader "Behavior" [ref=e187]
+            - rowgroup [ref=e188]:
+              - row [ref=e189]:
+                - cell "Base current" [ref=e190]
+                - cell [ref=e191]:
+                  - code [ref=e192]: I_B > 0
+                  - text: (sufficient drive)
+              - row [ref=e193]:
+                - cell "Collector current" [ref=e194]
+                - cell [ref=e195]:
+                  - code [ref=e196]: I_C ≈ I_C(sat)
+                  - text: (maximum, no longer linear with
+                  - code [ref=e197]: I_B
+                  - text: )
+              - row [ref=e198]:
+                - cell "c-e voltage" [ref=e199]
+                - cell [ref=e200]:
+                  - code [ref=e201]: U_CE(sat) ≈ 0.3V
+                  - text: (near short circuit)
+              - row [ref=e202]:
+                - cell "Equivalent" [ref=e203]
+                - cell [ref=e204]:
+                  - text: c-e acts as a
+                  - strong [ref=e205]: closed switch
+          - blockquote [ref=e206]:
+            - paragraph [ref=e207]:
+              - text: "Memory tip: saturation is a"
+              - strong [ref=e208]: wide-open door
+              - text: — small voltage drop (about 0.3V for silicon), current set by the external resistor, no longer controlled by base current.
+          - heading "Saturation vs Active" [level=3] [ref=e209]
+          - table [ref=e211]:
+            - rowgroup [ref=e212]:
+              - row [ref=e213]:
+                - columnheader "State" [ref=e214]
+                - columnheader "Emitter" [ref=e215]
+                - columnheader "Collector" [ref=e216]
+                - columnheader "I_C vs I_B" [ref=e217]:
+                  - code [ref=e218]: I_C
+                  - text: vs
+                  - code [ref=e219]: I_B
+                - columnheader "U_CE" [ref=e220]:
+                  - code [ref=e221]: U_CE
+            - rowgroup [ref=e222]:
+              - row [ref=e223]:
+                - cell "Active" [ref=e224]
+                - cell "Forward" [ref=e225]
+                - cell "Reverse" [ref=e226]
+                - cell [ref=e227]:
+                  - code [ref=e228]: I_C = β I_B
+                  - text: (proportional)
+                - cell "Large (>0.7V)" [ref=e229]
+              - row [ref=e230]:
+                - cell "Saturation" [ref=e231]
+                - cell "Forward" [ref=e232]
+                - cell "Forward" [ref=e233]
+                - cell [ref=e234]:
+                  - code [ref=e235]: I_C < β I_B
+                  - text: (not proportional)
+                - cell "Small (≈0.3V)" [ref=e236]
+          - heading "5. Switching Circuit Analysis" [level=2] [ref=e237]
+          - heading "NPN Switch Circuit" [level=3] [ref=e238]
+          - paragraph [ref=e239]:
+            - text: "Typical setup: emitter grounded, collector to"
+            - code [ref=e240]: V_CC
+            - text: via
+            - code [ref=e241]: R_C
+            - text: ", base driven through"
+            - code [ref=e242]: R_B
+            - text: .
+          - paragraph [ref=e243]:
+            - strong [ref=e244]: Cutoff
+            - text: (
+            - code [ref=e245]: U_i = 0
+            - text: "):"
+          - list [ref=e246]:
+            - listitem [ref=e247]:
+              - code [ref=e248]: I_B = 0
+              - text: → cutoff
+            - listitem [ref=e249]:
+              - code [ref=e250]: I_C ≈ 0
+              - text: →
+              - code [ref=e251]: U_CE ≈ V_CC
+              - text: → load off
+          - paragraph [ref=e252]:
+            - strong [ref=e253]: Saturation
+            - text: (
+            - code [ref=e254]: U_i
+            - text: "high):"
+          - list [ref=e255]:
+            - listitem [ref=e256]:
+              - code [ref=e257]: I_B = (U_i − U_BE) / R_B
+              - text: ","
+              - code [ref=e258]: U_BE ≈ 0.7V
+            - listitem [ref=e259]:
+              - text: If
+              - code [ref=e260]: β I_B ≥ I_C(sat)
+              - text: → saturated
+            - listitem [ref=e261]:
+              - code [ref=e262]: U_CE ≈ 0.3V
+              - text: → load on
+          - heading "Design Example" [level=3] [ref=e263]
+          - paragraph [ref=e264]:
+            - text: Given
+            - code [ref=e265]: V_CC = 12V
+            - text: ","
+            - code [ref=e266]: R_C = 1kΩ
+            - text: ","
+            - code [ref=e267]: β = 100
+            - text: ","
+            - code [ref=e268]: U_i = 5V
+            - text: ","
+            - code [ref=e269]: U_BE = 0.7V
+            - text: . Find
+            - code [ref=e270]: R_B
+            - text: for saturation.
+          - list [ref=e271]:
+            - listitem [ref=e272]:
+              - code [ref=e273]: I_C(sat) ≈ (12 − 0.3) / 1000 = 11.7mA
+            - listitem [ref=e274]:
+              - code [ref=e275]: I_B(min) = 11.7 / 100 = 0.117mA
+            - listitem [ref=e276]:
+              - text: "With 2× margin:"
+              - code [ref=e277]: I_B = 0.234mA
+            - listitem [ref=e278]:
+              - code [ref=e279]: R_B = (5 − 0.7) / 0.234mA ≈ 18.4kΩ
+          - paragraph [ref=e280]:
+            - text: Use about
+            - strong [ref=e281]: 15kΩ
+            - text: in practice for reliable saturation.
+          - blockquote [ref=e282]:
+            - paragraph [ref=e283]:
+              - text: "Pitfall: too large"
+              - code [ref=e284]: R_B
+              - text: means insufficient
+              - code [ref=e285]: I_B
+              - text: ", leaving the transistor in the active region —"
+              - code [ref=e286]: U_CE
+              - text: rises, power dissipation increases, and the transistor may burn out.
+          - heading "6. Quick State Check" [level=2] [ref=e287]
+          - list [ref=e288]:
+            - listitem [ref=e289]:
+              - text: Check
+              - code [ref=e290]: U_BE
+              - text: ": below 0.5V → cutoff; about 0.7V → possibly conducting"
+            - listitem [ref=e291]:
+              - text: Assume active, compute
+              - code [ref=e292]: I_C = β I_B
+            - listitem [ref=e293]:
+              - text: Verify
+              - code [ref=e294]: U_CE = V_CC − I_C R_C
+              - text: ": if"
+              - code [ref=e295]: "> 0.7V"
+              - text: → active confirmed
+            - listitem [ref=e296]:
+              - text: If computed
+              - code [ref=e297]: U_CE < 0.3V
+              - text: → assumption wrong, actually saturated
+          - blockquote [ref=e298]:
+            - paragraph [ref=e299]:
+              - text: "Memory tip:"
+              - strong [ref=e300]: Assume active first, then verify U_CE. Tiny U_CE means saturation; zero I_B means cutoff.
+          - heading "7. Self-test" [level=2] [ref=e301]
+          - list [ref=e302]:
+            - listitem [ref=e303]:
+              - text: In cutoff, what does c-e resemble and what is
+              - code [ref=e304]: U_CE
+              - text: "?"
+          - group [ref=e305]:
+            - generic "Answer" [ref=e306]
+          - list [ref=e307]:
+            - listitem [ref=e308]: What is the conduction condition for an NPN transistor?
+          - group [ref=e309]:
+            - generic "Answer" [ref=e310]
+          - list [ref=e311]:
+            - listitem [ref=e312]: Both active and saturation have a forward-biased emitter junction. How to distinguish?
+          - group [ref=e313]:
+            - generic "Answer" [ref=e314]
+          - list [ref=e315]:
+            - listitem [ref=e316]:
+              - text: If
+              - code [ref=e317]: R_B
+              - text: is too large in a switching circuit, what happens?
+          - group [ref=e318]:
+            - generic "Answer" [ref=e319]
+          - separator [ref=e320]
+          - paragraph [ref=e321]: That's all for this issue. Next we continue with transistor amplifier circuits. By and happy.
+          - separator [ref=e322]
+          - list [ref=e323]:
+            - listitem [ref=e324]:
+              - strong [ref=e325]: Copyright
+              - text: ": © 2026 Kzure Lab. All rights reserved."
+            - listitem [ref=e326]:
+              - strong [ref=e327]: Usage
+              - text: ": For research. Questions to chzurelab@outlook.com"
+            - listitem [ref=e328]:
+              - strong [ref=e329]: Links
+              - text: ": www.codegin.top"
+        - generic [ref=e336]:
+          - heading "Related Posts" [level=2] [ref=e337]
+          - generic [ref=e341]:
+            - 'link "电子技术 Semiconductors and Diodes: From PN Junction to Rectifiers Electronics basics: N-type and P-type semiconductors, diode …" [ref=e342] [cursor=pointer]':
+              - /url: "#/post/class2-1"
+              - generic [ref=e343]: 电子技术
+              - strong [ref=e344]: "Semiconductors and Diodes: From PN Junction to Rectifiers"
+              - generic [ref=e345]: "Electronics basics: N-type and P-type semiconductors, diode …"
+            - 'link "电子技术 Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers A one-page quick reference of electronics formulas covering …" [ref=e346] [cursor=pointer]':
+              - /url: "#/post/class2-2"
+              - generic [ref=e347]: 电子技术
+              - strong [ref=e348]: "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers"
+              - generic [ref=e349]: A one-page quick reference of electronics formulas covering …
+        - navigation [ref=e350]:
+          - link [ref=e351] [cursor=pointer]:
+            - /url: "#/post/class1-6"
+            - generic [ref=e352]: Previous
+            - strong [ref=e355]: "Understanding Fuses: Structure, Parameters and Selection"
+          - link [ref=e356] [cursor=pointer]:
+            - /url: "#/post/hello-kz"
+            - generic [ref=e357]: Next
+            - strong [ref=e360]: "Hello, KZ. Notes: Birth of a Static Blog"
+    - contentinfo [ref=e361]:
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - generic [ref=e365]: KZ.
+            - paragraph [ref=e366]: Notes between code, design and life
+          - navigation "Categories" [ref=e367]:
+            - link "Posts" [ref=e368] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e373] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "Tags" [ref=e378] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "Categories" [ref=e383] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "About" [ref=e390] [cursor=pointer]:
+              - /url: "#/about"
+            - link "Links" [ref=e395] [cursor=pointer]:
+              - /url: "#/links"
+            - link "Guestbook" [ref=e400] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "Bookmarks" [ref=e405] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e409]:
+          - paragraph [ref=e410]: © 2026 Kzure Lab All rights reserved
+          - paragraph [ref=e411]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown
+  - toolbar "Quick actions" [ref=e412]:
+    - generic "Drag to move" [ref=e413]: ⋮⋮
+    - link "Posts" [ref=e414] [cursor=pointer]:
+      - /url: "#/"
+    - link "Archive" [ref=e420] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "Tags" [ref=e426] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "Categories" [ref=e432] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "About" [ref=e440] [cursor=pointer]:
+      - /url: "#/about"
+    - link "Links" [ref=e446] [cursor=pointer]:
+      - /url: "#/links"
+    - link "Guestbook" [ref=e452] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "Bookmarks" [ref=e458] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "Search" [ref=e464] [cursor=pointer]
+    - button "Language" [ref=e468] [cursor=pointer]
+    - button "Choose theme" [ref=e472] [cursor=pointer]
+    - button "Back to top" [ref=e476] [cursor=pointer]
