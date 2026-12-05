@@ -177,6 +177,10 @@ def make_cover(post):
     print('created', pid + '.png')
 
 # 从 posts.json 读取全部文章
+# 注意：harry-potter-preview 使用 AI 生成的电影质感封面，跳过模板生成
 data = json.load(open(POSTS, encoding='utf-8'))
 for post in data.get('posts', []):
+    if post.get('id') in ('harry-potter-preview', 'notice-migration'):
+        print('skip', post.get('id'), '(uses AI-generated cinematic cover)')
+        continue
     make_cover(post)

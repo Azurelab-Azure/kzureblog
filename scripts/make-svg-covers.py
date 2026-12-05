@@ -19,6 +19,7 @@ COVERS = {
     'class2-2': ('Electronics Formulas', 'Quick Reference', '#2563eb', 'chip'),
     'class2-3': ('Conduction & Cutoff', 'Transistor Switching', '#2563eb', 'chip'),
     'class1-7': ('AC Contactor', 'Structure & Working Principle', '#c2410c', 'circuit'),
+    'harry-potter-preview': ('Harry Potter Trailer', 'The World Returns', '#059669', 'pen'),
     'hello-kz': ('Hello, KZ. Notes', 'A Static Blog Is Born', '#059669', 'pen'),
 }
 

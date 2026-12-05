@@ -1,10 +1,69 @@
 {
   "posts": [
     {
+      "id": "notice-migration",
+      "title": "公告：旧博客迁移完成，新博客正式启用",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
+      "type": "md",
+      "file": "content/posts/ch/notice-migration.md",
+      "fileEn": "content/posts/en/notice-migrationen.md",
+      "summary": "旧博客全部文章已迁移至新站，所有迁移文章日期统一标注为 2026 年 12 月 5 日。同时介绍新博客的纯静态架构、双语阅读、悬浮任务栏、四种主题、五档设备适配等新功能。",
+      "keywords": [
+        "公告",
+        "博客迁移",
+        "新博客",
+        "静态博客",
+        "KZ. 手记"
+      ],
+      "categories": [
+        "公告"
+      ],
+      "tags": [
+        "公告",
+        "迁移",
+        "博客"
+      ],
+      "featured": true,
+      "cover": "./assets/covers/notice-migration.png",
+      "titleEn": "Announcement: Old Blog Migration Complete, New Site Live",
+      "summaryEn": "All posts from the old blog have been migrated, dated December 5, 2026. This post also introduces the new static site with bilingual reading, floating dock, four themes and five device tiers."
+    },
+    {
+      "id": "harry-potter-preview",
+      "title": "哈利波特剧版预告：那个世界又回来了",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
+      "type": "md",
+      "file": "content/posts/ch/harry-potter-preview.md",
+      "fileEn": "content/posts/en/harry-potter-previewen.md",
+      "summary": "哈利波特电视剧预告观后感：场景、选角、剧版与电影版的差异，以及为什么我们依然会被那个魔法世界打动。一篇技术之外的随笔。",
+      "keywords": [
+        "哈利波特",
+        "电视剧",
+        "预告",
+        "霍格沃茨",
+        "随笔",
+        "HBO"
+      ],
+      "categories": [
+        "随笔"
+      ],
+      "tags": [
+        "随笔",
+        "影视",
+        "哈利波特"
+      ],
+      "featured": false,
+      "cover": "./assets/covers/harry-potter-preview.png",
+      "titleEn": "The Harry Potter Series Trailer: That World Is Back",
+      "summaryEn": "Thoughts on the Harry Potter TV trailer: settings, casting, differences from the films, and why that magical world still moves us. A post outside of tech."
+    },
+    {
       "id": "class1-7",
       "title": "认识交流接触器：结构原理、技术参数与选用方法",
-      "date": "2026-12-12",
-      "updated": "2026-12-12",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-7.md",
       "fileEn": "content/posts/en/class1-7en.md",
@@ -37,8 +96,8 @@
     {
       "id": "class2-3",
       "title": "三极管的导通与截止：开关状态判断与电路分析",
-      "date": "2026-12-11",
-      "updated": "2026-12-11",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class2-3.md",
       "fileEn": "content/posts/en/class2-3en.md",
@@ -70,8 +129,8 @@
     {
       "id": "class2-2",
       "title": "电子技术核心公式速查：二极管、三极管与放大电路",
-      "date": "2026-12-9",
-      "updated": "2026-12-9",
+      "date": "2026-12-4",
+      "updated": "2026-12-4",
       "type": "md",
       "file": "content/posts/ch/class2-2.md",
       "summary": "电子技术公式一页速查：半导体、二极管、稳压管、整流电路、三极管、静态工作点与放大倍数的核心公式、适用条件和易错点，考前复习与做题随手查。",
@@ -110,8 +169,8 @@
     {
       "id": "class2-1",
       "title": "半导体与二极管：从PN结到整流电路",
-      "date": "2026-12-8",
-      "updated": "2026-12-8",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class2-1.md",
       "summary": "电子技术入门：N型与P型半导体、二极管单向导电性与工程模型、稳压管稳压条件、半波与桥式整流电路、三极管三种工作状态及放大电路基础。",
@@ -150,8 +209,8 @@
     {
       "id": "class1-5",
       "title": "复杂直流电路分析：支路电流法、戴维南与叠加定理",
-      "date": "2026-12-7",
-      "updated": "2026-12-7",
+      "date": "2026-12-4",
+      "updated": "2026-12-4",
       "type": "md",
       "file": "content/posts/ch/class1-5.md",
       "summary": "复杂直流电路三种经典解法：支路电流法的KCL/KVL列方程、戴维南定理的开路电压与等效电阻、叠加定理的电源置零规则，含典型例题与易错点。",
@@ -188,8 +247,8 @@
     {
       "id": "class1-4",
       "title": "电阻的串联与并联：分压、分流与混联化简",
-      "date": "2026-12-6",
-      "updated": "2026-12-6",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-4.md",
       "summary": "电阻串并联完全指南：串联分压、并联分流的公式与推导，混联电路的化简步骤，等效电阻、功率分配规律与高频易错点，附典型例题。",
@@ -226,8 +285,8 @@
     {
       "id": "class1-3",
       "title": "电路的基本概念：电流、电压与三大元件",
-      "date": "2026-12-5",
-      "updated": "2026-12-5",
+      "date": "2026-12-4",
+      "updated": "2026-12-4",
       "type": "md",
       "file": "content/posts/ch/class1-3.md",
       "summary": "电工基础入门：电路的组成与电路模型、电流电压电位与电功率、电阻电感电容三大无源元件的特性对比、理想电源的禁忌，含典型例题与自测题。",
@@ -268,8 +327,8 @@
     {
       "id": "class1-6",
       "title": "认识熔断器：结构原理、技术参数与选用方法",
-      "date": "2026-12-10",
-      "updated": "2026-12-10",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-6.md",
       "summary": "熔断器（FU）完全指南：定义与功能、插入式螺旋式等常见分类、熔体结构与电流热效应原理、安秒特性、技术参数、八条选用原则及与断路器的对比。",
@@ -352,8 +411,8 @@
     {
       "id": "class1-1",
       "title": "低压电器与高压电器：分类、区别与选型基础",
-      "date": "2026-12-3",
-      "updated": "2026-12-3",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-1.md",
       "summary": "工厂电气控制入门第一课。讲清低压电器与高压电器的划分标准，按用途、动作方式、执行机构等维度系统梳理常见低压电器，为元器件选型打下基础。",
@@ -392,8 +451,8 @@
     {
       "id": "hello-kz",
       "title": "你好，KZ. 手记：一个纯静态博客的诞生",
-      "date": "2026-12-2",
-      "updated": "2026-12-2",
+      "date": "2026-12-4",
+      "updated": "2026-12-4",
       "type": "md",
       "file": "content/posts/ch/hello-kz.md",
       "summary": "从零搭建纯静态博客的完整记录：无服务端、数据存放于 JSON、文章用 Markdown 书写。了解为什么选择原生 HTML/CSS/JS，以及如何用最少依赖实现归档、分类、标签与搜索。",

@@ -43,6 +43,14 @@
     "class1-7": {
       "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
       "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
+    },
+    "harry-potter-preview": {
+      "titleEn": "The Harry Potter Series Trailer: That World Is Back",
+      "summaryEn": "Thoughts on the Harry Potter TV trailer: settings, casting, differences from the films, and why that magical world still moves us. A post outside of tech."
+    },
+    "notice-migration": {
+      "titleEn": "Announcement: Old Blog Migration Complete, New Site Live",
+      "summaryEn": "All posts from the old blog have been migrated, dated December 5, 2026. This post also introduces the new static site with bilingual reading, floating dock, four themes and five device tiers."
     }
   },
   "keywords": {
@@ -123,6 +131,14 @@
     "灭弧": "Arc extinguishing",
     "自锁": "Self-locking",
     "互锁": "Interlocking",
-    "短路环": "Shading ring"
+    "短路环": "Shading ring",
+    "哈利波特": "Harry Potter",
+    "电视剧": "TV series",
+    "预告": "Trailer",
+    "霍格沃茨": "Hogwarts",
+    "影视": "Film & TV",
+    "公告": "Announcement",
+    "迁移": "Migration",
+    "新博客": "New Blog"
   }
 }

@@ -1,0 +1,207 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - link "Home" [ref=e7] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e10] [cursor=pointer]:
+              - /url: "#/archive"
+            - generic [ref=e13]: "Announcement: Old Blog Migration Complete, New Site Live"
+          - generic [ref=e14]: Post
+          - 'heading "Announcement: Old Blog Migration Complete, New Site Live" [level=1] [ref=e18]'
+          - paragraph [ref=e19]: All posts from the old blog have been migrated, dated December 5, 2026. This post also introduces the new static site with bilingual reading, floating dock, four themes and five device tiers.
+          - generic [ref=e20]: Article body is original; titles and summaries follow the selected language.
+          - generic [ref=e24]:
+            - time [ref=e29]: 2026年12月5日
+            - generic [ref=e30]: 11 分钟
+            - generic [ref=e34]: Kzure
+          - generic [ref=e38]:
+            - link "Announcements" [ref=e39] [cursor=pointer]:
+              - /url: "#/category/%E5%85%AC%E5%91%8A"
+            - generic [ref=e42]: 公告
+            - link "迁移" [ref=e45] [cursor=pointer]:
+              - /url: "#/tag/%E8%BF%81%E7%A7%BB"
+            - link "博客" [ref=e48] [cursor=pointer]:
+              - /url: "#/tag/%E5%8D%9A%E5%AE%A2"
+        - 'img "Announcement: Old Blog Migration Complete, New Site Live" [ref=e52]'
+        - generic [ref=e53]:
+          - blockquote [ref=e54]:
+            - paragraph [ref=e55]:
+              - text: This is an informational announcement. All content from the old blog has been migrated here, and every migrated post is dated
+              - strong [ref=e56]: December 5, 2026
+              - text: .The new site has been redesigned in structure, reading experience and features. This post explains what was migrated and what the new site offers.
+          - heading "1. Migration Details" [level=2] [ref=e57]
+          - heading "Scope" [level=3] [ref=e58]
+          - paragraph [ref=e59]:
+            - strong [ref=e60]: All posts
+            - text: "from the old blog have been migrated, including:"
+          - list [ref=e61]:
+            - listitem [ref=e62]: Electrical Basics series (circuit concepts, series/parallel, complex circuit analysis)
+            - listitem [ref=e63]: Factory Electrical series (low-voltage apparatus, circuit breakers, fuses, AC contactors)
+            - listitem [ref=e64]: Electronics series (semiconductors and diodes, formula sheet, transistor conduction and cutoff)
+            - listitem [ref=e65]: Site essays and web-building notes
+          - heading "Date Rule" [level=3] [ref=e66]
+          - blockquote [ref=e67]:
+            - paragraph [ref=e68]:
+              - strong [ref=e69]: All migrated posts are dated December 5, 2026.
+          - paragraph [ref=e70]: "Reasons:"
+          - list [ref=e71]:
+            - listitem [ref=e72]: Original publish dates were scattered across platforms in inconsistent formats and could not be reliably restored;
+            - listitem [ref=e73]: A uniform date makes the timeline clear — everything before December 5 is migration archive;
+            - listitem [ref=e74]: New posts from December 5 onward use their real dates, so the two are easy to distinguish.
+          - paragraph [ref=e75]: If you see many posts with the same date in the archive, that's a migration marker, not a data error.
+          - heading "2. What the New Site Is" [level=2] [ref=e76]
+          - paragraph [ref=e77]:
+            - text: The new site is a
+            - strong [ref=e78]: pure static blog
+            - text: ":"
+          - list [ref=e79]:
+            - listitem [ref=e80]: No backend, no database;
+            - listitem [ref=e81]: Data lives in JSON files, posts in Markdown;
+            - listitem [ref=e82]: Pages are assembled in the browser with vanilla HTML / CSS / JavaScript;
+            - listitem [ref=e83]: Deployed on GitHub Pages — open it and read, no server program needed.
+          - heading "Why Rebuild" [level=3] [ref=e84]
+          - paragraph [ref=e85]: "The old site used a ready-made framework. It worked, but a few things were always awkward:"
+          - list [ref=e86]:
+            - listitem [ref=e87]: Changing a small detail meant digging through framework docs;
+            - listitem [ref=e88]: Categories, tags and archives were constrained by the theme;
+            - listitem [ref=e89]: Data format was opaque, making migration and backup painful.
+          - paragraph [ref=e90]:
+            - text: "The new site brings all of that back in-house: structure, styles and data are all ours."
+            - strong [ref=e91]: Simple, transparent, controllable
+            - text: — that's the whole reason for rebuilding.
+          - heading "3. Feature Overview" [level=2] [ref=e92]
+          - table [ref=e94]:
+            - rowgroup [ref=e95]:
+              - row [ref=e96]:
+                - columnheader "Feature" [ref=e97]
+                - columnheader "Description" [ref=e98]
+            - rowgroup [ref=e99]:
+              - row [ref=e100]:
+                - cell [ref=e101]:
+                  - strong [ref=e102]: Bilingual reading
+                - cell "Every post has Chinese and English versions, one-click switch" [ref=e103]
+              - row [ref=e104]:
+                - cell [ref=e105]:
+                  - strong [ref=e106]: Floating dock
+                - cell "Draggable, snaps to any edge; merges top/bottom, splits left/right" [ref=e107]
+              - row [ref=e108]:
+                - cell [ref=e109]:
+                  - strong [ref=e110]: Four themes
+                - cell "Auto (time-based), light, dark, sepia; preference saved in Cookie" [ref=e111]
+              - row [ref=e112]:
+                - cell [ref=e113]:
+                  - strong [ref=e114]: Five device tiers
+                - cell "Watch, phone, foldable, tablet, desktop auto-detection" [ref=e115]
+              - row [ref=e116]:
+                - cell [ref=e117]:
+                  - strong [ref=e118]: Full-text search
+                - cell [ref=e119]:
+                  - text: Titles, summaries, tags and body content;
+                  - code [ref=e120]: Ctrl+K
+                  - text: shortcut
+              - row [ref=e121]:
+                - cell [ref=e122]:
+                  - strong [ref=e123]: Categories & groups
+                - cell "Electrical Basics, Factory Electrical, Electronics, Development, Essays, Announcements" [ref=e124]
+              - row [ref=e125]:
+                - cell [ref=e126]:
+                  - strong [ref=e127]: Guestbook
+                - cell "Long-term local storage with export and import" [ref=e128]
+              - row [ref=e129]:
+                - cell [ref=e130]:
+                  - strong [ref=e131]: SEO optimization
+                - cell "Dynamic meta, structured data, sitemap" [ref=e132]
+          - heading "4. Where to Start" [level=2] [ref=e133]
+          - list [ref=e134]:
+            - listitem [ref=e135]:
+              - text: "For electrical control: start with"
+              - strong [ref=e136]: Factory Electrical
+              - text: ", read T1 → T7 in order;"
+            - listitem [ref=e137]:
+              - text: "For circuit fundamentals: read"
+              - strong [ref=e138]: Electrical Basics
+              - text: — circuit concepts and series/parallel;
+            - listitem [ref=e139]:
+              - text: "For electronics:"
+              - strong [ref=e140]: Electronics
+              - text: category, from diodes to formula sheet to transistors;
+            - listitem [ref=e141]:
+              - text: "For something lighter:"
+              - strong [ref=e142]: Essays
+              - text: has writing outside of tech.
+          - heading "5. What's Next" [level=2] [ref=e143]
+          - paragraph [ref=e144]: "Migration is not the finish line. Coming up:"
+          - list [ref=e145]:
+            - listitem [ref=e146]: Completing the series, covering low-voltage apparatus and motor control thoroughly;
+            - listitem [ref=e147]: Refining the reading experience, especially mobile details;
+            - listitem [ref=e148]: Occasional essays outside of tech.
+          - paragraph [ref=e149]: If you find a content error, a broken image, or have any suggestion, please leave a note on the guestbook or send an email.
+          - separator [ref=e150]
+          - paragraph [ref=e151]: That's all for this announcement. Thanks for visiting the new site.
+          - separator [ref=e152]
+          - list [ref=e153]:
+            - listitem [ref=e154]:
+              - strong [ref=e155]: Copyright
+              - text: ": © 2026 Kzure Lab. All rights reserved."
+            - listitem [ref=e156]:
+              - strong [ref=e157]: Usage
+              - text: ": For research. Questions to chzurelab@outlook.com"
+            - listitem [ref=e158]:
+              - strong [ref=e159]: Links
+              - text: ": www.codegin.top"
+        - navigation [ref=e166]:
+          - link [ref=e167] [cursor=pointer]:
+            - /url: "#/post/harry-potter-preview"
+            - generic [ref=e168]: Previous
+            - strong [ref=e171]: "The Harry Potter Series Trailer: That World Is Back"
+    - contentinfo [ref=e173]:
+      - generic [ref=e174]:
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - generic [ref=e177]: KZ.
+            - paragraph [ref=e178]: Notes between code, design and life
+          - navigation "Categories" [ref=e179]:
+            - link "Posts" [ref=e180] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e185] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "Tags" [ref=e190] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "Categories" [ref=e195] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "About" [ref=e202] [cursor=pointer]:
+              - /url: "#/about"
+            - link "Links" [ref=e207] [cursor=pointer]:
+              - /url: "#/links"
+            - link "Guestbook" [ref=e212] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "Bookmarks" [ref=e217] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e221]:
+          - paragraph [ref=e222]: © 2026 Kzure Lab All rights reserved
+          - paragraph [ref=e223]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown
+  - toolbar "Quick actions" [ref=e224]:
+    - generic "Drag to move" [ref=e225]: ⋮⋮
+    - link "Posts" [ref=e226] [cursor=pointer]:
+      - /url: "#/"
+    - link "Archive" [ref=e232] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "Tags" [ref=e238] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "Categories" [ref=e244] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "About" [ref=e252] [cursor=pointer]:
+      - /url: "#/about"
+    - link "Links" [ref=e258] [cursor=pointer]:
+      - /url: "#/links"
+    - link "Guestbook" [ref=e264] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "Bookmarks" [ref=e270] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "Search" [ref=e276] [cursor=pointer]
+    - button "Language" [ref=e280] [cursor=pointer]
+    - button "Choose theme" [ref=e284] [cursor=pointer]
+    - button "Back to top" [ref=e288] [cursor=pointer]
