@@ -26,7 +26,7 @@
         "复习"
       ],
       "featured": false,
-      "cover": "./assets/covers/class2-2.svg",
+      "cover": "./assets/covers/class2-2.png",
       "titleEn": "Electronics Formula Cheat Sheet: Diodes, Transistors and Amplifiers",
       "summaryEn": "A one-page quick reference of electronics formulas covering semiconductors, diodes, zeners, rectifiers, transistors, quiescent points and amplifier gain.",
       "keywordsEn": [
@@ -66,7 +66,7 @@
         "三极管"
       ],
       "featured": true,
-      "cover": "./assets/covers/class2-1.svg",
+      "cover": "./assets/covers/class2-1.png",
       "titleEn": "Semiconductors and Diodes: From PN Junction to Rectifiers",
       "summaryEn": "Electronics basics: N-type and P-type semiconductors, diode conduction and models, zener regulation, half-wave and bridge rectifiers, transistor states and amplifiers.",
       "keywordsEn": [
@@ -105,7 +105,7 @@
         "戴维南"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-5.svg",
+      "cover": "./assets/covers/class1-5.png",
       "titleEn": "Complex DC Circuit Analysis: Branch Current, Thevenin and Superposition",
       "summaryEn": "Three classic methods for complex DC circuits: branch current with KCL/KVL, Thevenin's theorem with open-circuit voltage and equivalent resistance, and superposition.",
       "keywordsEn": [
@@ -143,7 +143,7 @@
         "电路化简"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-4.svg",
+      "cover": "./assets/covers/class1-4.png",
       "titleEn": "Resistors in Series and Parallel: Voltage and Current Division",
       "summaryEn": "A complete guide to series and parallel resistors: formulas, mixed-circuit simplification, equivalent resistance, power distribution and common pitfalls, with examples.",
       "keywordsEn": [
@@ -183,7 +183,7 @@
         "元器件"
       ],
       "featured": false,
-      "cover": "./assets/covers/class1-3.svg",
+      "cover": "./assets/covers/class1-3.png",
       "titleEn": "Circuit Basics: Current, Voltage and Three Key Components",
       "summaryEn": "Introductory electrical engineering: circuit composition, current, voltage, potential and power, the three passive components and ideal sources, with examples and self-tests.",
       "keywordsEn": [
@@ -225,7 +225,7 @@
         "低压电器"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-6.svg",
+      "cover": "./assets/covers/class1-6.png",
       "titleEn": "Understanding Fuses: Structure, Parameters and Selection",
       "summaryEn": "A complete guide to fuses (FU): definition, types, structure and the Joule-heating principle, time-current characteristics, parameters, eight selection rules and breaker comparison.",
       "keywordsEn": [
@@ -267,7 +267,7 @@
         "低压电器"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-2.svg",
+      "cover": "./assets/covers/class1-2.png",
       "titleEn": "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection",
       "summaryEn": "A complete guide to low-voltage circuit breakers: definition, classification, DZ5-20 structure, thermal and magnetic tripping, technical parameters, five selection rules and engineering examples.",
       "keywordsEn": [
@@ -308,7 +308,7 @@
         "电器分类"
       ],
       "featured": true,
-      "cover": "./assets/covers/class1-1.svg",
+      "cover": "./assets/covers/class1-1.png",
       "titleEn": "Low-Voltage vs High-Voltage Apparatus: Classification and Selection",
       "summaryEn": "First lesson in factory electrical control: the boundary between low and high voltage, and a systematic classification of common electrical apparatus by purpose and operation.",
       "keywordsEn": [
@@ -347,7 +347,7 @@
         "静态站点"
       ],
       "featured": true,
-      "cover": "./assets/covers/hello-kz.svg",
+      "cover": "./assets/covers/hello-kz.png",
       "titleEn": "Hello, KZ. Notes: Birth of a Static Blog",
       "summaryEn": "How a static blog was built from scratch: no backend, data in JSON, posts in Markdown, and how minimal vanilla HTML/CSS/JS powers archives, categories, tags and search.",
       "keywordsEn": [

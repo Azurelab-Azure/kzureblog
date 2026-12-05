@@ -50,7 +50,7 @@ export function renderHome(params, path) {
           <span class="home-post-more">${t('action.readMore')} ${icon('arrow-right', 15)}</span>
         </div>
         <div class="home-post-cover">
-          <img src="${escapeHtml(image)}" alt="${escapeHtml(pick(post, 'title', 'titleEn'))}" loading="lazy">
+          <img src="${escapeHtml(image)}" alt="${escapeHtml(pick(post, 'title', 'titleEn'))}">
         </div>
       </a>`;
   }).join('');

@@ -469,7 +469,7 @@ html[data-device-forced="true"]::after {
   transition: none;
 }
 
-/* 合并模式（上/下）：Win11 横排胶囊，水平居中 —— 外圆 */
+/* 合并模式（上/下）：Win11 横排坞，水平居中 */
 .kz-dock.is-horizontal {
   transform: translateX(-50%);
   flex-direction: row;
@@ -478,7 +478,7 @@ html[data-device-forced="true"]::after {
 .kz-dock[data-edge="top"] { top: 14px; }
 .kz-dock[data-edge="bottom"] { bottom: 14px; }
 
-/* 拆分模式（左/右）：灵动岛竖排胶囊，各占一侧 —— 外圆 */
+/* 拆分模式（左/右）：灵动岛竖排坞，各占一侧 */
 .kz-dock.is-vertical {
   transform: translateY(-50%);
   flex-direction: column;
@@ -632,10 +632,6 @@ html[data-device="watch"] .dock-btn svg,
 html[data-device="watch"] .dock-nav-icon svg { width: 14px; height: 14px; }
 html[data-device="watch"] .dock-grip { display: none; }
 html[data-device="watch"] .dock-sep { margin: 0 2px; height: 14px; }
-
-/* 暗色主题下增强磨砂边框 */
-[data-theme="dark"] .kz-dock {
-}
 
 /* ---------- 文章页翻译提示 ---------- */
 .post-summary {
