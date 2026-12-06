@@ -1,0 +1,400 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - link "Home" [ref=e7] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e10] [cursor=pointer]:
+              - /url: "#/archive"
+            - generic [ref=e13]: Push Buttons, Jog and Self-Locking Control
+          - generic [ref=e14]: Post
+          - heading "Push Buttons, Jog and Self-Locking Control" [level=1] [ref=e18]
+          - paragraph [ref=e19]: "Fundamentals of factory electrical control: push button structure and types, NO/NC contacts, jog control circuits, self-locking principles and operation, with comparisons and fault analysis."
+          - generic [ref=e20]: Article body is original; titles and summaries follow the selected language.
+          - generic [ref=e24]:
+            - time [ref=e29]: 2026年12月6日
+            - generic [ref=e30]: 29 分钟
+            - generic [ref=e34]: Kzure
+          - generic [ref=e38]:
+            - link "Factory Electrical" [ref=e39] [cursor=pointer]:
+              - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+            - generic [ref=e42]: Factory Electrical
+            - link "接触器" [ref=e45] [cursor=pointer]:
+              - /url: "#/tag/%E6%8E%A5%E8%A7%A6%E5%99%A8"
+            - link "Low Voltage" [ref=e48] [cursor=pointer]:
+              - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+            - link "电动机控制" [ref=e51] [cursor=pointer]:
+              - /url: "#/tag/%E7%94%B5%E5%8A%A8%E6%9C%BA%E6%8E%A7%E5%88%B6"
+        - img "Push Buttons, Jog and Self-Locking Control" [ref=e55]
+        - generic [ref=e56]:
+          - blockquote [ref=e57]:
+            - paragraph [ref=e58]:
+              - text: In the last issue we met the AC contactor KM — "a big switch controlled by an electromagnet".This issue introduces the "magic device" that commands it — the
+              - strong [ref=e59]: push button
+              - text: ". Simple as it looks, it is the most important input element in electrical control circuits. More importantly, we'll use it to understand two fundamental control schemes:"
+              - strong [ref=e60]: jogging
+              - text: and
+              - strong [ref=e61]: self-locking
+              - text: . These are the foundation of all motor control circuits that follow.
+          - heading "1. Understanding Push Buttons" [level=2] [ref=e62]
+          - heading "Basic Concept" [level=3] [ref=e63]
+          - paragraph [ref=e64]:
+            - text: A
+            - strong [ref=e65]: push button
+            - text: is a manually operated master switch that issues control commands and switches small-current control circuits.
+          - paragraph [ref=e66]:
+            - text: "Letter symbol:"
+            - strong [ref=e67]: SB
+          - paragraph [ref=e68]: It does not directly control the high-current motor circuit. Instead, it controls the contactor coil, which then controls the motor.
+          - blockquote [ref=e69]:
+            - paragraph [ref=e70]: "Memory tip: the button is the \"commander\" and the contactor is the \"executor\". You press the button, the contactor moves, the motor turns."
+          - heading "Structure" [level=3] [ref=e71]
+          - paragraph [ref=e72]: "A push button consists of the following parts:"
+          - table [ref=e74]:
+            - rowgroup [ref=e75]:
+              - row [ref=e76]:
+                - columnheader "Part" [ref=e77]
+                - columnheader "Function" [ref=e78]
+            - rowgroup [ref=e79]:
+              - row [ref=e80]:
+                - cell "Button cap" [ref=e81]
+                - cell "The part pressed by fingers, often red, green, black, etc." [ref=e82]
+              - row [ref=e83]:
+                - cell "Return spring" [ref=e84]
+                - cell "Restores the button to its original position after release" [ref=e85]
+              - row [ref=e86]:
+                - cell "Moving contact (bridge contact)" [ref=e87]
+                - cell "Closes or opens with button action" [ref=e88]
+              - row [ref=e89]:
+                - cell "Fixed contact" [ref=e90]
+                - cell "Stationary contact" [ref=e91]
+              - row [ref=e92]:
+                - cell "Housing and terminals" [ref=e93]
+                - cell "Mounting and wiring" [ref=e94]
+          - heading "Classification" [level=3] [ref=e95]
+          - paragraph [ref=e96]: "Buttons are classified into three types by contact state:"
+          - table [ref=e98]:
+            - rowgroup [ref=e99]:
+              - row [ref=e100]:
+                - columnheader "Type" [ref=e101]
+                - columnheader "Symbol" [ref=e102]
+                - columnheader "Normal state" [ref=e103]
+                - columnheader "When pressed" [ref=e104]
+                - columnheader "After release" [ref=e105]
+                - columnheader "Typical use" [ref=e106]
+            - rowgroup [ref=e107]:
+              - row [ref=e108]:
+                - cell [ref=e109]:
+                  - strong [ref=e110]: NO button
+                - cell "SB (NO)" [ref=e111]
+                - cell "Open" [ref=e112]
+                - cell "Closed" [ref=e113]
+                - cell "Open" [ref=e114]
+                - cell "Start button" [ref=e115]
+              - row [ref=e116]:
+                - cell [ref=e117]:
+                  - strong [ref=e118]: NC button
+                - cell "SB (NC)" [ref=e119]
+                - cell "Closed" [ref=e120]
+                - cell "Open" [ref=e121]
+                - cell "Closed" [ref=e122]
+                - cell "Stop button" [ref=e123]
+              - row [ref=e124]:
+                - cell [ref=e125]:
+                  - strong [ref=e126]: Compound button
+                - cell "SB" [ref=e127]
+                - cell "One NO and one NC pair" [ref=e128]
+                - cell "NO closes, NC opens" [ref=e129]
+                - cell "Restored" [ref=e130]
+                - cell "Forward/reverse control" [ref=e131]
+          - blockquote [ref=e132]:
+            - paragraph [ref=e133]:
+              - text: "Color convention:"
+              - strong [ref=e134]: green
+              - text: is usually the start button and
+              - strong [ref=e135]: red
+              - text: the stop or emergency-stop button. However, this is not fixed — colors can be changed according to actual needs.
+          - heading "Circuit Symbols" [level=3] [ref=e136]
+          - paragraph [ref=e137]: "In electrical schematics:"
+          - list [ref=e138]:
+            - listitem [ref=e139]: "Normally open contact: two separated short lines, closed when pressed"
+            - listitem [ref=e140]: "Normally closed contact: two connected short lines, opened when pressed"
+            - listitem [ref=e141]: "Compound button: NO and NC contacts drawn together, linked by a dashed line"
+          - heading "2. Jog Control" [level=2] [ref=e142]
+          - heading "What is Jogging" [level=3] [ref=e143]
+          - paragraph [ref=e144]:
+            - strong [ref=e145]: Jogging
+            - text: "means: the motor runs while the button is held and stops immediately when released."
+          - paragraph [ref=e146]: It is the simplest control method, used for grounding, rapid tool-carriage movement and crane positioning.
+          - blockquote [ref=e147]:
+            - paragraph [ref=e148]: "Memory tip: jogging means \"runs as long as you hold, stops the moment you let go\"."
+          - heading "Jog Circuit" [level=3] [ref=e149]
+          - paragraph [ref=e150]:
+            - strong [ref=e151]: Power circuit
+            - text: ": supply → breaker QF → contactor main contacts KM → thermal relay FR → motor M"
+          - paragraph [ref=e152]:
+            - strong [ref=e153]: Control circuit
+            - text: ": supply → stop button (optional) → start button SB (NO) → contactor coil KM → supply"
+          - heading "Operation" [level=3] [ref=e154]
+          - list [ref=e155]:
+            - listitem [ref=e156]: Press button SB → NO contact closes → KM coil energized
+            - listitem [ref=e157]: KM main contacts close → motor connected to power and starts
+            - listitem [ref=e158]: Release button SB → NO contact opens → KM coil de-energized
+            - listitem [ref=e159]: KM main contacts open → motor stops
+          - heading "Features of Jog Circuits" [level=3] [ref=e160]
+          - table [ref=e162]:
+            - rowgroup [ref=e163]:
+              - row [ref=e164]:
+                - columnheader "Feature" [ref=e165]
+                - columnheader "Description" [ref=e166]
+            - rowgroup [ref=e167]:
+              - row [ref=e168]:
+                - cell "Simple structure" [ref=e169]
+                - cell "Only one button and one contactor" [ref=e170]
+              - row [ref=e171]:
+                - cell "No self-holding" [ref=e172]
+                - cell "Stops when released; must hold the button" [ref=e173]
+              - row [ref=e174]:
+                - cell "Applications" [ref=e175]
+                - cell "Short, frequent, precise positioning" [ref=e176]
+          - heading "3. Self-Locking Control" [level=2] [ref=e177]
+          - heading "What is Self-Locking" [level=3] [ref=e178]
+          - paragraph [ref=e179]:
+            - strong [ref=e180]: Self-locking
+            - text: "(also called self-holding) means: after pressing the start button and releasing it, the contactor remains energized and the motor keeps running."
+          - paragraph [ref=e181]:
+            - text: "Method: connect one of the contactor's"
+            - strong [ref=e182]: normally open auxiliary contacts
+            - text: in parallel with the start button.
+          - blockquote [ref=e183]:
+            - paragraph [ref=e184]: "Memory tip: self-locking means \"press once, keeps running; to stop, press the stop button\"."
+          - heading "Self-Locking Circuit" [level=3] [ref=e185]
+          - paragraph [ref=e186]:
+            - strong [ref=e187]: Power circuit
+            - text: ": same as the jog circuit."
+          - paragraph [ref=e188]:
+            - strong [ref=e189]: Control circuit
+            - text: ":"
+          - list [ref=e190]:
+            - listitem [ref=e191]: Stop button SB1 (NC) in series in the circuit
+            - listitem [ref=e192]: Start button SB2 (NO) in parallel with the KM NO auxiliary contact
+            - listitem [ref=e193]: Contactor coil KM connected after them
+          - heading "Operation" [level=3] [ref=e194]
+          - paragraph [ref=e195]:
+            - strong [ref=e196]: Starting
+            - text: ":"
+          - list [ref=e197]:
+            - listitem [ref=e198]: Press SB2 (NO) → contact closes → KM coil energized
+            - listitem [ref=e199]: KM main contacts close → motor runs
+            - listitem [ref=e200]: At the same time, KM NO auxiliary contact closes → bypasses SB2
+            - listitem [ref=e201]: Release SB2 → although SB2 opens, current flows through the KM auxiliary contact → motor keeps running
+          - paragraph [ref=e202]:
+            - strong [ref=e203]: Stopping
+            - text: ":"
+          - list [ref=e204]:
+            - listitem [ref=e205]: Press SB1 (NC) → contact opens → KM coil de-energized
+            - listitem [ref=e206]: KM main contacts open → motor stops
+            - listitem [ref=e207]: KM auxiliary contact also opens → self-locking released
+            - listitem [ref=e208]: Release SB1 → NC contact restores, but SB2 is still open → motor does not restart
+          - blockquote [ref=e209]:
+            - paragraph [ref=e210]:
+              - text: "Key insight:"
+              - strong [ref=e211]: self-locking uses the contactor's own NO auxiliary contact to "keep feeding" its coil.
+              - text: The auxiliary contact is parallel to the start button; when the button is released, the auxiliary contact takes over.
+          - heading "Protection Functions" [level=3] [ref=e212]
+          - table [ref=e214]:
+            - rowgroup [ref=e215]:
+              - row [ref=e216]:
+                - columnheader "Protection" [ref=e217]
+                - columnheader "Method" [ref=e218]
+            - rowgroup [ref=e219]:
+              - row [ref=e220]:
+                - cell "Short circuit" [ref=e221]
+                - cell "Breaker QF or fuse FU" [ref=e222]
+              - row [ref=e223]:
+                - cell "Overload" [ref=e224]
+                - cell "Thermal relay FR NC contact in series in control circuit" [ref=e225]
+              - row [ref=e226]:
+                - cell "Undervoltage / no-voltage" [ref=e227]
+                - cell "Coil de-energized releases self-locking; no auto-restart on power return" [ref=e228]
+          - blockquote [ref=e229]:
+            - paragraph [ref=e230]:
+              - text: "Pitfall: the self-locking contact must be a"
+              - strong [ref=e231]: normally open
+              - text: auxiliary contact. An NC contact will cause tripping on start or a non-functional circuit.
+          - heading "4. Jog vs Self-Locking" [level=2] [ref=e232]
+          - table [ref=e234]:
+            - rowgroup [ref=e235]:
+              - row [ref=e236]:
+                - columnheader "Item" [ref=e237]
+                - columnheader "Jog" [ref=e238]
+                - columnheader "Self-Locking" [ref=e239]
+            - rowgroup [ref=e240]:
+              - row [ref=e241]:
+                - cell "Buttons" [ref=e242]
+                - cell "1 (NO)" [ref=e243]
+                - cell "2 (NO start + NC stop)" [ref=e244]
+              - row [ref=e245]:
+                - cell "Auxiliary contact" [ref=e246]
+                - cell "Not needed" [ref=e247]
+                - cell "One NO auxiliary contact" [ref=e248]
+              - row [ref=e249]:
+                - cell "After release" [ref=e250]
+                - cell "Stops immediately" [ref=e251]
+                - cell "Keeps running" [ref=e252]
+              - row [ref=e253]:
+                - cell "Stop method" [ref=e254]
+                - cell "Release button" [ref=e255]
+                - cell "Press stop button" [ref=e256]
+              - row [ref=e257]:
+                - cell "Applications" [ref=e258]
+                - cell "Positioning, adjustment, brief motion" [ref=e259]
+                - cell "Continuous operation" [ref=e260]
+              - row [ref=e261]:
+                - cell "Complexity" [ref=e262]
+                - cell "Simple" [ref=e263]
+                - cell "Slightly complex" [ref=e264]
+          - blockquote [ref=e265]:
+            - paragraph [ref=e266]:
+              - text: "Memory tip:"
+              - strong [ref=e267]: jog relies on "holding", self-locking relies on "parallel auxiliary contact".
+              - text: Combining both gives a jog-and-continuous control circuit.
+          - heading "5. Common Faults in Self-Locking Circuits" [level=2] [ref=e268]
+          - table [ref=e270]:
+            - rowgroup [ref=e271]:
+              - row [ref=e272]:
+                - columnheader "Symptom" [ref=e273]
+                - columnheader "Possible cause" [ref=e274]
+                - columnheader "Check" [ref=e275]
+            - rowgroup [ref=e276]:
+              - row [ref=e277]:
+                - cell "Contactor won't pull in on start" [ref=e278]
+                - cell "Bad button contact, broken coil, supply fault" [ref=e279]
+                - cell "Check button continuity, coil resistance, supply" [ref=e280]
+              - row [ref=e281]:
+                - cell "No self-locking after start" [ref=e282]
+                - cell "Wrong auxiliary wiring, poor contact" [ref=e283]
+                - cell "Check if auxiliary contact is parallel to start button" [ref=e284]
+              - row [ref=e285]:
+                - cell "Stops when button released" [ref=e286]
+                - cell "Self-locking contact not closed or miswired" [ref=e287]
+                - cell "Check KM NO auxiliary contact" [ref=e288]
+              - row [ref=e289]:
+                - cell "Stop button ineffective" [ref=e290]
+                - cell "Stop button wired as NO, contacts stuck" [ref=e291]
+                - cell "Check SB1 is NC" [ref=e292]
+              - row [ref=e293]:
+                - cell "Auto-restart after power return" [ref=e294]
+                - cell "Self-locking failed or button stuck" [ref=e295]
+                - cell "Check stop button and self-locking circuit" [ref=e296]
+          - heading "6. Self-test" [level=2] [ref=e297]
+          - list [ref=e298]:
+            - listitem [ref=e299]: What is the letter symbol for a push button? What are the normal states of NO and NC buttons?
+          - group [ref=e300]:
+            - generic "Answer" [ref=e301]
+          - list [ref=e302]:
+            - listitem [ref=e303]: What is jogging and where is it used?
+          - group [ref=e304]:
+            - generic "Answer" [ref=e305]
+          - list [ref=e306]:
+            - listitem [ref=e307]: How is self-locking achieved and why is the start button in parallel with the KM NO auxiliary contact?
+          - group [ref=e308]:
+            - generic "Answer" [ref=e309]
+          - list [ref=e310]:
+            - listitem [ref=e311]: Why does a self-locking circuit provide undervoltage / no-voltage protection?
+          - group [ref=e312]:
+            - generic "Answer" [ref=e313]
+          - list [ref=e314]:
+            - listitem [ref=e315]: A self-locking circuit runs on start but stops when released. What could be wrong?
+          - group [ref=e316]:
+            - generic "Answer" [ref=e317]
+          - separator [ref=e318]
+          - paragraph [ref=e319]: That's all for this issue. Next we continue with motor forward/reverse control. By and happy.
+          - separator [ref=e320]
+          - list [ref=e321]:
+            - listitem [ref=e322]:
+              - strong [ref=e323]: Copyright
+              - text: ": © 2026 Kzure Lab. All rights reserved."
+            - listitem [ref=e324]:
+              - strong [ref=e325]: Usage
+              - text: ": For research. Questions to chzurelab@outlook.com"
+            - listitem [ref=e326]:
+              - strong [ref=e327]: Links
+              - text: ": www.codegin.top"
+        - generic [ref=e334]:
+          - heading "Related Posts" [level=2] [ref=e335]
+          - generic [ref=e339]:
+            - 'link "工厂电气 Understanding Fuses: Structure, Parameters and Selection A complete guide to fuses (FU): definition, types, structure…" [ref=e340] [cursor=pointer]':
+              - /url: "#/post/class1-6"
+              - generic [ref=e341]: 工厂电气
+              - strong [ref=e342]: "Understanding Fuses: Structure, Parameters and Selection"
+              - generic [ref=e343]: "A complete guide to fuses (FU): definition, types, structure…"
+            - 'link "工厂电气 Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection A complete guide to low-voltage circuit breakers: definition…" [ref=e344] [cursor=pointer]':
+              - /url: "#/post/class1-2"
+              - generic [ref=e345]: 工厂电气
+              - strong [ref=e346]: "Understanding Low-Voltage Circuit Breakers: Structure, Parameters and Selection"
+              - generic [ref=e347]: "A complete guide to low-voltage circuit breakers: definition…"
+            - 'link "工厂电气 Low-Voltage vs High-Voltage Apparatus: Classification and Selection First lesson in factory electrical control: the boundary bet…" [ref=e348] [cursor=pointer]':
+              - /url: "#/post/class1-1"
+              - generic [ref=e349]: 工厂电气
+              - strong [ref=e350]: "Low-Voltage vs High-Voltage Apparatus: Classification and Selection"
+              - generic [ref=e351]: "First lesson in factory electrical control: the boundary bet…"
+        - navigation [ref=e352]:
+          - link [ref=e353] [cursor=pointer]:
+            - /url: "#/post/class2-3"
+            - generic [ref=e354]: Previous
+            - strong [ref=e357]: "Transistor Conduction and Cutoff: Switching States and Circuit Analysis"
+          - link [ref=e358] [cursor=pointer]:
+            - /url: "#/post/harry-potter-preview"
+            - generic [ref=e359]: Next
+            - strong [ref=e362]: "The Harry Potter Series Trailer: That World Is Back"
+    - contentinfo [ref=e363]:
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - generic [ref=e366]:
+            - generic [ref=e367]: KZ.
+            - paragraph [ref=e368]: Notes between code, design and life
+          - navigation "Categories" [ref=e369]:
+            - link "Posts" [ref=e370] [cursor=pointer]:
+              - /url: "#/"
+            - link "Archive" [ref=e375] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "Tags" [ref=e380] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "Categories" [ref=e385] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "About" [ref=e392] [cursor=pointer]:
+              - /url: "#/about"
+            - link "Links" [ref=e397] [cursor=pointer]:
+              - /url: "#/links"
+            - link "Guestbook" [ref=e402] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "Bookmarks" [ref=e407] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e411]:
+          - paragraph [ref=e412]: © 2026 Kzure Lab All rights reserved
+          - paragraph [ref=e413]: Built with vanilla HTML / CSS / JS · No backend · Content in JSON and Markdown
+  - toolbar "Quick actions" [ref=e414]:
+    - generic "Drag to move" [ref=e415]: ⋮⋮
+    - link "Posts" [ref=e416] [cursor=pointer]:
+      - /url: "#/"
+    - link "Archive" [ref=e422] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "Tags" [ref=e428] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "Categories" [ref=e434] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "About" [ref=e442] [cursor=pointer]:
+      - /url: "#/about"
+    - link "Links" [ref=e448] [cursor=pointer]:
+      - /url: "#/links"
+    - link "Guestbook" [ref=e454] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "Bookmarks" [ref=e460] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "Search" [ref=e466] [cursor=pointer]
+    - button "Language" [ref=e470] [cursor=pointer]
+    - button "Choose theme" [ref=e474] [cursor=pointer]
+    - button "Back to top" [ref=e478] [cursor=pointer]

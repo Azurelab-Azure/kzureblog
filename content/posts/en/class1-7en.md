@@ -1,191 +1,194 @@
-# T7 Understanding AC Contactors
+# T7 Push Buttons, Jog and Self-Locking Control
 
-> In previous issues we met protection devices like circuit breakers and fuses. From this issue we enter the world of **control devices**.
-> The AC contactor is one of the most common components in factory electrical control, with the letter symbol **KM**. Starting, stopping and reversing a three-phase induction motor almost always involve it. Once you grasp the idea of "an electromagnet driving contacts", it is no longer mysterious.
+> In the last issue we met the AC contactor KM — "a big switch controlled by an electromagnet".
+> This issue introduces the "magic device" that commands it — the **push button**. Simple as it looks, it is the most important input element in electrical control circuits. More importantly, we'll use it to understand two fundamental control schemes: **jogging** and **self-locking**. These are the foundation of all motor control circuits that follow.
 
-## 1. Definition
+## 1. Understanding Push Buttons
 
 ### Basic Concept
 
-An **AC contactor** is an automatic control device that uses **electromagnetic force** to open or close contacts, thereby switching AC circuits remotely.
+A **push button** is a manually operated master switch that issues control commands and switches small-current control circuits.
 
-Letter symbol: **KM**
+Letter symbol: **SB**
 
-Its core function is to **use a small control signal (coil current) to switch a large load current (main contact current)**. A typical application is starting and stopping a three-phase induction motor.
+It does not directly control the high-current motor circuit. Instead, it controls the contactor coil, which then controls the motor.
 
-> Memory tip: a contactor is essentially a "remote-controlled big switch". When the coil is energized, contacts close; when de-energized, contacts open.
-
-### Why "AC"?
-
-Because its coil is usually powered by **AC** (AC 380V or 220V) and its main contacts switch **AC circuits**. The counterpart is a DC contactor (DC coil).
-
-## 2. Functions and Classification
-
-### Main Functions
-
-- **Switch circuits**: main contacts connect or disconnect high-current circuits;
-- **Frequent operation**: can operate thousands of times per hour, far more than a circuit breaker;
-- **Remote control**: achieved by energizing or de-energizing the coil;
-- **Undervoltage / no-voltage protection**: when the coil loses power, main contacts open automatically and the motor will not self-start when power returns.
-
-> Note: a contactor **cannot** interrupt short-circuit currents (it lacks the arc-quenching capability). Short-circuit protection requires a breaker or fuse; overload protection requires a thermal relay.
-
-### Classification
-
-| Method | Categories |
-| :--- | :--- |
-| By operation | Electromagnetic, pneumatic, hydraulic |
-| By contact count | 3-pole, 4-pole, 5-pole |
-| By arc medium | Air, vacuum |
-| By mounting | DIN-rail, screw-fixed |
-| By duty | General purpose (AC-3), special duty |
-
-Common series: **CJ10**, **CJ20**, **CJX2**, **LC1**.
-
-> Model example CJX2-3210: CJ = AC contactor, X = compact, 2 = design number, 32 = rated current 32A, 10 = 1 normally-open auxiliary contact, 0 normally-closed.
-
-## 3. Structure and Working Principle
+> Memory tip: the button is the "commander" and the contactor is the "executor". You press the button, the contactor moves, the motor turns.
 
 ### Structure
 
-| Part | Components | Role |
-| :--- | :--- | :--- |
-| **Electromagnetic system** | Coil, fixed core, moving armature | Generates magnetic force to drive contacts |
-| **Contact system** | 3 main contacts + auxiliary contacts | Switch the circuit |
-| **Arc extinguisher** | Arc chutes, covers | Quench arcs when contacts open |
-| **Other parts** | Springs, buffers, housing, terminals | Reset, damping, mounting, wiring |
+A push button consists of the following parts:
 
-### Contact Types
-
-| Type | Symbol | State | Use |
-| :--- | :--- | :--- | :--- |
-| **Main contacts** | KM (3 pairs) | Normally open | Switch the three-phase main circuit |
-| **NO auxiliary** | KM (NO) | Open when coil off | Self-locking, signal transfer |
-| **NC auxiliary** | KM (NC) | Closed when coil off | Interlocking, stop control |
-
-> Memory tip: **main contacts are always normally open**; auxiliary contacts come in NO and NC types. Main contacts are drawn in the power circuit; auxiliary contacts in the control circuit.
-
-### Working Principle
-
-**Coil energized**:
-
-1. Current flows through the coil, generating magnetic force;
-2. The armature is pulled in, **closing** the main contacts and connecting power to the motor;
-3. NO auxiliary contacts close, NC auxiliary contacts open;
-4. The return spring is compressed, storing energy.
-
-**Coil de-energized**:
-
-1. Magnetic force disappears;
-2. The return spring releases the armature;
-3. Main contacts **open**, cutting power to the motor;
-4. Auxiliary contacts return to their original state.
-
-> Memory tip: **energized = pull in, de-energized = release**. This is the most important rule of contactors and the basis for analyzing control circuits.
-
-### Special Treatment of AC Cores
-
-AC current changes magnitude and direction continuously, causing the magnetic force to fluctuate and the armature to vibrate and make noise. Solutions:
-
-- Install a **shading ring** on the core face, creating a phase difference in part of the flux so the combined force always exceeds the spring force;
-- Laminate the core with **silicon steel sheets** to reduce eddy current losses and heating.
-
-> Pitfall: a broken shading ring causes loud buzzing when the contactor pulls in and can burn pits into the core face — replace it promptly.
-
-## 4. Technical Parameters
-
-| Parameter | Meaning |
+| Part | Function |
 | :--- | :--- |
-| Rated operating voltage `U_N` | Main contact voltage, typically 380V |
-| Rated current `I_N` | Maximum continuous main contact current |
-| Coil voltage `U_c` | AC 380V / 220V / 36V |
-| Mechanical life | Operations without load, millions |
-| Electrical life | Operations under load, hundreds of thousands |
-| Operating frequency | Typically 600–1200 operations/hour |
-| Pull-in voltage | About 85%–105% of rated coil voltage |
+| Button cap | The part pressed by fingers, often red, green, black, etc. |
+| Return spring | Restores the button to its original position after release |
+| Moving contact (bridge contact) | Closes or opens with button action |
+| Fixed contact | Stationary contact |
+| Housing and terminals | Mounting and wiring |
 
-> Note: coil voltage must match the control supply. Connecting a 220V coil to 380V will burn it out; connecting to 36V will not pull it in.
+### Classification
 
-## 5. Selection Principles
+Buttons are classified into three types by contact state:
 
-1. **Type**: AC contactors (CJ series) for AC loads, DC contactors for DC loads.
-2. **Rated voltage**: main contact voltage ≥ circuit voltage (typically 380V).
-3. **Rated current**: main contact current ≥ load current. For motors, `I_N ≥ I_M / 0.8~1`, or roughly 2A per kW as a rule of thumb.
-4. **Coil voltage**: must match the control supply (AC 380V, 220V or 36V).
-5. **Contact count**: enough main and auxiliary contacts for the control circuit; add auxiliary blocks if needed.
-6. **Operating frequency**: actual frequency must not exceed the rated value.
+| Type | Symbol | Normal state | When pressed | After release | Typical use |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **NO button** | SB (NO) | Open | Closed | Open | Start button |
+| **NC button** | SB (NC) | Closed | Open | Closed | Stop button |
+| **Compound button** | SB | One NO and one NC pair | NO closes, NC opens | Restored | Forward/reverse control |
 
-### Selection Example
+> Color convention: **green** is usually the start button and **red** the stop or emergency-stop button. However, this is not fixed — colors can be changed according to actual needs.
 
-A three-phase motor: 4kW, 380V, rated current about 8A. Control supply AC 220V.
+### Circuit Symbols
 
-- Main contact current: `8A × 1.2 = 9.6A` → choose **12A or 16A** class with margin
-- Coil voltage: choose **AC 220V**
-- Model: CJX2-1210 (12A, 1 NO auxiliary contact)
+In electrical schematics:
 
-> Memory tip: **voltage from supply, current from load, coil from control circuit**. Get these three right and selection is basically correct.
+- Normally open contact: two separated short lines, closed when pressed
+- Normally closed contact: two connected short lines, opened when pressed
+- Compound button: NO and NC contacts drawn together, linked by a dashed line
 
-## 6. Common Faults
+## 2. Jog Control
 
-| Symptom | Possible cause | Solution |
+### What is Jogging
+
+**Jogging** means: the motor runs while the button is held and stops immediately when released.
+
+It is the simplest control method, used for grounding, rapid tool-carriage movement and crane positioning.
+
+> Memory tip: jogging means "runs as long as you hold, stops the moment you let go".
+
+### Jog Circuit
+
+**Power circuit**: supply → breaker QF → contactor main contacts KM → thermal relay FR → motor M
+
+**Control circuit**: supply → stop button (optional) → start button SB (NO) → contactor coil KM → supply
+
+### Operation
+
+1. Press button SB → NO contact closes → KM coil energized
+2. KM main contacts close → motor connected to power and starts
+3. Release button SB → NO contact opens → KM coil de-energized
+4. KM main contacts open → motor stops
+
+### Features of Jog Circuits
+
+| Feature | Description |
+| :--- | :--- |
+| Simple structure | Only one button and one contactor |
+| No self-holding | Stops when released; must hold the button |
+| Applications | Short, frequent, precise positioning |
+
+## 3. Self-Locking Control
+
+### What is Self-Locking
+
+**Self-locking** (also called self-holding) means: after pressing the start button and releasing it, the contactor remains energized and the motor keeps running.
+
+Method: connect one of the contactor's **normally open auxiliary contacts** in parallel with the start button.
+
+> Memory tip: self-locking means "press once, keeps running; to stop, press the stop button".
+
+### Self-Locking Circuit
+
+**Power circuit**: same as the jog circuit.
+
+**Control circuit**:
+
+- Stop button SB1 (NC) in series in the circuit
+- Start button SB2 (NO) in parallel with the KM NO auxiliary contact
+- Contactor coil KM connected after them
+
+### Operation
+
+**Starting**:
+
+1. Press SB2 (NO) → contact closes → KM coil energized
+2. KM main contacts close → motor runs
+3. At the same time, KM NO auxiliary contact closes → bypasses SB2
+4. Release SB2 → although SB2 opens, current flows through the KM auxiliary contact → motor keeps running
+
+**Stopping**:
+
+1. Press SB1 (NC) → contact opens → KM coil de-energized
+2. KM main contacts open → motor stops
+3. KM auxiliary contact also opens → self-locking released
+4. Release SB1 → NC contact restores, but SB2 is still open → motor does not restart
+
+> Key insight: **self-locking uses the contactor's own NO auxiliary contact to "keep feeding" its coil.** The auxiliary contact is parallel to the start button; when the button is released, the auxiliary contact takes over.
+
+### Protection Functions
+
+| Protection | Method |
+| :--- | :--- |
+| Short circuit | Breaker QF or fuse FU |
+| Overload | Thermal relay FR NC contact in series in control circuit |
+| Undervoltage / no-voltage | Coil de-energized releases self-locking; no auto-restart on power return |
+
+> Pitfall: the self-locking contact must be a **normally open** auxiliary contact. An NC contact will cause tripping on start or a non-functional circuit.
+
+## 4. Jog vs Self-Locking
+
+| Item | Jog | Self-Locking |
 | :--- | :--- | :--- |
-| Won't pull in | Broken coil, low supply voltage, mechanical jam | Measure coil resistance, check voltage, clean mechanism |
-| Buzzing after pull-in | Broken shading ring, dirty or uneven core face | Replace ring, clean core face |
-| Burnt contacts | Insufficient contact pressure, high frequency, short circuit | Adjust spring, replace contacts, check for short circuit |
-| Coil overheating | Overvoltage, frequent switching, shorted turns | Verify voltage, reduce frequency, replace coil |
-| Slow release | Tired spring, residual magnetism, jam | Replace spring, add non-magnetic shim, clean |
+| Buttons | 1 (NO) | 2 (NO start + NC stop) |
+| Auxiliary contact | Not needed | One NO auxiliary contact |
+| After release | Stops immediately | Keeps running |
+| Stop method | Release button | Press stop button |
+| Applications | Positioning, adjustment, brief motion | Continuous operation |
+| Complexity | Simple | Slightly complex |
 
-## 7. Contactor vs Relay
+> Memory tip: **jog relies on "holding", self-locking relies on "parallel auxiliary contact".** Combining both gives a jog-and-continuous control circuit.
 
-| Item | AC contactor | Intermediate relay |
+## 5. Common Faults in Self-Locking Circuits
+
+| Symptom | Possible cause | Check |
 | :--- | :--- | :--- |
-| Main contacts | Yes, handle high current | No, small contact current (5–10A) |
-| Arc extinguisher | Yes | No |
-| Main use | Control motors and high-power loads | Signal transfer, expanding contact count |
-| Contact count | Few (3 main + auxiliaries) | Many (8 or more) |
+| Contactor won't pull in on start | Bad button contact, broken coil, supply fault | Check button continuity, coil resistance, supply |
+| No self-locking after start | Wrong auxiliary wiring, poor contact | Check if auxiliary contact is parallel to start button |
+| Stops when button released | Self-locking contact not closed or miswired | Check KM NO auxiliary contact |
+| Stop button ineffective | Stop button wired as NO, contacts stuck | Check SB1 is NC |
+| Auto-restart after power return | Self-locking failed or button stuck | Check stop button and self-locking circuit |
 
-> Memory tip: **contactors handle big currents, relays handle small signals**. They are often used together to build complete control logic.
+## 6. Self-test
 
-## 8. Self-test
-
-1. What is the letter symbol for an AC contactor and what is its core function?
+1. What is the letter symbol for a push button? What are the normal states of NO and NC buttons?
 
 <details>
 <summary>Answer</summary>
-1. **KM**. Its core function is to use a small coil current to switch a large main circuit current, enabling remote switching, typically for motor control.
+1. **SB**. A NO button is open normally and closes when pressed; an NC button is closed normally and opens when pressed.
 </details>
 
-2. What happens to main and auxiliary contacts when the coil is energized or de-energized?
+2. What is jogging and where is it used?
 
 <details>
 <summary>Answer</summary>
-2. Energized: armature pulls in, main contacts close, NO auxiliaries close, NC auxiliaries open. De-energized: spring resets, all contacts return to original state.
+2. The motor runs while the button is held and stops immediately on release, with no self-holding. Used for short, frequent, precise positioning such as rapid tool-carriage movement or crane alignment.
 </details>
 
-3. Why does an AC contactor core need a shading ring?
+3. How is self-locking achieved and why is the start button in parallel with the KM NO auxiliary contact?
 
 <details>
 <summary>Answer</summary>
-3. AC magnetic force fluctuates periodically, causing armature vibration and noise. The shading ring creates a phase difference so the combined force always exceeds the spring force, eliminating vibration.
+3. Connect a KM NO auxiliary contact in parallel with the start button. Pressing start energizes KM and closes the auxiliary contact, forming a bypass. When the button is released, current flows through the auxiliary contact to keep the coil energized.
 </details>
 
-4. For a 10A motor with AC 380V control supply, how to select a contactor?
+4. Why does a self-locking circuit provide undervoltage / no-voltage protection?
 
 <details>
 <summary>Answer</summary>
-4. Main contact current should be ≥ 10A; choose 12A or 16A with margin. Coil voltage must match 380V, so choose an AC 380V coil, e.g. CJX2-1210.
+4. Undervoltage or power loss de-energizes the contactor, opening both main and auxiliary contacts and releasing self-locking. When power returns, the start button is still open, so the coil cannot energize and the motor will not self-start.
 </details>
 
-5. Can a contactor replace a circuit breaker for short-circuit protection?
+5. A self-locking circuit runs on start but stops when released. What could be wrong?
 
 <details>
 <summary>Answer</summary>
-5. **No**. A contactor lacks sufficient arc-quenching and breaking capacity for short-circuit currents; its contacts may burn. Short-circuit protection must be provided by a breaker or fuse.
+5. The self-locking path has failed. The KM NO auxiliary contact may be miswired (not parallel to the start button), have poor contact, or an NC auxiliary contact may have been used by mistake.
 </details>
 
 ---
 
-That's all for this issue. Next we continue with low-voltage control devices. By and happy.
+That's all for this issue. Next we continue with motor forward/reverse control. By and happy.
 
 ---
 

@@ -571,67 +571,76 @@ html[data-device-forced="true"]::after {
 }
 .kz-dock.dragging .dock-grip { cursor: grabbing; }
 
-/* ---------- 手机端坞适配 ---------- */
+/* ---------- 手机端坞适配：始终合并、居中、不溢出、把手明显 ---------- */
 html[data-device="phone"] .kz-dock {
-  gap: 1px;
-  padding: 5px 5px;
-  max-width: calc(100vw - 16px);
+  gap: 0;
+  padding: 4px 4px;
+  width: calc(100vw - 16px) !important;
+  left: 8px !important;
+  transform: none !important;
+  overflow: hidden;
 }
-/* 手机端合并坞：隐藏文字、缩小图标、可横向滚动 */
-html[data-device="phone"] .kz-dock.is-horizontal {
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  justify-content: flex-start;
-  scrollbar-width: none;
-}
-html[data-device="phone"] .kz-dock.is-horizontal::-webkit-scrollbar { display: none; }
 html[data-device="phone"] .dock-nav-label { display: none; }
-html[data-device="phone"] .dock-nav-link {
-  width: 30px;
-  height: 30px;
+html[data-device="phone"] .dock-nav-link,
+html[data-device="phone"] .dock-btn {
+  width: 27px;
+  height: 27px;
   padding: 0;
-  flex: none;
+  flex: 1 1 0;
+  min-width: 0;
   justify-content: center;
   border-radius: 12px;
 }
-html[data-device="phone"] .dock-btn {
-  width: 30px;
-  height: 30px;
-  flex: none;
-  border-radius: 12px;
-}
 html[data-device="phone"] .dock-btn svg,
-html[data-device="phone"] .dock-nav-icon svg { width: 16px; height: 16px; }
-html[data-device="phone"] .dock-sep { margin: 0 3px; height: 18px; }
-html[data-device="phone"] .dock-grip { padding: 0 3px; }
-html[data-device="phone"] .kz-dock.is-vertical {
-  padding: 8px 4px;
-  gap: 3px;
-}
-html[data-device="phone"] .kz-dock.is-vertical .dock-nav-link,
-html[data-device="phone"] .kz-dock.is-vertical .dock-btn {
-  width: 34px;
-  height: 34px;
+html[data-device="phone"] .dock-nav-icon svg { width: 15px; height: 15px; }
+html[data-device="phone"] .dock-sep { margin: 0 2px; height: 16px; flex: none; }
+/* 拖动把手：加宽到可点击区域 */
+html[data-device="phone"] .dock-grip {
+  flex: none;
+  width: 20px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 0.9rem;
+  letter-spacing: -2px;
+  opacity: 0.7;
 }
 
-/* 手表档位：极紧凑 */
+/* 手表档位：极紧凑，同样不溢出 */
 html[data-device="watch"] .kz-dock {
   gap: 0;
-  padding: 4px;
-  max-width: calc(100vw - 8px);
+  padding: 3px;
+  width: calc(100vw - 8px) !important;
+  left: 4px !important;
+  transform: none !important;
+  overflow: hidden;
 }
-html[data-device="watch"] .kz-dock.is-horizontal { overflow-x: auto; }
 html[data-device="watch"] .dock-nav-link,
 html[data-device="watch"] .dock-btn {
-  width: 26px;
-  height: 26px;
+  width: 22px;
+  height: 24px;
   padding: 0;
+  flex: 1 1 0;
+  min-width: 0;
   border-radius: 12px;
 }
 html[data-device="watch"] .dock-btn svg,
-html[data-device="watch"] .dock-nav-icon svg { width: 14px; height: 14px; }
-html[data-device="watch"] .dock-grip { display: none; }
-html[data-device="watch"] .dock-sep { margin: 0 2px; height: 14px; }
+html[data-device="watch"] .dock-nav-icon svg { width: 13px; height: 13px; }
+html[data-device="watch"] .dock-sep { margin: 0 1px; height: 14px; flex: none; }
+html[data-device="watch"] .dock-grip {
+  flex: none;
+  width: 18px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 0.8rem;
+  letter-spacing: -2px;
+  opacity: 0.7;
+}
 
 /* ---------- 文章页翻译提示 ---------- */
 .post-summary {

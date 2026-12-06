@@ -68,22 +68,31 @@ function grip() {
   return `<span class="dock-grip" title="${t('label.drag')}">⋮⋮</span>`;
 }
 
-/** 渲染坞：按 4 种边缘模式自动合并 / 拆分 */
+/** 当前是否为小屏档位（手机/手表）：强制合并模式，不拆左右 */
+function isSmallScreen() {
+  const device = document.documentElement.dataset.device || '';
+  return device === 'phone' || device === 'watch';
+}
+
+/** 渲染坞：按 4 种边缘模式自动合并 / 拆分（小屏强制合并） */
 export function renderDocks() {
   document.querySelectorAll('.kz-dock').forEach((el) => el.remove());
   const state = saved();
+  const small = isSmallScreen();
 
-  if (isVertical(state.edge)) {
-    // 左右模式：导航坞贴左、功能坞贴右，各占一侧
+  if (isVertical(state.edge) && !small) {
+    // 左右模式：导航坞贴左、功能坞贴右，各占一侧（仅大屏）
     const nav = createDock('kz-dock-nav', 'nav', 'left', state.navOffset, `${grip()}${navItems(true)}`);
     const tool = createDock('kz-dock-tool', 'tool', 'right', state.toolOffset, `${grip()}${toolItems()}`);
     nav.dataset.mode = 'split';
     tool.dataset.mode = 'split';
   } else {
-    // 上下模式：合并居中
-    const main = createDock('kz-dock-main', 'main', state.edge, 0.5,
-      `${grip()}${navItems(false)}<span class="dock-sep"></span>${toolItems()}`);
+    // 上下模式 / 小屏：合并居中
+    const edge = small && isVertical(state.edge) ? 'bottom' : state.edge;
+    const main = createDock('kz-dock-main', 'main', edge, 0.5,
+      `${grip()}${navItems(small)}<span class="dock-sep"></span>${toolItems()}`);
     main.dataset.mode = 'merged';
+    if (small) main.dataset.small = 'true';
   }
 }
 
@@ -167,8 +176,13 @@ function bindDrag(dock, kind, edge, offset) {
       left: x,
       right: window.innerWidth - x
     };
-    const newEdge = Object.keys(distances).reduce((a, b) => distances[a] < distances[b] ? a : b);
+    let newEdge = Object.keys(distances).reduce((a, b) => distances[a] < distances[b] ? a : b);
     const state = saved();
+
+    // 小屏档位：只允许吸附到顶/底，不允许左右拆分（避免挡住阅读）
+    if (isSmallScreen() && isVertical(newEdge)) {
+      newEdge = y > window.innerHeight / 2 ? 'bottom' : 'top';
+    }
 
     if (isVertical(newEdge)) {
       // 切到左右模式：更新两个坞的垂直位置

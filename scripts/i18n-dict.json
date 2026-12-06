@@ -41,8 +41,8 @@
       "summaryEn": "A guide to transistor switching: emitter and collector junction biasing, cutoff and saturation conditions, NPN switch analysis and base resistor calculation, with examples and self-tests."
     },
     "class1-7": {
-      "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
-      "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
+      "titleEn": "Push Buttons, Jog and Self-Locking Control",
+      "summaryEn": "Fundamentals of factory electrical control: push button structure and types, NO/NC contacts, jog control circuits, self-locking principles and operation, with comparisons and fault analysis."
     },
     "harry-potter-preview": {
       "titleEn": "The Harry Potter Series Trailer: That World Is Back",
@@ -139,6 +139,12 @@
     "影视": "Film & TV",
     "公告": "Announcement",
     "迁移": "Migration",
-    "新博客": "New Blog"
+    "新博客": "New Blog",
+    "按钮": "Push button",
+    "点动": "Jog",
+    "常开": "Normally open",
+    "常闭": "Normally closed",
+    "控制电路": "Control circuit",
+    "主令电器": "Master switch"
   }
 }

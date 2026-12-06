@@ -61,23 +61,23 @@
     },
     {
       "id": "class1-7",
-      "title": "认识交流接触器：结构原理、技术参数与选用方法",
-      "date": "2026-12-5",
-      "updated": "2026-12-5",
+      "title": "按钮与点动、自锁控制：工厂电气控制基础",
+      "date": "2026-12-6",
+      "updated": "2026-12-6",
       "type": "md",
       "file": "content/posts/ch/class1-7.md",
       "fileEn": "content/posts/en/class1-7en.md",
-      "summary": "交流接触器（KM）完全指南：定义、结构组成、主触点与辅助触点、电磁吸合原理、短路环、技术参数、选用原则与常见故障处理。",
+      "summary": "工厂电气控制基础：按钮的结构与分类、常开常闭触点、点动控制线路、自锁控制原理与工作过程，含点动与自锁对比及常见故障分析。",
       "keywords": [
-        "交流接触器",
-        "KM",
-        "主触点",
-        "辅助触点",
-        "电磁铁",
+        "按钮",
+        "点动",
         "自锁",
-        "互锁",
-        "短路环",
-        "低压电器"
+        "SB",
+        "常开按钮",
+        "常闭按钮",
+        "接触器",
+        "控制电路",
+        "工厂电气"
       ],
       "categories": [
         "工厂电气"
@@ -90,8 +90,19 @@
       ],
       "featured": false,
       "cover": "./assets/covers/class1-7.webp",
-      "titleEn": "Understanding AC Contactors: Structure, Principle and Selection",
-      "summaryEn": "A guide to AC contactors (KM): definition, structure, contact types, electromagnetic operation, shading rings, technical parameters and selection with examples and self-tests."
+      "titleEn": "Push Buttons, Jog and Self-Locking Control",
+      "summaryEn": "Fundamentals of factory electrical control: push button structure and types, NO/NC contacts, jog control circuits, self-locking principles and operation, with comparisons and fault analysis.",
+      "keywordsEn": [
+        "Push button",
+        "Jog",
+        "Self-locking",
+        "SB",
+        "NO contact",
+        "NC contact",
+        "Contactor",
+        "Control circuit",
+        "Factory electrical"
+      ]
     },
     {
       "id": "class2-3",
@@ -129,8 +140,8 @@
     {
       "id": "class2-2",
       "title": "电子技术核心公式速查：二极管、三极管与放大电路",
-      "date": "2026-12-4",
-      "updated": "2026-12-4",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class2-2.md",
       "summary": "电子技术公式一页速查：半导体、二极管、稳压管、整流电路、三极管、静态工作点与放大倍数的核心公式、适用条件和易错点，考前复习与做题随手查。",
@@ -209,8 +220,8 @@
     {
       "id": "class1-5",
       "title": "复杂直流电路分析：支路电流法、戴维南与叠加定理",
-      "date": "2026-12-4",
-      "updated": "2026-12-4",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-5.md",
       "summary": "复杂直流电路三种经典解法：支路电流法的KCL/KVL列方程、戴维南定理的开路电压与等效电阻、叠加定理的电源置零规则，含典型例题与易错点。",
@@ -285,8 +296,8 @@
     {
       "id": "class1-3",
       "title": "电路的基本概念：电流、电压与三大元件",
-      "date": "2026-12-4",
-      "updated": "2026-12-4",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-3.md",
       "summary": "电工基础入门：电路的组成与电路模型、电流电压电位与电功率、电阻电感电容三大无源元件的特性对比、理想电源的禁忌，含典型例题与自测题。",
@@ -369,8 +380,8 @@
     {
       "id": "class1-2",
       "title": "认识低压断路器：结构原理、型号参数与选用方法",
-      "date": "2026-12-4",
-      "updated": "2026-12-4",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/class1-2.md",
       "summary": "低压断路器（自动空气开关）完全指南：定义与功能、分类方法、DZ5-20 系列结构原理、热脱扣器与电磁脱扣器工作机制、技术参数表、五条选用原则及工程应用举例。",
@@ -451,8 +462,8 @@
     {
       "id": "hello-kz",
       "title": "你好，KZ. 手记：一个纯静态博客的诞生",
-      "date": "2026-12-4",
-      "updated": "2026-12-4",
+      "date": "2026-12-5",
+      "updated": "2026-12-5",
       "type": "md",
       "file": "content/posts/ch/hello-kz.md",
       "summary": "从零搭建纯静态博客的完整记录：无服务端、数据存放于 JSON、文章用 Markdown 书写。了解为什么选择原生 HTML/CSS/JS，以及如何用最少依赖实现归档、分类、标签与搜索。",
