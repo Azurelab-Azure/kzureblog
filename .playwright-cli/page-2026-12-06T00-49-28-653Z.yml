@@ -1,0 +1,262 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - generic [ref=e403]:
+        - heading "网站收藏" [level=1] [ref=e404]
+        - paragraph [ref=e405]: 日常喜欢用的网站与工具
+      - generic [ref=e406]:
+        - generic [ref=e407]:
+          - paragraph [ref=e412]: 这些是我日常会反复打开的网站，按类别整理。
+          - generic [ref=e413]:
+            - heading "开发" [level=2] [ref=e414]
+            - generic [ref=e417]:
+              - article [ref=e418]:
+                - generic [ref=e424]:
+                  - heading "MDN Web Docs" [level=3] [ref=e425]
+                  - text: developer.mozilla.org
+                - paragraph [ref=e426]: Web 技术权威文档，查 API 的第一站
+                - paragraph [ref=e427]: MDN Web Docs 是 Mozilla 维护的 Web 技术权威文档库，涵盖 HTML、CSS、JavaScript、Web API 等全部前端核心技术。每个条目都有语法说明…
+                - generic [ref=e428]:
+                  - link "立即跳转" [ref=e429] [cursor=pointer]:
+                    - /url: https://developer.mozilla.org/
+                  - link "查看" [ref=e433] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/0"
+              - article [ref=e437]:
+                - generic [ref=e443]:
+                  - heading "Can I use" [level=3] [ref=e444]
+                  - text: caniuse.com
+                - paragraph [ref=e445]: 浏览器兼容性查询
+                - paragraph [ref=e446]: Can I use 是查询浏览器兼容性的必备工具。输入任意 CSS 属性或 Web API，就能看到各大浏览器各版本的支持情况、全球使用率和已知问题。写新特性之前查一下，能省掉大量…
+                - generic [ref=e447]:
+                  - link "立即跳转" [ref=e448] [cursor=pointer]:
+                    - /url: https://caniuse.com/
+                  - link "查看" [ref=e452] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/1"
+              - article [ref=e456]:
+                - generic [ref=e461]:
+                  - heading "GitHub" [level=3] [ref=e462]
+                  - text: github.com
+                - paragraph [ref=e463]: 代码托管与开源社区
+                - paragraph [ref=e464]: GitHub 是全球最大的代码托管与开源协作平台。除了托管仓库，它还是发现开源项目、阅读优秀源码、参与社区讨论的地方。对我来说，它既是工具箱，也是持续学习的技术图书馆。
+                - generic [ref=e465]:
+                  - link "立即跳转" [ref=e466] [cursor=pointer]:
+                    - /url: https://github.com/
+                  - link "查看" [ref=e470] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/2"
+          - generic [ref=e474]:
+            - heading "设计" [level=2] [ref=e475]
+            - generic [ref=e478]:
+              - article [ref=e479]:
+                - generic [ref=e487]:
+                  - heading "CSS-Tricks" [level=3] [ref=e488]
+                  - text: css-tricks.com
+                - paragraph [ref=e489]: CSS 技巧与布局灵感
+                - paragraph [ref=e490]: CSS-Tricks 是前端圈最经典的 CSS 社区之一，从 Flexbox、Grid 到现代容器查询都有深入的长文教程。网站还有大量布局片段和实战技巧，遇到样式难题时来这里翻一翻…
+                - generic [ref=e491]:
+                  - link "立即跳转" [ref=e492] [cursor=pointer]:
+                    - /url: https://css-tricks.com/
+                  - link "查看" [ref=e496] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/3"
+              - article [ref=e500]:
+                - generic [ref=e508]:
+                  - heading "Figma" [level=3] [ref=e509]
+                  - text: www.figma.com
+                - paragraph [ref=e510]: 界面设计与协作工具
+                - paragraph [ref=e511]: Figma 是当下最流行的界面设计与协作工具，基于浏览器运行，支持多人实时编辑、组件化设计和自动布局。从原型到交付，它几乎包办了产品设计的全流程，也是前端与设计师协作的桥梁。
+                - generic [ref=e512]:
+                  - link "立即跳转" [ref=e513] [cursor=pointer]:
+                    - /url: https://www.figma.com/
+                  - link "查看" [ref=e517] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/4"
+          - generic [ref=e521]:
+            - heading "阅读" [level=2] [ref=e522]
+            - generic [ref=e525]:
+              - article [ref=e526]:
+                - generic [ref=e532]:
+                  - heading "少数派" [level=3] [ref=e533]
+                  - text: sspai.com
+                - paragraph [ref=e534]: 高效工作、品质生活的数字生活方式指南
+                - paragraph [ref=e535]: 少数派是一个聚焦高效工作与品质生活的数字内容平台，涵盖效率工具、软件测评、生活方式与科技资讯。文章质量普遍较高，尤其适合想提升工作流、发现好用工具的人。
+                - generic [ref=e536]:
+                  - link "立即跳转" [ref=e537] [cursor=pointer]:
+                    - /url: https://sspai.com/
+                  - link "查看" [ref=e541] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/5"
+              - article [ref=e545]:
+                - generic [ref=e552]:
+                  - heading "Invalid Date" [level=3] [ref=e553]
+                  - text: invaliddate.org
+                - paragraph [ref=e554]: 关于设计与独立创作的中文播客
+                - paragraph [ref=e555]: Invalid Date 是一档关于设计与独立创作的中文播客，由几位设计师和创作者主理。节目聊设计方法、独立工作方式与创作中的真实困境，语气轻松但观点扎实，适合通勤或做家务时收听。
+                - generic [ref=e556]:
+                  - link "立即跳转" [ref=e557] [cursor=pointer]:
+                    - /url: https://invaliddate.org/
+                  - link "查看" [ref=e561] [cursor=pointer]:
+                    - /url: "#/site/bookmarks/6"
+          - generic [ref=e565]:
+            - heading "博客" [level=2] [ref=e566]
+            - article [ref=e570]:
+              - generic [ref=e576]:
+                - heading "CodeGin's Blog" [level=3] [ref=e577]
+                - text: codegin.top
+              - paragraph [ref=e578]: 让你清醒的活在当下，获得更高的认知
+              - paragraph [ref=e579]: CodeGin 的个人博客，聚焦认知提升与清醒思考。文章多围绕独立开发、个人成长与生活方式展开，文字克制而有温度。适合在信息过载的时候停下来读一读，重新整理自己的思路。
+              - generic [ref=e580]:
+                - link "立即跳转" [ref=e581] [cursor=pointer]:
+                  - /url: https://codegin.top/
+                - link "查看" [ref=e585] [cursor=pointer]:
+                  - /url: "#/site/bookmarks/7"
+        - complementary [ref=e589]:
+          - generic [ref=e590]:
+            - generic [ref=e591]: KZ
+            - heading "Kzure" [level=3] [ref=e592]
+            - paragraph [ref=e593]: 记录代码、设计与生活之间的缝隙
+            - link "了解更多" [ref=e594] [cursor=pointer]:
+              - /url: "#/about"
+          - generic [ref=e597]:
+            - heading "分类" [level=3] [ref=e598]
+            - list [ref=e601]:
+              - listitem [ref=e602]:
+                - link "电子技术 3" [ref=e603] [cursor=pointer]:
+                  - /url: "#/category/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+                  - generic [ref=e604]: 电子技术
+                  - generic [ref=e605]: "3"
+              - listitem [ref=e606]:
+                - link "电工基础 3" [ref=e607] [cursor=pointer]:
+                  - /url: "#/category/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+                  - generic [ref=e608]: 电工基础
+                  - generic [ref=e609]: "3"
+              - listitem [ref=e610]:
+                - link "工厂电气 4" [ref=e611] [cursor=pointer]:
+                  - /url: "#/category/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+                  - generic [ref=e612]: 工厂电气
+                  - generic [ref=e613]: "4"
+              - listitem [ref=e614]:
+                - link "开发 1" [ref=e615] [cursor=pointer]:
+                  - /url: "#/category/%E5%BC%80%E5%8F%91"
+                  - generic [ref=e616]: 开发
+                  - generic [ref=e617]: "1"
+              - listitem [ref=e618]:
+                - link "随笔 1" [ref=e619] [cursor=pointer]:
+                  - /url: "#/category/%E9%9A%8F%E7%AC%94"
+                  - generic [ref=e620]: 随笔
+                  - generic [ref=e621]: "1"
+              - listitem [ref=e622]:
+                - link "公告 1" [ref=e623] [cursor=pointer]:
+                  - /url: "#/category/%E5%85%AC%E5%91%8A"
+                  - generic [ref=e624]: 公告
+                  - generic [ref=e625]: "1"
+          - generic [ref=e626]:
+            - heading "标签" [level=3] [ref=e627]
+            - generic [ref=e631]:
+              - link "开始" [ref=e632] [cursor=pointer]:
+                - /url: "#/tag/%E5%BC%80%E5%A7%8B"
+              - link "独立开发" [ref=e633] [cursor=pointer]:
+                - /url: "#/tag/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91"
+              - link "静态站点" [ref=e634] [cursor=pointer]:
+                - /url: "#/tag/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9"
+              - link "工厂电气" [ref=e635] [cursor=pointer]:
+                - /url: "#/tag/%E5%B7%A5%E5%8E%82%E7%94%B5%E6%B0%94"
+              - link "低压电器" [ref=e636] [cursor=pointer]:
+                - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E7%94%B5%E5%99%A8"
+              - link "低压断路器" [ref=e637] [cursor=pointer]:
+                - /url: "#/tag/%E4%BD%8E%E5%8E%8B%E6%96%AD%E8%B7%AF%E5%99%A8"
+              - link "电器分类" [ref=e638] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E5%99%A8%E5%88%86%E7%B1%BB"
+              - link "熔断器" [ref=e639] [cursor=pointer]:
+                - /url: "#/tag/%E7%86%94%E6%96%AD%E5%99%A8"
+              - link "电工基础" [ref=e640] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E5%B7%A5%E5%9F%BA%E7%A1%80"
+              - link "电路概念" [ref=e641] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E8%B7%AF%E6%A6%82%E5%BF%B5"
+              - link "元器件" [ref=e642] [cursor=pointer]:
+                - /url: "#/tag/%E5%85%83%E5%99%A8%E4%BB%B6"
+              - link "电阻" [ref=e643] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E9%98%BB"
+              - link "电路化简" [ref=e644] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%8C%96%E7%AE%80"
+              - link "电路分析" [ref=e645] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90"
+              - link "戴维南" [ref=e646] [cursor=pointer]:
+                - /url: "#/tag/%E6%88%B4%E7%BB%B4%E5%8D%97"
+              - link "电子技术" [ref=e647] [cursor=pointer]:
+                - /url: "#/tag/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF"
+              - link "二极管" [ref=e648] [cursor=pointer]:
+                - /url: "#/tag/%E4%BA%8C%E6%9E%81%E7%AE%A1"
+              - link "三极管" [ref=e649] [cursor=pointer]:
+                - /url: "#/tag/%E4%B8%89%E6%9E%81%E7%AE%A1"
+              - link "公式速查" [ref=e650] [cursor=pointer]:
+                - /url: "#/tag/%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5"
+              - link "复习" [ref=e651] [cursor=pointer]:
+                - /url: "#/tag/%E5%A4%8D%E4%B9%A0"
+          - generic [ref=e652]:
+            - heading "最近更新" [level=3] [ref=e653]
+            - list [ref=e657]:
+              - listitem [ref=e658]:
+                - link "按钮与点动、自锁控制：工厂电气控制基础" [ref=e659] [cursor=pointer]:
+                  - /url: "#/post/class1-7"
+                - time [ref=e661]: 2026年12月
+              - listitem [ref=e662]:
+                - link "公告：旧博客迁移完成，新博客正式启用" [ref=e663] [cursor=pointer]:
+                  - /url: "#/post/notice-migration"
+                - time [ref=e665]: 2026年12月
+              - listitem [ref=e666]:
+                - link "哈利波特剧版预告：那个世界又回来了" [ref=e667] [cursor=pointer]:
+                  - /url: "#/post/harry-potter-preview"
+                - time [ref=e669]: 2026年12月
+              - listitem [ref=e670]:
+                - link "三极管的导通与截止：开关状态判断与电路分析" [ref=e671] [cursor=pointer]:
+                  - /url: "#/post/class2-3"
+                - time [ref=e673]: 2026年12月
+              - listitem [ref=e674]:
+                - link "电子技术核心公式速查：二极管、三极管与放大电路" [ref=e675] [cursor=pointer]:
+                  - /url: "#/post/class2-2"
+                - time [ref=e677]: 2026年12月
+    - contentinfo [ref=e244]:
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]: KZ.
+            - paragraph [ref=e249]: 记录代码、设计与生活之间的缝隙
+          - navigation "分类" [ref=e250]:
+            - link "文章" [ref=e251] [cursor=pointer]:
+              - /url: "#/"
+            - link "归档" [ref=e256] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "标签" [ref=e261] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "分类" [ref=e266] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "关于" [ref=e273] [cursor=pointer]:
+              - /url: "#/about"
+            - link "友情链接" [ref=e278] [cursor=pointer]:
+              - /url: "#/links"
+            - link "留言板" [ref=e283] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "网站收藏" [ref=e288] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e292]:
+          - paragraph [ref=e293]: © 2026 Kzure Lab 保留所有权利
+          - paragraph [ref=e294]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown
+  - toolbar "Quick actions" [ref=e295]:
+    - generic "拖动" [ref=e296]: ⋮⋮
+    - link "文章" [ref=e297] [cursor=pointer]:
+      - /url: "#/"
+    - link "归档" [ref=e303] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "标签" [ref=e309] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "分类" [ref=e315] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "关于" [ref=e323] [cursor=pointer]:
+      - /url: "#/about"
+    - link "友情链接" [ref=e329] [cursor=pointer]:
+      - /url: "#/links"
+    - link "留言板" [ref=e335] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "网站收藏" [ref=e341] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "搜索" [ref=e347] [cursor=pointer]
+    - button "Language" [ref=e351] [cursor=pointer]
+    - button "选择主题" [ref=e355] [cursor=pointer]
+    - button "Back to top" [ref=e359] [cursor=pointer]

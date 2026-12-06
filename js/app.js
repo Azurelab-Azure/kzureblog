@@ -9,7 +9,7 @@ import { icon } from './core/icons.js';
 import { initTheme, setTheme, cycleTheme, currentPref, current as currentTheme, THEME_OPTIONS } from './core/theme.js';
 import { initDevice, exposeDevAPI } from './core/device.js';
 import { initSEO, seoHome, seoPost, seoPage } from './core/seo.js';
-import { initI18n, toggleLang, setLang, lang } from './core/i18n.js';
+import { initI18n, toggleLang, setLang, lang, pick } from './core/i18n.js';
 import { renderShell, rerenderCurrent } from './ui/layout.js';
 import { renderDocks, highlightDockNav } from './ui/dock.js';
 import { renderHome } from './views/home.js';
@@ -24,6 +24,7 @@ import { renderLinks } from './views/links.js';
 import { renderAbout } from './views/about.js';
 import { renderGuestbook } from './views/guestbook.js';
 import { renderBookmarks } from './views/bookmarks.js';
+import { renderSiteDetail } from './views/site-detail.js';
 import { renderSearch } from './views/search.js';
 import { renderNotFound } from './views/notfound.js';
 
@@ -155,6 +156,18 @@ function applySeo(path) {
     return;
   }
 
+  const siteMatch = clean.match(/^\/site\/(links|bookmarks)\/(\d+)$/);
+  if (siteMatch) {
+    const source = siteMatch[1];
+    const idx = parseInt(siteMatch[2], 10);
+    const list = source === 'links' ? (store.links?.links || []) : (store.bookmarks?.bookmarks || []);
+    const site = list[idx];
+    if (site) {
+      seoPage(pick(site, 'name', 'nameEn'), pick(site, 'intro', 'introEn') || pick(site, 'desc', 'descEn'), clean, [site.url]);
+      return;
+    }
+  }
+
   const tagMatch = clean.match(/^\/tag\/([^/]+)$/);
   if (tagMatch) {
     const name = decodeURIComponent(tagMatch[1]);
@@ -204,6 +217,7 @@ async function boot() {
       .on('/about', renderAbout)
       .on('/guestbook', renderGuestbook)
       .on('/bookmarks', renderBookmarks)
+      .on('/site/:source/:id', renderSiteDetail)
       .on('/search', renderSearch)
       .fallback(renderNotFound);
 

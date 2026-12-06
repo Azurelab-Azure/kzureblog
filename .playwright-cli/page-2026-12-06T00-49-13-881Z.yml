@@ -1,0 +1,71 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e362]:
+        - navigation [ref=e363]:
+          - link "首页" [ref=e364] [cursor=pointer]:
+            - /url: "#/"
+          - link "友情链接" [ref=e367] [cursor=pointer]:
+            - /url: "#/links"
+          - generic [ref=e370]: CodeGin's Blog
+        - generic [ref=e376]:
+          - heading "CodeGin's Blog" [level=1] [ref=e377]
+          - generic [ref=e378]: codegin.top
+        - generic [ref=e383]:
+          - paragraph [ref=e384]: 让你清醒的活在当下,获得更高的认知。
+          - generic [ref=e385]:
+            - heading "网站介绍" [level=2] [ref=e386]
+            - paragraph [ref=e390]: CodeGin 的个人博客，聚焦认知提升与清醒思考。文章多围绕独立开发、个人成长与生活方式展开，文字克制而有温度。适合在信息过载的时候停下来读一读，重新整理自己的思路。
+        - generic [ref=e391]:
+          - link "立即跳转" [ref=e392] [cursor=pointer]:
+            - /url: https://codegin.top/
+          - link "返回" [ref=e396] [cursor=pointer]:
+            - /url: "#/links"
+    - contentinfo [ref=e244]:
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]: KZ.
+            - paragraph [ref=e249]: 记录代码、设计与生活之间的缝隙
+          - navigation "分类" [ref=e250]:
+            - link "文章" [ref=e251] [cursor=pointer]:
+              - /url: "#/"
+            - link "归档" [ref=e256] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "标签" [ref=e261] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "分类" [ref=e266] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "关于" [ref=e273] [cursor=pointer]:
+              - /url: "#/about"
+            - link "友情链接" [ref=e278] [cursor=pointer]:
+              - /url: "#/links"
+            - link "留言板" [ref=e283] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "网站收藏" [ref=e288] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e292]:
+          - paragraph [ref=e293]: © 2026 Kzure Lab 保留所有权利
+          - paragraph [ref=e294]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown
+  - toolbar "Quick actions" [ref=e295]:
+    - generic "拖动" [ref=e296]: ⋮⋮
+    - link "文章" [ref=e297] [cursor=pointer]:
+      - /url: "#/"
+    - link "归档" [ref=e303] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "标签" [ref=e309] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "分类" [ref=e315] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "关于" [ref=e323] [cursor=pointer]:
+      - /url: "#/about"
+    - link "友情链接" [ref=e329] [cursor=pointer]:
+      - /url: "#/links"
+    - link "留言板" [ref=e335] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "网站收藏" [ref=e341] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "搜索" [ref=e347] [cursor=pointer]
+    - button "Language" [ref=e351] [cursor=pointer]
+    - button "选择主题" [ref=e355] [cursor=pointer]
+    - button "Back to top" [ref=e359] [cursor=pointer]

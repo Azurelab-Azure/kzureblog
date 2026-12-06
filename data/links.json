@@ -6,7 +6,11 @@
       "desc": "让你清醒的活在当下,获得更高的认知。",
       "icon": "pen",
       "nameEn": "CodeGin's Blog",
-      "descEn": "Live in the present with clarity and gain higher awareness."
+      "descEn": "Live in the present with clarity and gain higher awareness.",
+      "intro": "CodeGin 的个人博客，聚焦认知提升与清醒思考。文章多围绕独立开发、个人成长与生活方式展开，文字克制而有温度。适合在信息过载的时候停下来读一读，重新整理自己的思路。",
+      "introEn": "CodeGin's personal blog focused on clearer thinking and self-improvement. Posts cover indie development, personal growth and mindful living. A good place to slow down and reorganize your thoughts amid information overload.",
+      "favicon": "./assets/favicons/codegin.webp",
+      "color": "#c2410c"
     },
     {
       "name": "MDN Web Docs",
@@ -14,7 +18,11 @@
       "desc": "Web 技术权威文档，查 API 的第一站。",
       "icon": "book",
       "nameEn": "MDN Web Docs",
-      "descEn": "The authoritative Web platform docs, first stop for API reference."
+      "descEn": "The authoritative Web platform docs, first stop for API reference.",
+      "intro": "MDN Web Docs 是 Mozilla 维护的 Web 技术权威文档库，涵盖 HTML、CSS、JavaScript、Web API 等全部前端核心技术。每个条目都有语法说明、示例和浏览器兼容性数据，是前端开发者查 API、理解标准的第一站。",
+      "introEn": "MDN Web Docs is Mozilla’s authoritative documentation for Web technologies, covering HTML, CSS, JavaScript and all core Web APIs. Each entry includes syntax, examples and browser compatibility data — the first stop for any frontend developer.",
+      "favicon": "./assets/favicons/mdn.webp",
+      "color": "#000000"
     },
     {
       "name": "Web.dev",
@@ -22,7 +30,11 @@
       "desc": "来自 Chrome 团队的 Web 性能与最佳实践指南。",
       "icon": "globe",
       "nameEn": "Web.dev",
-      "descEn": "Web performance and best practices from the Chrome team."
+      "descEn": "Web performance and best practices from the Chrome team.",
+      "intro": "Web.dev 由 Chrome 团队维护，专注 Web 性能、可访问性、PWA 与现代最佳实践。文章短小实用，配有可运行的示例和性能评分工具 Lighthouse 的使用指南，适合想系统性优化网站体验的开发者。",
+      "introEn": "Web.dev is maintained by the Chrome team, focusing on performance, accessibility, PWAs and modern best practices. Short, practical articles with runnable examples and Lighthouse guidance — ideal for developers optimizing site experience.",
+      "favicon": "./assets/favicons/webdev.webp",
+      "color": "#1a73e8"
     },
     {
       "name": "CSS-Tricks",
@@ -30,7 +42,11 @@
       "desc": "CSS 技巧与布局灵感，长文合集很值得读。",
       "icon": "palette",
       "nameEn": "CSS-Tricks",
-      "descEn": "CSS tips and layout inspiration."
+      "descEn": "CSS tips and layout inspiration.",
+      "intro": "CSS-Tricks 是前端圈最经典的 CSS 社区之一，从 Flexbox、Grid 到现代容器查询都有深入的长文教程。网站还有大量布局片段和实战技巧，遇到样式难题时来这里翻一翻，通常能找到灵感。",
+      "introEn": "CSS-Tricks is one of the classic frontend communities, with in-depth guides ranging from Flexbox and Grid to modern container queries. It also offers countless layout snippets and practical tips — a go-to place when stuck on styling problems.",
+      "favicon": "./assets/favicons/csstricks.webp",
+      "color": "#e06020"
     },
     {
       "name": "GitHub",
@@ -38,7 +54,11 @@
       "desc": "代码托管与开源社区，同时也是我的灵感来源。",
       "icon": "github",
       "nameEn": "GitHub",
-      "descEn": "Code hosting and open source community, also my source of inspiration."
+      "descEn": "Code hosting and open source community, also my source of inspiration.",
+      "intro": "GitHub 是全球最大的代码托管与开源协作平台。除了托管仓库，它还是发现开源项目、阅读优秀源码、参与社区讨论的地方。对我来说，它既是工具箱，也是持续学习的技术图书馆。",
+      "introEn": "GitHub is the world’s largest platform for code hosting and open-source collaboration. Beyond repositories, it is where you discover projects, read great source code and join communities. For me it is both a toolbox and a technical library.",
+      "favicon": "./assets/favicons/github.webp",
+      "color": "#181717"
     },
     {
       "name": "Invalid Date",
@@ -46,7 +66,11 @@
       "desc": "关于设计与独立创作的中文播客。",
       "icon": "headphones",
       "nameEn": "Invalid Date",
-      "descEn": "Chinese podcast about design and independent creation."
+      "descEn": "Chinese podcast about design and independent creation.",
+      "intro": "Invalid Date 是一档关于设计与独立创作的中文播客，由几位设计师和创作者主理。节目聊设计方法、独立工作方式与创作中的真实困境，语气轻松但观点扎实，适合通勤或做家务时收听。",
+      "introEn": "Invalid Date is a Chinese podcast about design and independent creation, hosted by designers and makers. It covers design methods, independent work and the real struggles of creating — relaxed in tone yet solid in insight.",
+      "favicon": "./assets/favicons/invaliddate.webp",
+      "color": "#6d28d9"
     },
     {
       "name": "少数派",
@@ -54,7 +78,11 @@
       "desc": "高效工作、品质生活的数字生活方式指南。",
       "icon": "pen",
       "nameEn": "SSPAI",
-      "descEn": "A digital lifestyle guide for productive work and quality living."
+      "descEn": "A digital lifestyle guide for productive work and quality living.",
+      "intro": "少数派是一个聚焦高效工作与品质生活的数字内容平台，涵盖效率工具、软件测评、生活方式与科技资讯。文章质量普遍较高，尤其适合想提升工作流、发现好用工具的人。",
+      "introEn": "SSPAI is a digital content platform about productive work and quality living, covering productivity tools, software reviews, lifestyle and tech news. Articles are generally well-crafted — great for improving workflows and discovering useful tools.",
+      "favicon": "./assets/favicons/sspai.webp",
+      "color": "#c02020"
     }
   ],
   "note": "想交换友链？发邮件到 chzurelab@outlook.com，附上站点名称、地址与一句话简介即可。",

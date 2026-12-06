@@ -1,0 +1,71 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - article [ref=e4]:
+        - navigation [ref=e5]:
+          - link "首页" [ref=e6] [cursor=pointer]:
+            - /url: "#/"
+          - link "友情链接" [ref=e9] [cursor=pointer]:
+            - /url: "#/links"
+          - generic [ref=e12]: MDN Web Docs
+        - generic [ref=e15]:
+          - heading "MDN Web Docs" [level=1] [ref=e16]
+          - generic [ref=e17]: developer.mozilla.org
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: Web 技术权威文档，查 API 的第一站。
+          - generic [ref=e24]:
+            - heading "网站介绍" [level=2] [ref=e25]
+            - paragraph [ref=e29]: MDN Web Docs 是 Mozilla 维护的 Web 技术权威文档库，涵盖 HTML、CSS、JavaScript、Web API 等全部前端核心技术。每个条目都有语法说明、示例和浏览器兼容性数据，是前端开发者查 API、理解标准的第一站。
+        - generic [ref=e30]:
+          - link "立即跳转" [ref=e31] [cursor=pointer]:
+            - /url: https://developer.mozilla.org/
+          - link "返回" [ref=e35] [cursor=pointer]:
+            - /url: "#/links"
+    - contentinfo [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: KZ.
+            - paragraph [ref=e43]: 记录代码、设计与生活之间的缝隙
+          - navigation "分类" [ref=e44]:
+            - link "文章" [ref=e45] [cursor=pointer]:
+              - /url: "#/"
+            - link "归档" [ref=e50] [cursor=pointer]:
+              - /url: "#/archive"
+            - link "标签" [ref=e55] [cursor=pointer]:
+              - /url: "#/tags"
+            - link "分类" [ref=e60] [cursor=pointer]:
+              - /url: "#/categories"
+            - link "关于" [ref=e67] [cursor=pointer]:
+              - /url: "#/about"
+            - link "友情链接" [ref=e72] [cursor=pointer]:
+              - /url: "#/links"
+            - link "留言板" [ref=e77] [cursor=pointer]:
+              - /url: "#/guestbook"
+            - link "网站收藏" [ref=e82] [cursor=pointer]:
+              - /url: "#/bookmarks"
+        - generic [ref=e86]:
+          - paragraph [ref=e87]: © 2026 Kzure Lab 保留所有权利
+          - paragraph [ref=e88]: 用原生 HTML / CSS / JS 构建 · 无服务端 · 内容存于 JSON 与 Markdown
+  - toolbar "Quick actions" [ref=e89]:
+    - generic "拖动" [ref=e90]: ⋮⋮
+    - link "文章" [ref=e91] [cursor=pointer]:
+      - /url: "#/"
+    - link "归档" [ref=e97] [cursor=pointer]:
+      - /url: "#/archive"
+    - link "标签" [ref=e103] [cursor=pointer]:
+      - /url: "#/tags"
+    - link "分类" [ref=e109] [cursor=pointer]:
+      - /url: "#/categories"
+    - link "关于" [ref=e117] [cursor=pointer]:
+      - /url: "#/about"
+    - link "友情链接" [ref=e123] [cursor=pointer]:
+      - /url: "#/links"
+    - link "留言板" [ref=e129] [cursor=pointer]:
+      - /url: "#/guestbook"
+    - link "网站收藏" [ref=e135] [cursor=pointer]:
+      - /url: "#/bookmarks"
+    - button "搜索" [ref=e141] [cursor=pointer]
+    - button "Language" [ref=e145] [cursor=pointer]
+    - button "选择主题" [ref=e149] [cursor=pointer]
+    - button "Back to top" [ref=e153] [cursor=pointer]
